@@ -1,0 +1,205 @@
+{
+  "configuration_role": "Figure 11 follow-up experiment settings and reproduction instructions",
+  "configuration_confirmation": "The authors confirmed that the follow-up experiments used the settings documented here.",
+  "result_table": "6.5-Query Performance and Scalability/results/scalability_fig11.csv",
+  "scale_factors": [
+    1,
+    5,
+    10,
+    50,
+    100,
+    500,
+    1000
+  ],
+  "sampling": {
+    "cache": "warm",
+    "executions": 10,
+    "discard_first": 2,
+    "aggregate": "arithmetic mean",
+    "reported_unit": "ms",
+    "result_policy": "complete results, no total row cap"
+  },
+  "inputs_verified_locally": {
+    "merged_cases": {
+      "file": "db.json",
+      "records_1x": 50270,
+      "sha256": "246742ad140f2e472e46dab4db8f1c3c4dc8c09403d64d8124a317bfc5cbb0f8"
+    },
+    "polyamide": {
+      "file": "polyamide.json",
+      "records_1x": 1093,
+      "sha256": "c128021ce47ce9c6aece5e829068338bfbfef72e2b0aa19e3fadc52e3d5990dd"
+    },
+    "processing": {
+      "file": "processing.json",
+      "records_1x": 128,
+      "sha256": "868152a28d47a2a2d438fc57b2bdbf932b8a15f8fd1f83f23b43d9063c908613"
+    },
+    "pa6t": {
+      "file": "pa6t.json",
+      "records_1x": 31895,
+      "sha256": "e561388408207250b6ce0d702e77e83c4551451b54361879e8ac5d39e5e9661e"
+    }
+  },
+  "domains": {
+    "biomedical": {
+      "workloads": [
+        "biomedical_t2",
+        "biomedical_t3"
+      ],
+      "source": "GDC merged clinical and biospecimen records, including TCGA and TARGET projects",
+      "input": "merged_cases",
+      "reference_generator": "\"6.5-Query Performance and Scalability/6.5.3-expand_data/expand.py\" biomedical",
+      "reference_seed": 42,
+      "cohort_key_preserved": "project_id",
+      "planned_cases_at_scale": {
+        "1": 50270,
+        "5": 251350,
+        "10": 502700,
+        "50": 2513500,
+        "100": 5027000,
+        "500": 25135000,
+        "1000": 50270000
+      }
+    },
+    "organic_polymer": {
+      "workloads": [
+        "polymer_t2",
+        "polymer_t3"
+      ],
+      "source": "NMDMS organic-polymer collection",
+      "source_inputs": [
+        "polyamide",
+        "processing",
+        "pa6t"
+      ],
+      "reference_generator": "\"6.5-Query Performance and Scalability/6.5.3-expand_data/expand.py\" polymer",
+      "reference_seed": 42,
+      "material_processing_join_key": "material_id",
+      "sample_key_when_present": "sample_id",
+      "planned_records_at_scale_if_all_inputs_loaded": {
+        "1": {
+          "polyamide": 1093,
+          "processing": 128,
+          "pa6t": 31895
+        },
+        "5": {
+          "polyamide": 5465,
+          "processing": 640,
+          "pa6t": 159475
+        },
+        "10": {
+          "polyamide": 10930,
+          "processing": 1280,
+          "pa6t": 318950
+        },
+        "50": {
+          "polyamide": 54650,
+          "processing": 6400,
+          "pa6t": 1594750
+        },
+        "100": {
+          "polyamide": 109300,
+          "processing": 12800,
+          "pa6t": 3189500
+        },
+        "500": {
+          "polyamide": 546500,
+          "processing": 64000,
+          "pa6t": 15947500
+        },
+        "1000": {
+          "polyamide": 1093000,
+          "processing": 128000,
+          "pa6t": 31895000
+        }
+      }
+    }
+  },
+  "engine_settings_for_replay": {
+    "DCQL": {
+      "entry": "6.5-Query Performance and Scalability/6.5.3-full_retrieval/benchmark_full_retrieval.py",
+      "mode": "elasticsearch",
+      "reference_page_size": 50,
+      "reader_default_page_size": 500,
+      "connection_env": [
+        "ES_URL",
+        "ES_USERNAME",
+        "ES_PASSWORD"
+      ],
+      "timing": "Client latency from the PIT request through the final decoded result page."
+    },
+    "MQL": {
+      "entry": "6.5-Query Performance and Scalability/6.5.3-full_retrieval/benchmark_full_retrieval.py",
+      "mode": "mongodb",
+      "reference_batch_size": 500,
+      "connection_env": [
+        "MONGO_URI"
+      ],
+      "timing": "Client latency through complete cursor consumption."
+    },
+    "OQL": {
+      "entry": "6.5-Query Performance and Scalability/02-OQL-Hibernate/pom.xml",
+      "connection_env": [
+        "SPRING_DATASOURCE_URL",
+        "SPRING_DATASOURCE_USERNAME",
+        "SPRING_DATASOURCE_PASSWORD"
+      ],
+      "timing": "Client latency around Hibernate getResultList()."
+    },
+    "SQL": {
+      "entry": "6.5-Query Performance and Scalability/01-SQL-PostgreSQL/3_benchmark.py",
+      "connection_env": [
+        "PG_HOST",
+        "PG_PORT",
+        "PG_DATABASE",
+        "PG_USER",
+        "PG_PASSWORD"
+      ],
+      "timing": "Client latency around statement execution and fetchall()."
+    },
+    "N1QL": {
+      "entry": "6.5-Query Performance and Scalability/04-N1QL-Couchbase/3_benchmark.py",
+      "connection_env": [
+        "CB_CONN_STR",
+        "CB_BUCKET",
+        "CB_SCOPE",
+        "CB_USERNAME",
+        "COUCHBASE_PASSWORD"
+      ],
+      "timing": "Query-service execution_time; the client drains the result to obtain metadata.",
+      "reference_runner_timeout_seconds": 500,
+      "reference_sleep_seconds": 0,
+      "reference_trim_ratios": {
+        "fast": 0,
+        "slow": 0
+      }
+    },
+    "XQuery": {
+      "entry": "6.5-Query Performance and Scalability/05-XQuery-BaseX/3_benchmark.sh",
+      "connection_env": [
+        "BASEX",
+        "BASEX_BENCH_WORK_DIR"
+      ],
+      "timing": "BaseX-reported duration of the unit-test expression evaluating the query."
+    }
+  },
+  "confirmed_reference_checks": {
+    "biomedical_t3": {
+      "1x": {
+        "full_cases": 50270,
+        "cases_matching": 3
+      },
+      "5x": {
+        "full_cases": 251350,
+        "cases_matching": 13
+      },
+      "50x": {
+        "intended_full_cases": 2513500,
+        "project_subset_cases": 59199,
+        "cases_matching": 122,
+        "validation": "target-cohort subset; result count only"
+      }
+    }
+  }
+}

@@ -1,0 +1,3 @@
+SELECT SCHEMA
+WHERE (试验条件.氯离子浓度 = Number AND 试验条件.测试温度 = Number)
+   OR (处理工艺及测试条件.氯离子浓度 = Number AND 处理工艺及测试条件.测试温度 = Number);

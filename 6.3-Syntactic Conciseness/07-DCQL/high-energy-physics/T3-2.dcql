@@ -1,0 +1,6 @@
+SELECT event_number,
+       SUM(particles[WHERE status = 1].momentum.px) AS sum_px,
+       SUM(particles[WHERE status = 1].momentum.py) AS sum_py
+FROM Event
+WHERE ANY particles[].status = 1
+GROUP BY event_number

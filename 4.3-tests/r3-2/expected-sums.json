@@ -1,0 +1,7 @@
+[
+  {"event_number": 100, "sum_px": 30000, "sum_py": 40000},
+  {"event_number": 101, "sum_px": 36000, "sum_py": 48000},
+  {"event_number": 102, "sum_px": 100, "sum_py": 200},
+  {"event_number": 104, "sum_px": 0, "sum_py": 0},
+  {"event_number": 200, "sum_px": 3, "sum_py": 0}
+]

@@ -1,0 +1,414 @@
+{
+  "template_id": "EXPLORATORY-SS-5",
+  "domain": "stainless-steel",
+  "fields": {
+    "title": "硫化物应力腐蚀开裂试验",
+    "abstract": "由合金成分、制备与试验环境关联每个试样的开裂状态、时长和采用的开裂检查方法。",
+    "category": 206,
+    "content": {
+      "DOI": {
+        "r": true,
+        "type": "String",
+        "misc": {}
+      },
+      "_ord": [
+        "DOI",
+        "牌号 Type",
+        "成分  Component",
+        "制备加工工艺 ",
+        "组织 Metallographic Structure",
+        "钢级 Steel Grade",
+        "取样信息 Sample Information",
+        "实验方法 Test Method",
+        "实验温度 Temperature",
+        "实验环境 Test environment",
+        "实验结果 Result"
+      ],
+      "牌号 Type": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "成分  Component": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "C": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "wt.%"
+            }
+          },
+          "N": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "wt.%"
+            }
+          },
+          "P": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "wt.%"
+            }
+          },
+          "S": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "wt.%"
+            }
+          },
+          "V": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "wt.%"
+            }
+          },
+          "Al": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "wt.%"
+            }
+          },
+          "Cr": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "wt.%"
+            }
+          },
+          "Cu": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "wt.%"
+            }
+          },
+          "Mn": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "wt.%"
+            }
+          },
+          "Mo": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "wt.%"
+            }
+          },
+          "Nb": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "wt.%"
+            }
+          },
+          "Ni": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "wt.%"
+            }
+          },
+          "Si": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "wt.%"
+            }
+          },
+          "Ti": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "wt.%"
+            }
+          },
+          "_ord": [
+            "Cr",
+            "Ni",
+            "Mo",
+            "C",
+            "S",
+            "P",
+            "N",
+            "Cu",
+            "Nb",
+            "V",
+            "Ti",
+            "Al",
+            "Mn",
+            "Si"
+          ]
+        }
+      },
+      "钢级 Steel Grade": {
+        "r": false,
+        "type": "Number",
+        "misc": {
+          "unit": "ksi"
+        }
+      },
+      "制备加工工艺 ": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "实验结果 Result": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "是否开裂 Crack or not",
+            "开裂时的时长 Time to failure",
+            " 硫化物应力腐蚀开裂敏感性 Sensitivity to SSC",
+            "试样观察"
+          ],
+          "是否开裂 Crack or not": {
+            "r": false,
+            "type": "Choice",
+            "misc": {
+              "grp": [],
+              "opt": [
+                "  是 yes",
+                "否 no"
+              ]
+            }
+          },
+          "开裂时的时长 Time to failure": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "h"
+            }
+          },
+          " 硫化物应力腐蚀开裂敏感性 Sensitivity to SSC": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "%"
+            }
+          },
+          "试样观察": {
+            "type": "Table",
+            "r": false,
+            "misc": {
+              "_head": [
+                "试样编号",
+                "是否开裂",
+                "观察时长",
+                "开裂时长",
+                "开裂检查方法"
+              ],
+              "试样编号": {
+                "type": "String",
+                "r": true,
+                "misc": {}
+              },
+              "是否开裂": {
+                "type": "Choice",
+                "r": true,
+                "misc": {
+                  "grp": [],
+                  "opt": [
+                    "是",
+                    "否"
+                  ]
+                }
+              },
+              "观察时长": {
+                "type": "Number",
+                "r": true,
+                "misc": {
+                  "unit": "h"
+                }
+              },
+              "开裂时长": {
+                "type": "Number",
+                "r": false,
+                "misc": {
+                  "unit": "h"
+                }
+              },
+              "开裂检查方法": {
+                "type": "String",
+                "r": false,
+                "misc": {}
+              }
+            }
+          }
+        }
+      },
+      "实验方法 Test Method": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "具体方法 Detailed Method",
+            "实验周期",
+            " 施加应力",
+            "应变速率"
+          ],
+          "实验周期": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": " h"
+            }
+          },
+          "应变速率": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "1/s"
+            }
+          },
+          " 施加应力": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "MPa"
+            }
+          },
+          "具体方法 Detailed Method": {
+            "r": false,
+            "type": "Choice",
+            "misc": {
+              "grp": [],
+              "opt": [
+                "单轴拉伸法 Uniaxial  Tensile Test",
+                "C环法 C-ring Test",
+                "弯梁试样法 Bent-Beam Test",
+                "慢应变速率拉伸法 Slow strain rate tensile test",
+                "双悬臂梁法  Double Cantilever Beam Test"
+              ]
+            }
+          }
+        }
+      },
+      "实验温度 Temperature": {
+        "r": false,
+        "type": "Number",
+        "misc": {
+          "unit": "℃"
+        }
+      },
+      "实验环境 Test environment": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "实验溶液 Solution",
+            "硫化氢分压 H2S  partial pressure",
+            "原位pH值 In situ-pH",
+            "二氧化碳分压 CO2 partial pressure",
+            "Buffer类型",
+            " Buffer含量",
+            "氯离子浓度 Chloride concentration"
+          ],
+          "Buffer类型": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          " Buffer含量": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "g/L"
+            }
+          },
+          "实验溶液 Solution": {
+            "r": false,
+            "type": "Choice",
+            "misc": {
+              "grp": [],
+              "opt": [
+                "Nace TM0177 solution A",
+                " Nace TM0177 solution B",
+                " Nace TM0177  solution C",
+                " Nace TM0177 solution D",
+                "人工海水 Artificial sea water",
+                "3.5% NaCl",
+                "模拟工况 Simulated condition  "
+              ]
+            }
+          },
+          "原位pH值 In situ-pH": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": " "
+            }
+          },
+          "硫化氢分压 H2S  partial pressure": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "MPa"
+            }
+          },
+          "氯离子浓度 Chloride concentration": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "ppm"
+            }
+          },
+          "二氧化碳分压 CO2 partial pressure": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": " MPa"
+            }
+          }
+        }
+      },
+      "取样信息 Sample Information": {
+        "r": false,
+        "type": "Choice",
+        "misc": {
+          "grp": [],
+          "opt": [
+            " 钢锭  ingot",
+            "油管 tube",
+            "套管 casing"
+          ]
+        }
+      },
+      "组织 Metallographic Structure": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "马氏体",
+            "奥氏体",
+            "铁素体"
+          ],
+          "奥氏体": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "铁素体": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "马氏体": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          }
+        }
+      }
+    }
+  }
+}

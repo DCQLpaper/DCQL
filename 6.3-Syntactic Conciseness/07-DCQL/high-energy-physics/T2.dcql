@@ -1,0 +1,2 @@
+delete from SCHEMA Event
+where particles[].status <> 1

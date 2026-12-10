@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "dependencies": {
+    "cedar-model-typescript-library": "1.0.25"
+  }
+}

@@ -1,0 +1,792 @@
+{
+  "template_id": "EXPLORATORY-SS-2",
+  "domain": "stainless-steel",
+  "fields": {
+    "title": "炉批与管材硬度检验和复验",
+    "abstract": "按炉号和试批号追溯管材，保存管材尺寸与各象限的硬度记录，支持按管材定位测点及复验结果。",
+    "category": 229,
+    "content": {
+      "_ord": [
+        "硬度",
+        "BG13Cr-110S硬度",
+        "试批号",
+        "炉号",
+        "合同号",
+        "性能判定结果",
+        "性能判定异常原因",
+        "牌号（钢级）",
+        "取样位置",
+        "外径",
+        "壁厚",
+        "油管I象限硬度内",
+        "油管I象限硬度中",
+        "油管I象限硬度外",
+        "油管II象限硬度内",
+        "油管II象限硬度中",
+        "油管II象限硬度外",
+        "油管III象限硬度内",
+        "油管III象限硬度中",
+        "油管III象限硬度外",
+        "油管IV象限硬度内",
+        "油管IV象限硬度中",
+        "油管IV象限硬度外",
+        "油管硬度平均值",
+        "油井管硬度极差",
+        "性能判定代码",
+        "判定时间",
+        "判定者",
+        "试样号",
+        "初检复验次数",
+        "试验备用组合主键",
+        "试验委托时间",
+        "出钢记号",
+        "材质号",
+        "材质正文",
+        "牌号标准",
+        "用户标准代码",
+        "用户标准",
+        "试验标准代码",
+        "试验标准",
+        "试验类型代码",
+        "试验类型名称",
+        "取样位置代码",
+        "试验温度代码",
+        "试验温度",
+        "试验时间",
+        "试验班次",
+        "试验班别",
+        "试验者",
+        "硬度标尺",
+        "仪器编号",
+        "复测记录",
+        "管材编号"
+      ],
+      "壁厚": {
+        "r": false,
+        "type": "Number",
+        "misc": {
+          "unit": "mm"
+        }
+      },
+      "外径": {
+        "r": false,
+        "type": "Number",
+        "misc": {
+          "unit": "mm"
+        }
+      },
+      "炉号": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "硬度": {
+        "r": true,
+        "type": "String",
+        "misc": {}
+      },
+      "判定者": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "合同号": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "材质号": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "试批号": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "试样号": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "试验者": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "出钢记号": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "判定时间": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "取样位置": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "材质正文": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "牌号标准": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "用户标准": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "试验时间": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "试验标准": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "试验温度": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "试验班别": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "试验班次": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "BG13Cr-110S硬度": {
+        "r": true,
+        "type": "String",
+        "misc": {}
+      },
+      "初检复验次数": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "取样位置代码": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "性能判定代码": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "性能判定结果": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "牌号（钢级）": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "用户标准代码": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "试验委托时间": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "试验标准代码": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "试验温度代码": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "试验类型代码": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "试验类型名称": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "油井管硬度极差": {
+        "r": false,
+        "type": "Number",
+        "misc": {
+          "unit": ""
+        }
+      },
+      "油管硬度平均值": {
+        "r": false,
+        "type": "Number",
+        "misc": {
+          "unit": ""
+        }
+      },
+      "油管I象限硬度中": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "油管I象限硬度中1",
+            "油管I象限硬度中2",
+            "油管I象限硬度中3",
+            "油管I象限硬度中平均值"
+          ],
+          "油管I象限硬度中1": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管I象限硬度中2": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管I象限硬度中3": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管I象限硬度中平均值": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          }
+        }
+      },
+      "油管I象限硬度内": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "油管I象限硬度内1",
+            "油管I象限硬度内2",
+            "油管I象限硬度内3",
+            "油管I象限硬度内平均值"
+          ],
+          "油管I象限硬度内1": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管I象限硬度内2": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管I象限硬度内3": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管I象限硬度内平均值": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          }
+        }
+      },
+      "油管I象限硬度外": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "油管I象限硬度外1",
+            "油管I象限硬度外2",
+            "油管I象限硬度外3",
+            "油管I象限硬度外平均值"
+          ],
+          "油管I象限硬度外1": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管I象限硬度外2": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管I象限硬度外3": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管I象限硬度外平均值": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          }
+        }
+      },
+      "油管II象限硬度中": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "油管II象限硬度中1",
+            "油管II象限硬度中2",
+            "油管II象限硬度中3",
+            "油管II象限硬度中平均值"
+          ],
+          "油管II象限硬度中1": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管II象限硬度中2": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管II象限硬度中3": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管II象限硬度中平均值": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          }
+        }
+      },
+      "油管II象限硬度内": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "油管II象限硬度内1",
+            "油管II象限硬度内2",
+            "油管II象限硬度内3",
+            "油管II象限硬度内平均值"
+          ],
+          "油管II象限硬度内1": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管II象限硬度内2": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管II象限硬度内3": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管II象限硬度内平均值": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          }
+        }
+      },
+      "油管II象限硬度外": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "油管II象限硬度外1",
+            "油管II象限硬度外2",
+            "油管II象限硬度外3",
+            "油管II象限硬度外平均值"
+          ],
+          "油管II象限硬度外1": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管II象限硬度外2": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管II象限硬度外3": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管II象限硬度外平均值": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          }
+        }
+      },
+      "油管IV象限硬度中": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "油管IV象限硬度中1",
+            "油管IV象限硬度中2",
+            "油管IV象限硬度中3",
+            "油管IV象限硬度中平均值"
+          ],
+          "油管IV象限硬度中1": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管IV象限硬度中2": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管IV象限硬度中3": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管IV象限硬度中平均值": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          }
+        }
+      },
+      "油管IV象限硬度内": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "油管IV象限硬度内1",
+            "油管IV象限硬度内2",
+            "油管IV象限硬度内3",
+            "油管IV象限硬度内平均值"
+          ],
+          "油管IV象限硬度内1": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管IV象限硬度内2": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管IV象限硬度内3": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管IV象限硬度内平均值": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          }
+        }
+      },
+      "油管IV象限硬度外": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "油管IV象限硬度外1",
+            "油管IV象限硬度外2",
+            "油管IV象限硬度外3",
+            "油管IV象限硬度外平均值"
+          ],
+          "油管IV象限硬度外1": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管IV象限硬度外2": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管IV象限硬度外3": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管IV象限硬度外平均值": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          }
+        }
+      },
+      "性能判定异常原因": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "油管III象限硬度中": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "油管III象限硬度中1",
+            "油管III象限硬度中2",
+            "油管III象限硬度中3",
+            "油管III象限硬度中平均值"
+          ],
+          "油管III象限硬度中1": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管III象限硬度中2": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管III象限硬度中3": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管III象限硬度中平均值": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          }
+        }
+      },
+      "油管III象限硬度内": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "油管III象限硬度内1",
+            "油管III象限硬度内2",
+            "油管III象限硬度内3",
+            "油管III象限硬度内平均值"
+          ],
+          "油管III象限硬度内1": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管III象限硬度内2": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管III象限硬度内3": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管III象限硬度内平均值": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          }
+        }
+      },
+      "油管III象限硬度外": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "油管III象限硬度外1",
+            "油管III象限硬度外2",
+            "油管III象限硬度外3",
+            "油管III象限硬度外平均值"
+          ],
+          "油管III象限硬度外1": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管III象限硬度外2": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管III象限硬度外3": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "油管III象限硬度外平均值": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          }
+        }
+      },
+      "试验备用组合主键": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "硬度标尺": {
+        "type": "String",
+        "r": true,
+        "misc": {}
+      },
+      "仪器编号": {
+        "type": "String",
+        "r": false,
+        "misc": {}
+      },
+      "复测记录": {
+        "type": "Table",
+        "r": false,
+        "misc": {
+          "_head": [
+            "复测测点编号",
+            "象限",
+            "壁厚位置",
+            "复测读数",
+            "复测原因"
+          ],
+          "复测测点编号": {
+            "type": "String",
+            "r": true,
+            "misc": {}
+          },
+          "象限": {
+            "type": "String",
+            "r": true,
+            "misc": {}
+          },
+          "壁厚位置": {
+            "type": "String",
+            "r": true,
+            "misc": {}
+          },
+          "复测读数": {
+            "type": "Number",
+            "r": true,
+            "misc": {}
+          },
+          "复测原因": {
+            "type": "String",
+            "r": false,
+            "misc": {}
+          }
+        }
+      },
+      "管材编号": {
+        "type": "String",
+        "r": true,
+        "misc": {}
+      }
+    }
+  }
+}

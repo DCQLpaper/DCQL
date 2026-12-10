@@ -1,0 +1,3 @@
+SELECT name FROM PolymerTest
+WHERE ANY (samples[].glass_temperature > 280
+           AND samples[].tensile_strength > 150)

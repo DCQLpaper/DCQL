@@ -1,3 +1,0 @@
-select event_number, particles[].id
-from template Event dataset collision
-where particles[].pid in (11, -11) and particles[].status = 1

@@ -1,0 +1,416 @@
+{
+  "template_id": "EXPLORATORY-OP-3",
+  "domain": "organic-polymer",
+  "fields": {
+    "title": "原料表征与注塑模拟的批次追溯",
+    "abstract": "关联原料批次和组分、分子量及熔体指数检测，记录注塑过程、模拟外场及晶体结构表征，保留原料检测报告编号。",
+    "category": 145,
+    "content": {
+      "_ord": [
+        "高分子材料体系名称",
+        "原料信息",
+        "注射成型",
+        "模拟注射加工外场",
+        "宽角X射线衍射或散射（WAXD）"
+      ],
+      "原料信息": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "编号",
+            "原料简称",
+            "生产公司",
+            "牌号",
+            "数均分子量",
+            "重均分子量",
+            "分子量分布",
+            "熔体指数",
+            "密度",
+            "组分",
+            "备注",
+            "原料批号",
+            "熔体指数试验温度",
+            "熔体指数试验载荷",
+            "原料检测报告编号"
+          ],
+          "备注": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "密度": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "g/cm3"
+            }
+          },
+          "牌号": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "组分": {
+            "r": false,
+            "type": "Table",
+            "misc": {
+              "_head": [
+                "序号",
+                "组分名称",
+                "简称（英文）",
+                "组分含量",
+                "其它信息",
+                "质量分数"
+              ],
+              "序号": {
+                "r": false,
+                "type": "String",
+                "misc": {}
+              },
+              "其它信息": {
+                "r": false,
+                "type": "String",
+                "misc": {}
+              },
+              "组分名称": {
+                "r": false,
+                "type": "String",
+                "misc": {}
+              },
+              "组分含量": {
+                "r": false,
+                "type": "String",
+                "misc": {}
+              },
+              "简称（英文）": {
+                "r": false,
+                "type": "String",
+                "misc": {}
+              },
+              "质量分数": {
+                "type": "Number",
+                "r": false,
+                "misc": {
+                  "unit": "wt.%"
+                }
+              }
+            }
+          },
+          "编号": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "原料简称": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "熔体指数": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "g/10min"
+            }
+          },
+          "生产公司": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "分子量分布": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "数均分子量": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "g/mol"
+            }
+          },
+          "重均分子量": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "g/mol"
+            }
+          },
+          "原料批号": {
+            "type": "String",
+            "r": true,
+            "misc": {}
+          },
+          "熔体指数试验温度": {
+            "type": "Number",
+            "r": true,
+            "misc": {
+              "unit": "℃"
+            }
+          },
+          "熔体指数试验载荷": {
+            "type": "Number",
+            "r": true,
+            "misc": {
+              "unit": "kg"
+            }
+          },
+          "原料检测报告编号": {
+            "type": "String",
+            "r": false,
+            "misc": {}
+          }
+        }
+      },
+      "注射成型": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "仪器厂家",
+            "仪器型号",
+            "加工参数"
+          ],
+          "仪器厂家": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "仪器型号": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "加工参数": {
+            "r": false,
+            "type": "Table",
+            "misc": {
+              "_head": [
+                "机筒最高温度",
+                "机筒最低温度",
+                "喷嘴温度",
+                "注射速率",
+                "注射压力",
+                "保压压力",
+                "保压时间",
+                "冷却温度",
+                "冷却时间"
+              ],
+              "保压压力": {
+                "r": false,
+                "type": "Number",
+                "misc": {
+                  "unit": "MPa"
+                }
+              },
+              "保压时间": {
+                "r": false,
+                "type": "Number",
+                "misc": {
+                  "unit": "s"
+                }
+              },
+              "冷却时间": {
+                "r": false,
+                "type": "Number",
+                "misc": {
+                  "unit": "s"
+                }
+              },
+              "冷却温度": {
+                "r": false,
+                "type": "Number",
+                "misc": {
+                  "unit": "℃"
+                }
+              },
+              "喷嘴温度": {
+                "r": false,
+                "type": "Number",
+                "misc": {
+                  "unit": "℃"
+                }
+              },
+              "注射压力": {
+                "r": false,
+                "type": "Number",
+                "misc": {
+                  "unit": "MPa"
+                }
+              },
+              "注射速率": {
+                "r": false,
+                "type": "String",
+                "misc": {}
+              },
+              "机筒最低温度": {
+                "r": false,
+                "type": "Number",
+                "misc": {
+                  "unit": "℃"
+                }
+              },
+              "机筒最高温度": {
+                "r": false,
+                "type": "Number",
+                "misc": {
+                  "unit": "℃"
+                }
+              }
+            }
+          }
+        }
+      },
+      "模拟注射加工外场": {
+        "r": false,
+        "type": "Table",
+        "misc": {
+          "_head": [
+            "模拟充填时间",
+            "从表层到芯层的距离",
+            "填充阶段-最大剪切速率",
+            "填充阶段-温度",
+            "填充阶段-最大剪切应力",
+            "模拟保压时间"
+          ],
+          "模拟保压时间": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "s"
+            }
+          },
+          "模拟充填时间": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "s"
+            }
+          },
+          "填充阶段-温度": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "℃"
+            }
+          },
+          "从表层到芯层的距离": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "mm"
+            }
+          },
+          "填充阶段-最大剪切应力": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "MPa"
+            }
+          },
+          "填充阶段-最大剪切速率": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "/s"
+            }
+          }
+        }
+      },
+      "高分子材料体系名称": {
+        "r": true,
+        "type": "String",
+        "misc": {}
+      },
+      "宽角X射线衍射或散射（WAXD）": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "仪器厂家",
+            "仪器型号",
+            "实验参数条件",
+            "结构参数"
+          ],
+          "仪器厂家": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "仪器型号": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "结构参数": {
+            "r": false,
+            "type": "Table",
+            "misc": {
+              "_head": [
+                "对应α晶面（110）峰强",
+                "对应β晶面（110）峰强",
+                "对应α晶面（040）峰强",
+                "对应α晶面（130）峰强",
+                "对应α晶面（111）峰强",
+                "二维WAXD图片",
+                "一维WAXD图片",
+                "备注"
+              ],
+              "备注": {
+                "r": false,
+                "type": "String",
+                "misc": {}
+              },
+              "一维WAXD图片": {
+                "r": false,
+                "type": "Image",
+                "misc": {
+                  "multi": true
+                }
+              },
+              "二维WAXD图片": {
+                "r": false,
+                "type": "Image",
+                "misc": {
+                  "multi": true
+                }
+              },
+              "对应α晶面（040）峰强": {
+                "r": false,
+                "type": "String",
+                "misc": {}
+              },
+              "对应α晶面（110）峰强": {
+                "r": false,
+                "type": "String",
+                "misc": {}
+              },
+              "对应α晶面（111）峰强": {
+                "r": false,
+                "type": "String",
+                "misc": {}
+              },
+              "对应α晶面（130）峰强": {
+                "r": false,
+                "type": "String",
+                "misc": {}
+              },
+              "对应β晶面（110）峰强": {
+                "r": false,
+                "type": "String",
+                "misc": {}
+              }
+            }
+          },
+          "实验参数条件": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+SELECT SCHEMA
+WHERE 原料信息.数均分子量 = Number AND 原料信息.重均分子量 = Number AND 原料信息.熔体指数 = Number;

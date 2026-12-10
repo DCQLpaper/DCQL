@@ -1,0 +1,3 @@
+SELECT event_number
+FROM Event
+WHERE event_number IN (101, 200) AND EVERY particles[].status = 1

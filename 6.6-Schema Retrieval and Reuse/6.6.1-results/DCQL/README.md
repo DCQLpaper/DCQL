@@ -1,0 +1,7 @@
+# NMDMS schema retrieval timing
+
+Run the ten [DCQL schema queries](../../queries/DCQL/) against the [60-template snapshot](../../data/nmdms_templates.json) in NMDMS. Collect the complete set of matching template IDs at the server. Measure elapsed time from server-side query execution to candidate ID collection, before response serialization and client network transfer. Use the same ID projection for cold and warm runs.
+
+For each task and round, reset the schema-search caches through the deployment's cache controls and run the query once for the cold reading. Retain the operating-system page cache. Run the same query ten more times in sequence with no further cache reset. Preserve all ten warm readings and average runs 3 through 10. Run four rounds and give each task equal weight when computing the ten-task and four-common-task summaries. Check that the IDs returned for the task agree with the [observed NMDMS retrieval set](retrieval.csv).
+
+The [per-run values](latency_samples.csv) contain 40 cold readings and 400 warm readings, in milliseconds to three decimal places. The authors verified each value against the original NMDMS export at this precision. The [per-task means](latency_by_task.csv) and [overall summaries](../latency/summary.csv) can be recomputed from these values. The timed CEDAR and PostgreSQL samples are documented in the [baseline timing archive](../latency/README.md).

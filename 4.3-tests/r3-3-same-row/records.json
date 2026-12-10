@@ -1,0 +1,16 @@
+[
+  {
+    "name": "split-match",
+    "samples": [
+      {"glass_temperature": 300, "tensile_strength": 100},
+      {"glass_temperature": 250, "tensile_strength": 200}
+    ]
+  },
+  {
+    "name": "same-row-match",
+    "samples": [
+      {"glass_temperature": 300, "tensile_strength": 200},
+      {"glass_temperature": 250, "tensile_strength": 100}
+    ]
+  }
+]

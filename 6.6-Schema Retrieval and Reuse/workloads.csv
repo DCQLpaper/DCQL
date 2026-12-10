@@ -1,0 +1,11 @@
+task,domain,description,expected_ids,systems
+SS-1,stainless-steel,"Find templates that declare a stainless-steel grade field, so that an existing definition can be selected before recording measurements for a new grade.",5736 5738 6188,DCQL PostgreSQL CEDAR
+SS-2,stainless-steel,"Find templates that declare both a heat number and a test-batch number, allowing test records to be traced back to the material heat and test batch.",5712 5746 5753,DCQL PostgreSQL CEDAR
+SS-3,stainless-steel,Find simulation templates whose Basic Information group declares the simulation potential or simulation temperature as a numeric field.,2039 2040,DCQL PostgreSQL
+SS-4,stainless-steel,Find templates that declare both chloride-ion concentration and test temperature as numeric fields in the same test-condition group. Accept either the Test Conditions group or the Treatment and Test Conditions group.,5720 6188,DCQL PostgreSQL
+SS-5,stainless-steel,Find templates declaring at least one numeric chromium field and at least one numeric nickel field with the exact names Cr and Ni. The fields may occur at different depths.,2286 5738 5768 5769,DCQL PostgreSQL
+OP-1,organic-polymer,"Find templates that declare a polymer name field, so that existing templates can be considered for a named polymer's thermal-property record.",4409 4414,DCQL PostgreSQL CEDAR
+OP-2,organic-polymer,"Find materials-testing templates that declare both a specimen identifier and a test standard, allowing results to be associated with the tested specimen and its procedure.",2663 2669,DCQL PostgreSQL CEDAR
+OP-3,organic-polymer,"Find templates whose Raw Material Information group declares number-average molecular weight, weight-average molecular weight, and melt index as numeric fields.",4123 4136 4139 4145 4146 4458,DCQL PostgreSQL
+OP-4,organic-polymer,Find templates with numeric holding pressure and mold temperature in the processing-parameter group of an injection-molding alternative. Accept either of the two registered process-array layouts.,4123 4139 4145 4458,DCQL PostgreSQL
+OP-5,organic-polymer,Find templates with a numeric glass-transition-temperature field at any level. Accept either of the two field names used for this quantity in the library.,2236 4123 4139 4458,DCQL PostgreSQL

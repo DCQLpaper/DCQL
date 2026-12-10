@@ -1,0 +1,8 @@
+﻿workload,language,tasks,loc_total,punctuation_chars,non_whitespace_chars,syntactic_noise,halstead_effort_total
+all_10,DCQL,10,24,64,620,0.1032,6177.4
+all_10,PostgreSQL,10,37,483,2584,0.1869,8445.6
+common_4,DCQL,4,8,4,131,0.0305,239.5
+common_4,PostgreSQL,4,14,126,769,0.1638,2920.2
+common_4,CEDAR,4,4,18,47,0.383,22.0
+structure_6,DCQL,6,16,60,489,0.1227,5937.8
+structure_6,PostgreSQL,6,23,357,1815,0.1967,5525.4

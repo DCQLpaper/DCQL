@@ -1,0 +1,192 @@
+{
+  "template_id": "EXPLORATORY-OP-2",
+  "domain": "organic-polymer",
+  "fields": {
+    "title": "带试件追溯的复合材料力学试验",
+    "abstract": "由试板和批次追溯试件及执行标准，保存逐试件的速率、试验温度、强度、模量和断裂伸长率。",
+    "category": 43,
+    "content": {
+      "_ord": [
+        "试样来源——试板批次号",
+        "试样来源——试板编号",
+        "样品编号",
+        "增强体类别",
+        "增强体形式",
+        "基体类别",
+        "测试标准",
+        "力学性能",
+        "测试机构",
+        "附图",
+        "其他说明"
+      ],
+      "附图": {
+        "r": false,
+        "type": "Image",
+        "misc": {
+          "multi": true
+        }
+      },
+      "其他说明": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "力学性能": {
+        "r": false,
+        "type": "Table",
+        "misc": {
+          "_head": [
+            "试验类型",
+            "试验方向",
+            "模量",
+            "模量离散系数",
+            "强度",
+            "强度离散系数",
+            "试件编号",
+            "试验速度",
+            "断裂伸长率",
+            "试验温度"
+          ],
+          "强度": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "MPa"
+            }
+          },
+          "模量": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "GPa"
+            }
+          },
+          "试验方向": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "试验类型": {
+            "r": true,
+            "type": "Choice",
+            "misc": {
+              "grp": [],
+              "opt": [
+                "拉伸",
+                "压缩",
+                "纵横剪切",
+                "层间剪切",
+                "冲击后压缩"
+              ]
+            }
+          },
+          "强度离散系数": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "%"
+            }
+          },
+          "模量离散系数": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "%"
+            }
+          },
+          "试件编号": {
+            "type": "String",
+            "r": true,
+            "misc": {}
+          },
+          "试验速度": {
+            "type": "Number",
+            "r": false,
+            "misc": {
+              "unit": "mm/min"
+            }
+          },
+          "断裂伸长率": {
+            "type": "Number",
+            "r": false,
+            "misc": {
+              "unit": "%"
+            }
+          },
+          "试验温度": {
+            "type": "Number",
+            "r": false,
+            "misc": {
+              "unit": "℃"
+            }
+          }
+        }
+      },
+      "基体类别": {
+        "r": false,
+        "type": "Choice",
+        "misc": {
+          "grp": [],
+          "opt": [
+            "环氧",
+            "酚醛",
+            "聚酰亚胺"
+          ]
+        }
+      },
+      "样品编号": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "测试机构": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "测试标准": {
+        "r": true,
+        "type": "String",
+        "misc": {}
+      },
+      "增强体形式": {
+        "r": false,
+        "type": "Choice",
+        "misc": {
+          "grp": [],
+          "opt": [
+            "单向",
+            "2D织物",
+            "3D织物",
+            "2.5D织物"
+          ]
+        }
+      },
+      "增强体类别": {
+        "r": false,
+        "type": "Choice",
+        "misc": {
+          "grp": [],
+          "opt": [
+            "碳",
+            "芳纶",
+            "玻璃",
+            "聚酰亚胺",
+            "石英",
+            "其他"
+          ]
+        }
+      },
+      "试样来源——试板编号": {
+        "r": true,
+        "type": "String",
+        "misc": {}
+      },
+      "试样来源——试板批次号": {
+        "r": true,
+        "type": "String",
+        "misc": {}
+      }
+    }
+  }
+}

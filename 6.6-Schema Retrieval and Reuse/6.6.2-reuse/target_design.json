@@ -1,0 +1,56 @@
+{
+  "target_design": "The complete targets were refined after inspection of the retrieved templates and initial adaptation results. Each task uses one complete target for all candidates.",
+  "retrieval_results": "The original NMDMS candidate export is used for all 32 task–candidate pairs.",
+  "tasks": [
+    {
+      "task": "SS-1",
+      "complete_target_requirement": "Link grade and material lot to composition and heat-treatment states. Record tensile and hardness results and the tensile-test temperature.",
+      "target_sha256": "5684f8e0ec07ffbe7711fb520d2ad4519cc2c2bc1acf21f05679d00012abd132"
+    },
+    {
+      "task": "SS-2",
+      "complete_target_requirement": "Trace pipes and specimens by heat and test batch. Record dimensions, quadrant hardness, and follow-up readings by measurement location.",
+      "target_sha256": "249d8c514fe0c9a08bbd30fb875f4d974c97cb24083281f14502b6b7e3064d91"
+    },
+    {
+      "task": "SS-3",
+      "complete_target_requirement": "Record run ID, potential and its reference, temperature, and simulation scales. Preserve current-density and film-thickness time series.",
+      "target_sha256": "9125b2503207b2fba2cfc25b8065d934d1c8f1d67f1c3f445e1cafde74959a3b"
+    },
+    {
+      "task": "SS-4",
+      "complete_target_requirement": "Record material preparation, chloride concentration, temperature, reference electrode, and pitting outcomes by polarization run.",
+      "target_sha256": "941ece42cee20f773a5757271b9c0d9f93a2210dbf0940826ef85442bfa9b9a9"
+    },
+    {
+      "task": "SS-5",
+      "complete_target_requirement": "Record composition, preparation, loading and test medium. Record cracking, observation time, and inspection method by specimen.",
+      "target_sha256": "598b6119347bb1e6a214c3c098b3956927600edb2e8fba062cc84d623461640a"
+    },
+    {
+      "task": "OP-1",
+      "complete_target_requirement": "Identify the polymer and lot. Record DSC instrument and scan conditions, original and numeric Tg, and measured melting properties.",
+      "target_sha256": "1a82b8e14f74c1bd82a1d13bbd6beb4642fc9024c4011ba5fb465e370147ccb9"
+    },
+    {
+      "task": "OP-2",
+      "complete_target_requirement": "Trace specimens to their panel and batch. Record test standard, speed, temperature, strength, modulus, and elongation at break.",
+      "target_sha256": "bce1f530dc719dc63efcad4b2f03ffffa6dcd6bfc4b836f6c2228ec2bdda3861"
+    },
+    {
+      "task": "OP-3",
+      "complete_target_requirement": "Trace material batches and characterization to injection molding, process simulation and diffraction records. Record melt-index test conditions.",
+      "target_sha256": "ec805c801cbf365c2a0f7355e7d91990d2bce4f9e6bd92d40b8428c73a20a4d8"
+    },
+    {
+      "task": "OP-4",
+      "complete_target_requirement": "Trace material lots, equipment, molds and specimens by molding trial. Record molding conditions and the specimens' structure and performance.",
+      "target_sha256": "a266da15653609c087806517bd7b32a290caa5a89e85e8778de56bd90d8067c2"
+    },
+    {
+      "task": "OP-5",
+      "complete_target_requirement": "Trace DSC specimens to material, processing and structural records. Record specimen mass, scan cycle, Tg criterion, and raw heat-flow data.",
+      "target_sha256": "79c18d8845d8787dd9e49c4fe08e838a3087d2f847b5ab4f441527448e08eed5"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+SELECT SCHEMA
+WHERE ANY Cr = Number AND ANY Ni = Number;

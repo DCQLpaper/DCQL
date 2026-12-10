@@ -1,0 +1,24 @@
+{
+  "_source": [
+    "meta.data_id",
+    "WAXD_result.alpha_crystallinity"
+  ],
+  "query": {
+    "bool": {
+      "filter": [
+        {
+          "term": {
+            "meta.data_id": 195540
+          }
+        },
+        {
+          "range": {
+            "WAXD_result.alpha_crystallinity": {
+              "gt": 100
+            }
+          }
+        }
+      ]
+    }
+  }
+}

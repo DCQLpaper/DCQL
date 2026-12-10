@@ -1,0 +1,11 @@
+task,cold_mean_ms,warm_mean_ms,source
+SS-1,8.000,1.906,NMDMS experiment summary reported by the authors
+SS-2,2.500,2.156,NMDMS experiment summary reported by the authors
+SS-3,3.000,2.375,NMDMS experiment summary reported by the authors
+SS-4,3.250,2.875,NMDMS experiment summary reported by the authors
+SS-5,3.250,3.000,NMDMS experiment summary reported by the authors
+OP-1,2.000,2.438,NMDMS experiment summary reported by the authors
+OP-2,1.750,2.000,NMDMS experiment summary reported by the authors
+OP-3,3.750,3.656,NMDMS experiment summary reported by the authors
+OP-4,4.500,4.125,NMDMS experiment summary reported by the authors
+OP-5,3.750,3.781,NMDMS experiment summary reported by the authors

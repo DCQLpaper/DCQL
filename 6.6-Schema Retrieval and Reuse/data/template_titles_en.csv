@@ -1,0 +1,61 @@
+template_id,domain,title_en
+1929,stainless-steel,Phase-field simulation of spinodal decomposition during in-service thermal aging of ferritic stainless steel
+2039,stainless-steel,Cellular automaton simulation of the passive film on stainless steel
+2040,stainless-steel,Cellular automaton and phase-field microelasticity simulation of stress-assisted pitting
+2051,stainless-steel,Stress distribution parameters for corrosion pits from finite-element analysis
+2052,stainless-steel,Finite-element analysis of stress distribution and crack growth at corrosion pits
+2167,stainless-steel,Finite-element simulation of stress distribution and crack growth at pits in stainless steel
+2286,stainless-steel,THU high-throughput high-resolution EBSD characterization of additively manufactured 316L stainless steel version 2
+2313,stainless-steel,THU EBSD patterns and corresponding crystallographic orientations
+2817,stainless-steel,Cellular automaton simulation of pitting growth in stainless steel
+3150,stainless-steel,Simulation of electrochemical corrosion of iron alloys
+3166,stainless-steel,Monte Carlo simulation of stress corrosion crack initiation and growth in stainless steel
+4255,stainless-steel,High-temperature fatigue properties of 316H stainless steel
+4288,stainless-steel,Calculation of the high-temperature fatigue life of 316H stainless steel
+4289,stainless-steel,S–N curves for the high-temperature fatigue life of 316H stainless steel
+4291,stainless-steel,Calculation of grain size during rolling of 316H pipe
+4293,stainless-steel,Calculation of flow stress and thermophysical properties of 316H stainless steel
+4294,stainless-steel,Stainless-steel specimen information and source data
+4391,stainless-steel,Stainless-steel corrosion data and pitting resistance equivalent number
+4394,stainless-steel,Corrosion experiment data for specialty steels
+5705,stainless-steel,Production data integrated across process stages
+5712,stainless-steel,Hardness properties
+5720,stainless-steel,Electrochemical test data
+5736,stainless-steel,Standard compositions and mechanical properties of stainless steel
+5738,stainless-steel,Compositions and mechanical properties of stainless steel
+5746,stainless-steel,Material properties – hardness
+5753,stainless-steel,Stainless-steel database – impact properties
+5764,stainless-steel,Experimental pitting corrosion data for stainless steel from scientific publications
+5768,stainless-steel,Stainless-steel sulfide stress corrosion cracking data template
+5769,stainless-steel,Sulfide stress corrosion cracking in stainless steel
+6188,stainless-steel,Pitting tests of 15Cr duplex stainless steel in chloride environments
+4123,organic-polymer,Database of polymer raw materials and their processing–structure–property relationships
+4136,organic-polymer,Database of polymer structure and in-service performance
+4139,organic-polymer,Database of polymer raw materials and their processing–structure–property relationships at the Shanghai Synchrotron Radiation Facility
+4145,organic-polymer,Database of polymer structure and in-service performance of injection-molded specimens
+4146,organic-polymer,Database of polymer processing and simulation and their relation to structure
+4452,organic-polymer,Polymer composition–processing–structure–performance database
+4458,organic-polymer,Database of polymer raw materials and their processing–structure–property relationships (revised template)
+5727,organic-polymer,Relationship between glass transition temperature and energy in PA6T copolymers
+5728,organic-polymer,Relationship between glass transition temperature and density in PA6T copolymers
+4313,organic-polymer,Polymer material property parameters
+4409,organic-polymer,Glass transition temperatures of polymers
+4414,organic-polymer,Melting points and enthalpies and entropies of fusion of polymers
+5012,organic-polymer,In-service performance of polymers
+5014,organic-polymer,In-service performance of polymer plastics
+1616,organic-polymer,Polymer matrix composites – raw material – resin matrix
+1618,organic-polymer,Polymer matrix composites – intermediate material – prepreg
+1619,organic-polymer,Polymer matrix composites – composite material – single ply
+1620,organic-polymer,Polymer matrix composites – process data – autoclave processing
+2236,organic-polymer,Multiscale property simulation database for polymer matrix composites – 2. Microscale simulation
+2663,organic-polymer,Physicochemical properties of polymer matrix composites
+2669,organic-polymer,Mechanical properties of polymer matrix composites
+2908,organic-polymer,Physical properties of epoxy matrix composites – dry-state glass transition temperature
+2917,organic-polymer,Physical properties of epoxy matrix composites – typical tensile strength
+3430,organic-polymer,Phase-field simulation of dielectric breakdown in PVDF/BTO composites
+3926,organic-polymer,Terahertz characterization of polytetrafluoroethylene
+5015,organic-polymer,In-service performance of polymer rubbers
+3432,organic-polymer,High-throughput calculation of the effective permittivity of PVDF/BTO composites
+4108,organic-polymer,Composition and properties of polymer-dispersed liquid crystals
+4121,organic-polymer,Preparation and properties of PDLC films via thiol–ene click reactions (2018YFB0703702)
+4149,organic-polymer,Preparation and characterization of liquid crystal–based quantum dot films

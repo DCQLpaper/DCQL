@@ -1,0 +1,2178 @@
+{
+  "@id": null,
+  "@type": "https://schema.metadatacenter.org/core/Template",
+  "@context": {
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "pav": "http://purl.org/pav/",
+    "bibo": "http://purl.org/ontology/bibo/",
+    "oslc": "http://open-services.net/ns/core#",
+    "schema": "http://schema.org/",
+    "schema:name": {
+      "@type": "xsd:string"
+    },
+    "schema:description": {
+      "@type": "xsd:string"
+    },
+    "pav:createdOn": {
+      "@type": "xsd:dateTime"
+    },
+    "pav:createdBy": {
+      "@type": "@id"
+    },
+    "pav:lastUpdatedOn": {
+      "@type": "xsd:dateTime"
+    },
+    "oslc:modifiedBy": {
+      "@type": "@id"
+    }
+  },
+  "type": "object",
+  "title": "高分子基复合材料-复合材料-单层板 template schema",
+  "description": "连续纤维增强树脂基复合材料：复合材料-单层板",
+  "_ui": {
+    "order": [
+      "航空复合材料热压工艺全要素工艺数据库和知识库",
+      "复合材料"
+    ],
+    "propertyLabels": {},
+    "propertyDescriptions": {}
+  },
+  "properties": {
+    "@context": {
+      "type": "object",
+      "properties": {
+        "_annotations": {
+          "type": "string",
+          "enum": [
+            "@nest"
+          ]
+        },
+        "rdfs": {
+          "type": "string",
+          "format": "uri",
+          "enum": [
+            "http://www.w3.org/2000/01/rdf-schema#"
+          ]
+        },
+        "xsd": {
+          "type": "string",
+          "format": "uri",
+          "enum": [
+            "http://www.w3.org/2001/XMLSchema#"
+          ]
+        },
+        "pav": {
+          "type": "string",
+          "format": "uri",
+          "enum": [
+            "http://purl.org/pav/"
+          ]
+        },
+        "schema": {
+          "type": "string",
+          "format": "uri",
+          "enum": [
+            "http://schema.org/"
+          ]
+        },
+        "oslc": {
+          "type": "string",
+          "format": "uri",
+          "enum": [
+            "http://open-services.net/ns/core#"
+          ]
+        },
+        "skos": {
+          "type": "string",
+          "format": "uri",
+          "enum": [
+            "http://www.w3.org/2004/02/skos/core#"
+          ]
+        },
+        "rdfs:label": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "xsd:string"
+              ]
+            }
+          }
+        },
+        "schema:isBasedOn": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "@id"
+              ]
+            }
+          }
+        },
+        "schema:name": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "xsd:string"
+              ]
+            }
+          }
+        },
+        "schema:description": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "xsd:string"
+              ]
+            }
+          }
+        },
+        "pav:derivedFrom": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "@id"
+              ]
+            }
+          }
+        },
+        "pav:createdOn": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "xsd:dateTime"
+              ]
+            }
+          }
+        },
+        "pav:createdBy": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "@id"
+              ]
+            }
+          }
+        },
+        "pav:lastUpdatedOn": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "xsd:dateTime"
+              ]
+            }
+          }
+        },
+        "oslc:modifiedBy": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "@id"
+              ]
+            }
+          }
+        },
+        "skos:notation": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "xsd:string"
+              ]
+            }
+          }
+        }
+      },
+      "required": [
+        "xsd",
+        "pav",
+        "schema",
+        "oslc",
+        "schema:isBasedOn",
+        "schema:name",
+        "schema:description",
+        "pav:createdOn",
+        "pav:createdBy",
+        "pav:lastUpdatedOn",
+        "oslc:modifiedBy"
+      ],
+      "additionalProperties": false
+    },
+    "@id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "@type": {
+      "oneOf": [
+        {
+          "type": "string",
+          "format": "uri"
+        },
+        {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "format": "uri"
+          },
+          "uniqueItems": true
+        }
+      ]
+    },
+    "schema:isBasedOn": {
+      "type": "string",
+      "format": "uri"
+    },
+    "schema:name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema:description": {
+      "type": "string"
+    },
+    "pav:derivedFrom": {
+      "type": "string",
+      "format": "uri"
+    },
+    "pav:createdOn": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "pav:createdBy": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "pav:lastUpdatedOn": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "oslc:modifiedBy": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "_annotations": {
+      "type": "object",
+      "patternProperties": {
+        "^.+$": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "@id": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              },
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "@value": {
+                  "type": [
+                    "string",
+                    "number",
+                    "boolean",
+                    "null"
+                  ]
+                }
+              },
+              "additionalProperties": false
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "航空复合材料热压工艺全要素工艺数据库和知识库": {
+      "@id": null,
+      "@type": "https://schema.metadatacenter.org/core/TemplateField",
+      "@context": {
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "pav": "http://purl.org/pav/",
+        "bibo": "http://purl.org/ontology/bibo/",
+        "oslc": "http://open-services.net/ns/core#",
+        "schema": "http://schema.org/",
+        "skos": "http://www.w3.org/2004/02/skos/core#",
+        "schema:name": {
+          "@type": "xsd:string"
+        },
+        "schema:description": {
+          "@type": "xsd:string"
+        },
+        "skos:prefLabel": {
+          "@type": "xsd:string"
+        },
+        "skos:altLabel": {
+          "@type": "xsd:string"
+        },
+        "pav:createdOn": {
+          "@type": "xsd:dateTime"
+        },
+        "pav:createdBy": {
+          "@type": "@id"
+        },
+        "pav:lastUpdatedOn": {
+          "@type": "xsd:dateTime"
+        },
+        "oslc:modifiedBy": {
+          "@type": "@id"
+        }
+      },
+      "type": "object",
+      "title": "航空复合材料热压工艺全要素工艺数据库和知识库 field schema",
+      "description": "航空复合材料热压工艺全要素工艺数据库和知识库",
+      "_ui": {
+        "inputType": "textfield"
+      },
+      "_valueConstraints": {
+        "requiredValue": false
+      },
+      "properties": {
+        "@type": {
+          "type": "string",
+          "format": "uri"
+        },
+        "rdfs:label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "@value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "@language": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "@value"
+      ],
+      "schema:name": "航空复合材料热压工艺全要素工艺数据库和知识库",
+      "schema:description": "航空复合材料热压工艺全要素工艺数据库和知识库",
+      "pav:createdOn": null,
+      "pav:createdBy": null,
+      "pav:lastUpdatedOn": null,
+      "oslc:modifiedBy": null,
+      "pav:version": "0.0.1",
+      "bibo:status": "bibo:draft",
+      "schema:schemaVersion": "1.6.0",
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-04/schema#"
+    },
+    "复合材料": {
+      "@id": null,
+      "@type": "https://schema.metadatacenter.org/core/TemplateElement",
+      "@context": {
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "pav": "http://purl.org/pav/",
+        "bibo": "http://purl.org/ontology/bibo/",
+        "oslc": "http://open-services.net/ns/core#",
+        "schema": "http://schema.org/",
+        "schema:name": {
+          "@type": "xsd:string"
+        },
+        "schema:description": {
+          "@type": "xsd:string"
+        },
+        "pav:createdOn": {
+          "@type": "xsd:dateTime"
+        },
+        "pav:createdBy": {
+          "@type": "@id"
+        },
+        "pav:lastUpdatedOn": {
+          "@type": "xsd:dateTime"
+        },
+        "oslc:modifiedBy": {
+          "@type": "@id"
+        }
+      },
+      "type": "object",
+      "title": "复合材料 element schema",
+      "description": "复合材料",
+      "_ui": {
+        "order": [
+          "单层板"
+        ],
+        "propertyLabels": {},
+        "propertyDescriptions": {}
+      },
+      "properties": {
+        "@context": {
+          "type": "object",
+          "properties": {},
+          "additionalProperties": false
+        },
+        "@id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "@type": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "uri"
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "format": "uri"
+              },
+              "uniqueItems": true
+            }
+          ]
+        },
+        "单层板": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "@id": null,
+            "@type": "https://schema.metadatacenter.org/core/TemplateElement",
+            "@context": {
+              "xsd": "http://www.w3.org/2001/XMLSchema#",
+              "pav": "http://purl.org/pav/",
+              "bibo": "http://purl.org/ontology/bibo/",
+              "oslc": "http://open-services.net/ns/core#",
+              "schema": "http://schema.org/",
+              "schema:name": {
+                "@type": "xsd:string"
+              },
+              "schema:description": {
+                "@type": "xsd:string"
+              },
+              "pav:createdOn": {
+                "@type": "xsd:dateTime"
+              },
+              "pav:createdBy": {
+                "@type": "@id"
+              },
+              "pav:lastUpdatedOn": {
+                "@type": "xsd:dateTime"
+              },
+              "oslc:modifiedBy": {
+                "@type": "@id"
+              }
+            },
+            "type": "object",
+            "title": "单层板 element schema",
+            "description": "单层板",
+            "_ui": {
+              "order": [
+                "材料类型",
+                "材料牌号",
+                "密度（g/cm3）",
+                "厚度（mm）",
+                "纵向拉伸强度（MPa）",
+                "纵向拉伸模量E11t（GPa）",
+                "横向拉伸强度（MPa）",
+                "横向拉伸模量E22t（GPa）",
+                "泊松比v12",
+                "纵向压缩强度（MPa）",
+                "纵向压缩模量E11c（GPa）",
+                "横向压缩强度（MPa）",
+                "横向压缩模量E22c（GPa）",
+                "纵横剪切强度（MPa）",
+                "纵横剪切弹性模量G12（GPa）",
+                "层间剪切强度（MPa）",
+                "纵向弯曲强度（MPa）",
+                "纵向弯曲弹性模量（GPa）"
+              ],
+              "propertyLabels": {},
+              "propertyDescriptions": {}
+            },
+            "properties": {
+              "@context": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              },
+              "@id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "uri"
+              },
+              "@type": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "uniqueItems": true
+                  }
+                ]
+              },
+              "材料类型": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "材料类型 field schema",
+                "description": "材料类型",
+                "_ui": {
+                  "inputType": "list"
+                },
+                "_valueConstraints": {
+                  "literals": [
+                    {
+                      "label": "其它纤维复合材料性能"
+                    },
+                    {
+                      "label": "碳纤维环氧树脂基复合材料"
+                    },
+                    {
+                      "label": "碳纤维双马来酰亚胺树脂基复合材料"
+                    },
+                    {
+                      "label": "碳纤维聚酰亚胺树脂基复合材料"
+                    },
+                    {
+                      "label": "芳纶织物复合材料"
+                    },
+                    {
+                      "label": "玻璃纤维环氧树脂基复合材料"
+                    },
+                    {
+                      "label": "玻璃纤维酚醛树脂基复合材料"
+                    },
+                    {
+                      "label": "玻璃纤维双马来酰亚胺树脂基复合材料"
+                    }
+                  ],
+                  "requiredValue": false,
+                  "multipleChoice": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "材料类型",
+                "schema:description": "材料类型",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "材料牌号": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "材料牌号 field schema",
+                "description": "材料牌号",
+                "_ui": {
+                  "inputType": "textfield"
+                },
+                "_valueConstraints": {
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "材料牌号",
+                "schema:description": "材料牌号",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "密度（g/cm3）": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "密度（g/cm3） field schema",
+                "description": "密度（g/cm3）",
+                "_ui": {
+                  "inputType": "textfield"
+                },
+                "_valueConstraints": {
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "密度（g/cm3）",
+                "schema:description": "密度（g/cm3）",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "厚度（mm）": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "厚度（mm） field schema",
+                "description": "厚度（mm）",
+                "_ui": {
+                  "inputType": "textfield"
+                },
+                "_valueConstraints": {
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "厚度（mm）",
+                "schema:description": "厚度（mm）",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "纵向拉伸强度（MPa）": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "纵向拉伸强度（MPa） field schema",
+                "description": "纵向拉伸强度（MPa）",
+                "_ui": {
+                  "inputType": "textfield"
+                },
+                "_valueConstraints": {
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "纵向拉伸强度（MPa）",
+                "schema:description": "纵向拉伸强度（MPa）",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "纵向拉伸模量E11t（GPa）": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "纵向拉伸模量E11t（GPa） field schema",
+                "description": "纵向拉伸模量E11t（GPa）",
+                "_ui": {
+                  "inputType": "textfield"
+                },
+                "_valueConstraints": {
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "纵向拉伸模量E11t（GPa）",
+                "schema:description": "纵向拉伸模量E11t（GPa）",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "横向拉伸强度（MPa）": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "横向拉伸强度（MPa） field schema",
+                "description": "横向拉伸强度（MPa）",
+                "_ui": {
+                  "inputType": "textfield"
+                },
+                "_valueConstraints": {
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "横向拉伸强度（MPa）",
+                "schema:description": "横向拉伸强度（MPa）",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "横向拉伸模量E22t（GPa）": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "横向拉伸模量E22t（GPa） field schema",
+                "description": "横向拉伸模量E22t（GPa）",
+                "_ui": {
+                  "inputType": "textfield"
+                },
+                "_valueConstraints": {
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "横向拉伸模量E22t（GPa）",
+                "schema:description": "横向拉伸模量E22t（GPa）",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "泊松比v12": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "泊松比v12 field schema",
+                "description": "泊松比v12",
+                "_ui": {
+                  "inputType": "textfield"
+                },
+                "_valueConstraints": {
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "泊松比v12",
+                "schema:description": "泊松比v12",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "纵向压缩强度（MPa）": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "纵向压缩强度（MPa） field schema",
+                "description": "纵向压缩强度（MPa）",
+                "_ui": {
+                  "inputType": "textfield"
+                },
+                "_valueConstraints": {
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "纵向压缩强度（MPa）",
+                "schema:description": "纵向压缩强度（MPa）",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "纵向压缩模量E11c（GPa）": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "纵向压缩模量E11c（GPa） field schema",
+                "description": "纵向压缩模量E11c（GPa）",
+                "_ui": {
+                  "inputType": "textfield"
+                },
+                "_valueConstraints": {
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "纵向压缩模量E11c（GPa）",
+                "schema:description": "纵向压缩模量E11c（GPa）",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "横向压缩强度（MPa）": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "横向压缩强度（MPa） field schema",
+                "description": "横向压缩强度（MPa）",
+                "_ui": {
+                  "inputType": "textfield"
+                },
+                "_valueConstraints": {
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "横向压缩强度（MPa）",
+                "schema:description": "横向压缩强度（MPa）",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "横向压缩模量E22c（GPa）": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "横向压缩模量E22c（GPa） field schema",
+                "description": "横向压缩模量E22c（GPa）",
+                "_ui": {
+                  "inputType": "textfield"
+                },
+                "_valueConstraints": {
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "横向压缩模量E22c（GPa）",
+                "schema:description": "横向压缩模量E22c（GPa）",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "纵横剪切强度（MPa）": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "纵横剪切强度（MPa） field schema",
+                "description": "纵横剪切强度（MPa）",
+                "_ui": {
+                  "inputType": "textfield"
+                },
+                "_valueConstraints": {
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "纵横剪切强度（MPa）",
+                "schema:description": "纵横剪切强度（MPa）",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "纵横剪切弹性模量G12（GPa）": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "纵横剪切弹性模量G12（GPa） field schema",
+                "description": "纵横剪切弹性模量G12（GPa）",
+                "_ui": {
+                  "inputType": "textfield"
+                },
+                "_valueConstraints": {
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "纵横剪切弹性模量G12（GPa）",
+                "schema:description": "纵横剪切弹性模量G12（GPa）",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "层间剪切强度（MPa）": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "层间剪切强度（MPa） field schema",
+                "description": "层间剪切强度（MPa）",
+                "_ui": {
+                  "inputType": "textfield"
+                },
+                "_valueConstraints": {
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "层间剪切强度（MPa）",
+                "schema:description": "层间剪切强度（MPa）",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "纵向弯曲强度（MPa）": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "纵向弯曲强度（MPa） field schema",
+                "description": "纵向弯曲强度（MPa）",
+                "_ui": {
+                  "inputType": "textfield"
+                },
+                "_valueConstraints": {
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "纵向弯曲强度（MPa）",
+                "schema:description": "纵向弯曲强度（MPa）",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "纵向弯曲弹性模量（GPa）": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "纵向弯曲弹性模量（GPa） field schema",
+                "description": "纵向弯曲弹性模量（GPa）",
+                "_ui": {
+                  "inputType": "textfield"
+                },
+                "_valueConstraints": {
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "纵向弯曲弹性模量（GPa）",
+                "schema:description": "纵向弯曲弹性模量（GPa）",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              }
+            },
+            "required": [
+              "@context",
+              "@id",
+              "材料类型",
+              "材料牌号",
+              "密度（g/cm3）",
+              "厚度（mm）",
+              "纵向拉伸强度（MPa）",
+              "纵向拉伸模量E11t（GPa）",
+              "横向拉伸强度（MPa）",
+              "横向拉伸模量E22t（GPa）",
+              "泊松比v12",
+              "纵向压缩强度（MPa）",
+              "纵向压缩模量E11c（GPa）",
+              "横向压缩强度（MPa）",
+              "横向压缩模量E22c（GPa）",
+              "纵横剪切强度（MPa）",
+              "纵横剪切弹性模量G12（GPa）",
+              "层间剪切强度（MPa）",
+              "纵向弯曲强度（MPa）",
+              "纵向弯曲弹性模量（GPa）"
+            ],
+            "schema:name": "单层板",
+            "schema:description": "单层板",
+            "pav:createdOn": null,
+            "pav:createdBy": null,
+            "pav:lastUpdatedOn": null,
+            "oslc:modifiedBy": null,
+            "pav:version": "0.0.1",
+            "bibo:status": "bibo:draft",
+            "schema:schemaVersion": "1.6.0",
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-04/schema#"
+          }
+        }
+      },
+      "required": [
+        "@context",
+        "@id",
+        "单层板"
+      ],
+      "schema:name": "复合材料",
+      "schema:description": "复合材料",
+      "pav:createdOn": null,
+      "pav:createdBy": null,
+      "pav:lastUpdatedOn": null,
+      "oslc:modifiedBy": null,
+      "pav:version": "0.0.1",
+      "bibo:status": "bibo:draft",
+      "schema:schemaVersion": "1.6.0",
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-04/schema#"
+    }
+  },
+  "required": [
+    "@context",
+    "@id",
+    "schema:isBasedOn",
+    "schema:name",
+    "schema:description",
+    "pav:createdOn",
+    "pav:createdBy",
+    "pav:lastUpdatedOn",
+    "oslc:modifiedBy",
+    "航空复合材料热压工艺全要素工艺数据库和知识库",
+    "复合材料"
+  ],
+  "additionalProperties": false,
+  "schema:name": "高分子基复合材料-复合材料-单层板",
+  "schema:description": "连续纤维增强树脂基复合材料：复合材料-单层板",
+  "pav:createdOn": null,
+  "pav:createdBy": null,
+  "pav:lastUpdatedOn": null,
+  "oslc:modifiedBy": null,
+  "pav:version": "0.0.1",
+  "bibo:status": "bibo:draft",
+  "schema:schemaVersion": "1.6.0",
+  "schema:identifier": "DCQL-RQ4:1619",
+  "$schema": "http://json-schema.org/draft-04/schema#"
+}

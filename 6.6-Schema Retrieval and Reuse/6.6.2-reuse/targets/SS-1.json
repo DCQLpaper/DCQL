@@ -1,0 +1,316 @@
+{
+  "template_id": "EXPLORATORY-SS-1",
+  "domain": "stainless-steel",
+  "fields": {
+    "title": "批次成分、热处理与力学试验",
+    "abstract": "用牌号与批次关联实测成分、热处理状态和对应的拉伸与硬度记录；试验结果同时记录温度。",
+    "category": 234,
+    "content": {
+      "_ord": [
+        "不锈钢牌号",
+        "成分",
+        "试样状态及热处理方式",
+        "力学性能",
+        "材料批号",
+        "拉伸试验标准"
+      ],
+      "成分": {
+        "r": false,
+        "type": "Table",
+        "misc": {
+          "C": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "%"
+            }
+          },
+          "N": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "%"
+            }
+          },
+          "P": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "%"
+            }
+          },
+          "S": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "%"
+            }
+          },
+          "Cr": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "%"
+            }
+          },
+          "Cu": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "%"
+            }
+          },
+          "Mn": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "%"
+            }
+          },
+          "Mo": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "%"
+            }
+          },
+          "Ni": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "%"
+            }
+          },
+          "Si": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "%"
+            }
+          },
+          "_head": [
+            "C",
+            "C范围",
+            "Ni",
+            "Ni范围",
+            "Mn",
+            "Mn范围",
+            "Mo",
+            "Mo范围",
+            "Cr",
+            "Cr范围",
+            "N",
+            "N范围",
+            "S",
+            "S范围",
+            "P",
+            "P范围",
+            "Si",
+            "Si范围",
+            "Cu",
+            "Cu范围"
+          ],
+          "C范围": {
+            "r": false,
+            "type": "Range",
+            "misc": {
+              "type": 0,
+              "unit": "%"
+            }
+          },
+          "N范围": {
+            "r": false,
+            "type": "Range",
+            "misc": {
+              "type": 0,
+              "unit": "%"
+            }
+          },
+          "P范围": {
+            "r": false,
+            "type": "Range",
+            "misc": {
+              "type": 0,
+              "unit": "%"
+            }
+          },
+          "S范围": {
+            "r": false,
+            "type": "Range",
+            "misc": {
+              "type": 0,
+              "unit": "%"
+            }
+          },
+          "Cr范围": {
+            "r": false,
+            "type": "Range",
+            "misc": {
+              "type": 0,
+              "unit": "%"
+            }
+          },
+          "Cu范围": {
+            "r": false,
+            "type": "Range",
+            "misc": {
+              "type": 0,
+              "unit": "%"
+            }
+          },
+          "Mn范围": {
+            "r": false,
+            "type": "Range",
+            "misc": {
+              "type": 0,
+              "unit": "%"
+            }
+          },
+          "Mo范围": {
+            "r": false,
+            "type": "Range",
+            "misc": {
+              "type": 0,
+              "unit": "%"
+            }
+          },
+          "Ni范围": {
+            "r": false,
+            "type": "Range",
+            "misc": {
+              "type": 0,
+              "unit": "%"
+            }
+          },
+          "Si范围": {
+            "r": false,
+            "type": "Range",
+            "misc": {
+              "type": 0,
+              "unit": "%"
+            }
+          }
+        }
+      },
+      "力学性能": {
+        "r": false,
+        "type": "Table",
+        "misc": {
+          "_head": [
+            "断面收缩率",
+            "断后伸长率",
+            "屈服强度",
+            "抗拉强度",
+            "布氏硬度",
+            "洛氏硬度",
+            "维氏硬度",
+            "状态编号",
+            "试样编号",
+            "拉伸试验温度"
+          ],
+          "屈服强度": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "MPa"
+            }
+          },
+          "布氏硬度": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "抗拉强度": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "MPa"
+            }
+          },
+          "洛氏硬度": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "维氏硬度": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "断后伸长率": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "%"
+            }
+          },
+          "断面收缩率": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "%"
+            }
+          },
+          "状态编号": {
+            "type": "String",
+            "r": true,
+            "misc": {}
+          },
+          "试样编号": {
+            "type": "String",
+            "r": true,
+            "misc": {}
+          },
+          "拉伸试验温度": {
+            "type": "Number",
+            "r": false,
+            "misc": {
+              "unit": "℃"
+            }
+          }
+        }
+      },
+      "不锈钢牌号": {
+        "r": false,
+        "type": "String",
+        "misc": {}
+      },
+      "试样状态及热处理方式": {
+        "r": false,
+        "type": "Table",
+        "misc": {
+          "_head": [
+            "试样形状",
+            "热处理方式",
+            "状态编号"
+          ],
+          "试样形状": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "热处理方式": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "状态编号": {
+            "type": "String",
+            "r": true,
+            "misc": {}
+          }
+        }
+      },
+      "材料批号": {
+        "type": "String",
+        "r": true,
+        "misc": {}
+      },
+      "拉伸试验标准": {
+        "type": "String",
+        "r": false,
+        "misc": {}
+      }
+    }
+  }
+}

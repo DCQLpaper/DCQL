@@ -1,0 +1,3316 @@
+{
+  "@id": null,
+  "@type": "https://schema.metadatacenter.org/core/Template",
+  "@context": {
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "pav": "http://purl.org/pav/",
+    "bibo": "http://purl.org/ontology/bibo/",
+    "oslc": "http://open-services.net/ns/core#",
+    "schema": "http://schema.org/",
+    "schema:name": {
+      "@type": "xsd:string"
+    },
+    "schema:description": {
+      "@type": "xsd:string"
+    },
+    "pav:createdOn": {
+      "@type": "xsd:dateTime"
+    },
+    "pav:createdBy": {
+      "@type": "@id"
+    },
+    "pav:lastUpdatedOn": {
+      "@type": "xsd:dateTime"
+    },
+    "oslc:modifiedBy": {
+      "@type": "@id"
+    }
+  },
+  "type": "object",
+  "title": "高分子聚合物服役性能 template schema",
+  "description": "高分子聚合物服役性能",
+  "_ui": {
+    "order": [
+      "高分子聚合物服役性能",
+      "高分子聚合物"
+    ],
+    "propertyLabels": {},
+    "propertyDescriptions": {}
+  },
+  "properties": {
+    "@context": {
+      "type": "object",
+      "properties": {
+        "_annotations": {
+          "type": "string",
+          "enum": [
+            "@nest"
+          ]
+        },
+        "rdfs": {
+          "type": "string",
+          "format": "uri",
+          "enum": [
+            "http://www.w3.org/2000/01/rdf-schema#"
+          ]
+        },
+        "xsd": {
+          "type": "string",
+          "format": "uri",
+          "enum": [
+            "http://www.w3.org/2001/XMLSchema#"
+          ]
+        },
+        "pav": {
+          "type": "string",
+          "format": "uri",
+          "enum": [
+            "http://purl.org/pav/"
+          ]
+        },
+        "schema": {
+          "type": "string",
+          "format": "uri",
+          "enum": [
+            "http://schema.org/"
+          ]
+        },
+        "oslc": {
+          "type": "string",
+          "format": "uri",
+          "enum": [
+            "http://open-services.net/ns/core#"
+          ]
+        },
+        "skos": {
+          "type": "string",
+          "format": "uri",
+          "enum": [
+            "http://www.w3.org/2004/02/skos/core#"
+          ]
+        },
+        "rdfs:label": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "xsd:string"
+              ]
+            }
+          }
+        },
+        "schema:isBasedOn": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "@id"
+              ]
+            }
+          }
+        },
+        "schema:name": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "xsd:string"
+              ]
+            }
+          }
+        },
+        "schema:description": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "xsd:string"
+              ]
+            }
+          }
+        },
+        "pav:derivedFrom": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "@id"
+              ]
+            }
+          }
+        },
+        "pav:createdOn": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "xsd:dateTime"
+              ]
+            }
+          }
+        },
+        "pav:createdBy": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "@id"
+              ]
+            }
+          }
+        },
+        "pav:lastUpdatedOn": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "xsd:dateTime"
+              ]
+            }
+          }
+        },
+        "oslc:modifiedBy": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "@id"
+              ]
+            }
+          }
+        },
+        "skos:notation": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "xsd:string"
+              ]
+            }
+          }
+        }
+      },
+      "required": [
+        "xsd",
+        "pav",
+        "schema",
+        "oslc",
+        "schema:isBasedOn",
+        "schema:name",
+        "schema:description",
+        "pav:createdOn",
+        "pav:createdBy",
+        "pav:lastUpdatedOn",
+        "oslc:modifiedBy"
+      ],
+      "additionalProperties": false
+    },
+    "@id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "@type": {
+      "oneOf": [
+        {
+          "type": "string",
+          "format": "uri"
+        },
+        {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "format": "uri"
+          },
+          "uniqueItems": true
+        }
+      ]
+    },
+    "schema:isBasedOn": {
+      "type": "string",
+      "format": "uri"
+    },
+    "schema:name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema:description": {
+      "type": "string"
+    },
+    "pav:derivedFrom": {
+      "type": "string",
+      "format": "uri"
+    },
+    "pav:createdOn": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "pav:createdBy": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "pav:lastUpdatedOn": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "oslc:modifiedBy": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "_annotations": {
+      "type": "object",
+      "patternProperties": {
+        "^.+$": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "@id": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              },
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "@value": {
+                  "type": [
+                    "string",
+                    "number",
+                    "boolean",
+                    "null"
+                  ]
+                }
+              },
+              "additionalProperties": false
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "高分子聚合物服役性能": {
+      "@id": null,
+      "@type": "https://schema.metadatacenter.org/core/TemplateField",
+      "@context": {
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "pav": "http://purl.org/pav/",
+        "bibo": "http://purl.org/ontology/bibo/",
+        "oslc": "http://open-services.net/ns/core#",
+        "schema": "http://schema.org/",
+        "skos": "http://www.w3.org/2004/02/skos/core#",
+        "schema:name": {
+          "@type": "xsd:string"
+        },
+        "schema:description": {
+          "@type": "xsd:string"
+        },
+        "skos:prefLabel": {
+          "@type": "xsd:string"
+        },
+        "skos:altLabel": {
+          "@type": "xsd:string"
+        },
+        "pav:createdOn": {
+          "@type": "xsd:dateTime"
+        },
+        "pav:createdBy": {
+          "@type": "@id"
+        },
+        "pav:lastUpdatedOn": {
+          "@type": "xsd:dateTime"
+        },
+        "oslc:modifiedBy": {
+          "@type": "@id"
+        }
+      },
+      "type": "object",
+      "title": "高分子聚合物服役性能 field schema",
+      "description": "高分子聚合物服役性能",
+      "_ui": {
+        "inputType": "textfield"
+      },
+      "_valueConstraints": {
+        "requiredValue": true
+      },
+      "properties": {
+        "@type": {
+          "type": "string",
+          "format": "uri"
+        },
+        "rdfs:label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "@value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "@language": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "@value"
+      ],
+      "schema:name": "高分子聚合物服役性能",
+      "schema:description": "高分子聚合物服役性能",
+      "pav:createdOn": null,
+      "pav:createdBy": null,
+      "pav:lastUpdatedOn": null,
+      "oslc:modifiedBy": null,
+      "pav:version": "0.0.1",
+      "bibo:status": "bibo:draft",
+      "schema:schemaVersion": "1.6.0",
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-04/schema#"
+    },
+    "高分子聚合物": {
+      "@id": null,
+      "@type": "https://schema.metadatacenter.org/core/TemplateElement",
+      "@context": {
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "pav": "http://purl.org/pav/",
+        "bibo": "http://purl.org/ontology/bibo/",
+        "oslc": "http://open-services.net/ns/core#",
+        "schema": "http://schema.org/",
+        "schema:name": {
+          "@type": "xsd:string"
+        },
+        "schema:description": {
+          "@type": "xsd:string"
+        },
+        "pav:createdOn": {
+          "@type": "xsd:dateTime"
+        },
+        "pav:createdBy": {
+          "@type": "@id"
+        },
+        "pav:lastUpdatedOn": {
+          "@type": "xsd:dateTime"
+        },
+        "oslc:modifiedBy": {
+          "@type": "@id"
+        }
+      },
+      "type": "object",
+      "title": "高分子聚合物 element schema",
+      "description": "高分子聚合物",
+      "_ui": {
+        "order": [
+          "环氧树脂涂层"
+        ],
+        "propertyLabels": {},
+        "propertyDescriptions": {}
+      },
+      "properties": {
+        "@context": {
+          "type": "object",
+          "properties": {},
+          "additionalProperties": false
+        },
+        "@id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "@type": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "uri"
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "format": "uri"
+              },
+              "uniqueItems": true
+            }
+          ]
+        },
+        "环氧树脂涂层": {
+          "@id": null,
+          "@type": "https://schema.metadatacenter.org/core/TemplateElement",
+          "@context": {
+            "xsd": "http://www.w3.org/2001/XMLSchema#",
+            "pav": "http://purl.org/pav/",
+            "bibo": "http://purl.org/ontology/bibo/",
+            "oslc": "http://open-services.net/ns/core#",
+            "schema": "http://schema.org/",
+            "schema:name": {
+              "@type": "xsd:string"
+            },
+            "schema:description": {
+              "@type": "xsd:string"
+            },
+            "pav:createdOn": {
+              "@type": "xsd:dateTime"
+            },
+            "pav:createdBy": {
+              "@type": "@id"
+            },
+            "pav:lastUpdatedOn": {
+              "@type": "xsd:dateTime"
+            },
+            "oslc:modifiedBy": {
+              "@type": "@id"
+            }
+          },
+          "type": "object",
+          "title": "环氧树脂涂层 element schema",
+          "description": "环氧树脂涂层",
+          "_ui": {
+            "order": [
+              "单体名称",
+              "单体分子式",
+              "单体分子量",
+              "单体熔点",
+              "固化剂类别",
+              "溶剂类别",
+              "聚合方式",
+              "聚合物分子量",
+              "固化方式",
+              "填料名称",
+              "填料型号",
+              "填料化学成分",
+              "填料吸油值",
+              "填料粒径分布",
+              "树脂漆类型",
+              "树脂漆细度",
+              "树脂漆固含量",
+              "树脂漆稳定性",
+              "树脂漆柔韧性",
+              "树脂漆耐冲击",
+              "树脂漆附着力",
+              "树脂漆硬度",
+              "树脂漆厚度",
+              "树脂漆服役场景",
+              "树脂漆服役条件",
+              "树脂漆服役时间",
+              "树脂漆色差",
+              "树脂漆阻抗",
+              "树脂漆腐蚀电流",
+              "树脂漆宏观形貌",
+              "树脂漆防污效率"
+            ],
+            "propertyLabels": {},
+            "propertyDescriptions": {}
+          },
+          "properties": {
+            "@context": {
+              "type": "object",
+              "properties": {},
+              "additionalProperties": false
+            },
+            "@id": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "uri"
+            },
+            "@type": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "format": "uri"
+                },
+                {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "uniqueItems": true
+                }
+              ]
+            },
+            "单体名称": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "单体名称 field schema",
+              "description": "单体名称",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "单体名称",
+              "schema:description": "单体名称",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "单体分子式": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "单体分子式 field schema",
+              "description": "单体分子式",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "单体分子式",
+              "schema:description": "单体分子式",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "单体分子量": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "单体分子量 field schema",
+              "description": "单体分子量",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "unitOfMeasure": "Da",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "单体分子量",
+              "schema:description": "单体分子量",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "单体熔点": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "单体熔点 field schema",
+              "description": "单体熔点",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "unitOfMeasure": "℃",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "单体熔点",
+              "schema:description": "单体熔点",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "固化剂类别": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "固化剂类别 field schema",
+              "description": "固化剂类别",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "固化剂类别",
+              "schema:description": "固化剂类别",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "溶剂类别": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "溶剂类别 field schema",
+              "description": "溶剂类别",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "溶剂类别",
+              "schema:description": "溶剂类别",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "聚合方式": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "聚合方式 field schema",
+              "description": "聚合方式",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "聚合方式",
+              "schema:description": "聚合方式",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "聚合物分子量": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "聚合物分子量 field schema",
+              "description": "聚合物分子量",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "unitOfMeasure": "Da",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "聚合物分子量",
+              "schema:description": "聚合物分子量",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "固化方式": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "固化方式 field schema",
+              "description": "固化方式",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "固化方式",
+              "schema:description": "固化方式",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "填料名称": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "填料名称 field schema",
+              "description": "填料名称",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "填料名称",
+              "schema:description": "填料名称",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "填料型号": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "填料型号 field schema",
+              "description": "填料型号",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "填料型号",
+              "schema:description": "填料型号",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "填料化学成分": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "填料化学成分 field schema",
+              "description": "填料化学成分",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "填料化学成分",
+              "schema:description": "填料化学成分",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "填料吸油值": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "填料吸油值 field schema",
+              "description": "填料吸油值",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "填料吸油值",
+              "schema:description": "填料吸油值",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "填料粒径分布": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "填料粒径分布 field schema",
+              "description": "填料粒径分布",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "填料粒径分布",
+              "schema:description": "填料粒径分布",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "树脂漆类型": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "树脂漆类型 field schema",
+              "description": "树脂漆类型",
+              "_ui": {
+                "inputType": "list"
+              },
+              "_valueConstraints": {
+                "literals": [
+                  {
+                    "label": "底漆"
+                  },
+                  {
+                    "label": "面漆"
+                  },
+                  {
+                    "label": "中间漆"
+                  }
+                ],
+                "requiredValue": false,
+                "multipleChoice": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "树脂漆类型",
+              "schema:description": "树脂漆类型",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "树脂漆细度": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "树脂漆细度 field schema",
+              "description": "树脂漆细度",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "unitOfMeasure": "μm",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "树脂漆细度",
+              "schema:description": "树脂漆细度",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "树脂漆固含量": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "树脂漆固含量 field schema",
+              "description": "树脂漆固含量",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "unitOfMeasure": "%",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "树脂漆固含量",
+              "schema:description": "树脂漆固含量",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "树脂漆稳定性": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "树脂漆稳定性 field schema",
+              "description": "树脂漆稳定性",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "树脂漆稳定性",
+              "schema:description": "树脂漆稳定性",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "树脂漆柔韧性": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "树脂漆柔韧性 field schema",
+              "description": "树脂漆柔韧性",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "unitOfMeasure": "mm",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "树脂漆柔韧性",
+              "schema:description": "树脂漆柔韧性",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "树脂漆耐冲击": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "树脂漆耐冲击 field schema",
+              "description": "树脂漆耐冲击",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "unitOfMeasure": "cm",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "树脂漆耐冲击",
+              "schema:description": "树脂漆耐冲击",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "树脂漆附着力": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "树脂漆附着力 field schema",
+              "description": "树脂漆附着力",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "unitOfMeasure": "级",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "树脂漆附着力",
+              "schema:description": "树脂漆附着力",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "树脂漆硬度": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "树脂漆硬度 field schema",
+              "description": "树脂漆硬度",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "树脂漆硬度",
+              "schema:description": "树脂漆硬度",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "树脂漆厚度": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "树脂漆厚度 field schema",
+              "description": "树脂漆厚度",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "unitOfMeasure": "μm",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "树脂漆厚度",
+              "schema:description": "树脂漆厚度",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "树脂漆服役场景": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "树脂漆服役场景 field schema",
+              "description": "树脂漆服役场景",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "树脂漆服役场景",
+              "schema:description": "树脂漆服役场景",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "树脂漆服役条件": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "树脂漆服役条件 field schema",
+              "description": "树脂漆服役条件",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "树脂漆服役条件",
+              "schema:description": "树脂漆服役条件",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "树脂漆服役时间": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "树脂漆服役时间 field schema",
+              "description": "树脂漆服役时间",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "unitOfMeasure": "天",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "树脂漆服役时间",
+              "schema:description": "树脂漆服役时间",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "树脂漆色差": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "树脂漆色差 field schema",
+              "description": "树脂漆色差",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "unitOfMeasure": "Delta E",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "树脂漆色差",
+              "schema:description": "树脂漆色差",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "树脂漆阻抗": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "树脂漆阻抗 field schema",
+              "description": "树脂漆阻抗",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "unitOfMeasure": "Ω·cm2",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "树脂漆阻抗",
+              "schema:description": "树脂漆阻抗",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "树脂漆腐蚀电流": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "树脂漆腐蚀电流 field schema",
+              "description": "树脂漆腐蚀电流",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "unitOfMeasure": "μA",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "树脂漆腐蚀电流",
+              "schema:description": "树脂漆腐蚀电流",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "树脂漆宏观形貌": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "树脂漆宏观形貌 field schema",
+              "description": "Image reference",
+              "_ui": {
+                "inputType": "link"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "@id": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "skos:notation": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "schema:name": "树脂漆宏观形貌",
+              "schema:description": "Image reference",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "树脂漆防污效率": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "树脂漆防污效率 field schema",
+              "description": "树脂漆防污效率",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "树脂漆防污效率",
+              "schema:description": "树脂漆防污效率",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            }
+          },
+          "required": [
+            "@context",
+            "@id",
+            "单体名称",
+            "单体分子式",
+            "单体分子量",
+            "单体熔点",
+            "固化剂类别",
+            "溶剂类别",
+            "聚合方式",
+            "聚合物分子量",
+            "固化方式",
+            "填料名称",
+            "填料型号",
+            "填料化学成分",
+            "填料吸油值",
+            "填料粒径分布",
+            "树脂漆类型",
+            "树脂漆细度",
+            "树脂漆固含量",
+            "树脂漆稳定性",
+            "树脂漆柔韧性",
+            "树脂漆耐冲击",
+            "树脂漆附着力",
+            "树脂漆硬度",
+            "树脂漆厚度",
+            "树脂漆服役场景",
+            "树脂漆服役条件",
+            "树脂漆服役时间",
+            "树脂漆色差",
+            "树脂漆阻抗",
+            "树脂漆腐蚀电流",
+            "树脂漆宏观形貌",
+            "树脂漆防污效率"
+          ],
+          "schema:name": "环氧树脂涂层",
+          "schema:description": "环氧树脂涂层",
+          "pav:createdOn": null,
+          "pav:createdBy": null,
+          "pav:lastUpdatedOn": null,
+          "oslc:modifiedBy": null,
+          "pav:version": "0.0.1",
+          "bibo:status": "bibo:draft",
+          "schema:schemaVersion": "1.6.0",
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-04/schema#"
+        }
+      },
+      "required": [
+        "@context",
+        "@id",
+        "环氧树脂涂层"
+      ],
+      "schema:name": "高分子聚合物",
+      "schema:description": "高分子聚合物",
+      "pav:createdOn": null,
+      "pav:createdBy": null,
+      "pav:lastUpdatedOn": null,
+      "oslc:modifiedBy": null,
+      "pav:version": "0.0.1",
+      "bibo:status": "bibo:draft",
+      "schema:schemaVersion": "1.6.0",
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-04/schema#"
+    }
+  },
+  "required": [
+    "@context",
+    "@id",
+    "schema:isBasedOn",
+    "schema:name",
+    "schema:description",
+    "pav:createdOn",
+    "pav:createdBy",
+    "pav:lastUpdatedOn",
+    "oslc:modifiedBy",
+    "高分子聚合物服役性能",
+    "高分子聚合物"
+  ],
+  "additionalProperties": false,
+  "schema:name": "高分子聚合物服役性能",
+  "schema:description": "高分子聚合物服役性能",
+  "pav:createdOn": null,
+  "pav:createdBy": null,
+  "pav:lastUpdatedOn": null,
+  "oslc:modifiedBy": null,
+  "pav:version": "0.0.1",
+  "bibo:status": "bibo:draft",
+  "schema:schemaVersion": "1.6.0",
+  "schema:identifier": "DCQL-RQ4:5012",
+  "$schema": "http://json-schema.org/draft-04/schema#"
+}

@@ -1,0 +1,6 @@
+scope,system,tasks,cold_mean_ms,warm_mean_ms,source
+all_10,DCQL,10,3.575,2.831,NMDMS experiment summary reported by the authors
+all_10,PostgreSQL,10,4.406,2.266,samples.csv
+common_4,DCQL,4,3.563,2.125,NMDMS experiment summary reported by the authors
+common_4,PostgreSQL,4,4.677,2.533,samples.csv
+common_4,CEDAR OpenSearch,4,4.688,4.250,samples.csv

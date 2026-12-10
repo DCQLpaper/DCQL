@@ -1,0 +1,4 @@
+{
+  "q1-independent-any.dcql": ["split-match", "same-row-match"],
+  "q2-same-row-any.dcql": ["same-row-match"]
+}

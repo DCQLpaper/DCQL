@@ -1,0 +1,92 @@
+{
+  "template_id": "EXPLORATORY-OP-1",
+  "domain": "organic-polymer",
+  "fields": {
+    "title": "聚合物批次的 DSC 扫描与历史 Tg 记录",
+    "abstract": "关联聚合物与批次，保存 DSC 扫描和仪器信息，保留原始 Tg 文字记录及用于比较的数值 Tg，按需记录可测熔融参数。",
+    "category": 54,
+    "content": {
+      "_ord": [
+        "高聚物名称",
+        "Tg，℃",
+        "材料批号",
+        "DSC扫描条件",
+        "熔融温度",
+        "熔融焓",
+        "玻璃化转变温度"
+      ],
+      "Tg，℃": {
+        "type": "String",
+        "r": false,
+        "misc": {}
+      },
+      "高聚物名称": {
+        "r": true,
+        "type": "String",
+        "misc": {}
+      },
+      "材料批号": {
+        "type": "String",
+        "r": true,
+        "misc": {}
+      },
+      "DSC扫描条件": {
+        "type": "Container",
+        "r": true,
+        "misc": {
+          "_ord": [
+            "升温速率",
+            "扫描循环",
+            "原始热流文件",
+            "仪器型号"
+          ],
+          "升温速率": {
+            "type": "Number",
+            "r": true,
+            "misc": {
+              "unit": "K/min"
+            }
+          },
+          "扫描循环": {
+            "type": "Number",
+            "r": true,
+            "misc": {}
+          },
+          "原始热流文件": {
+            "type": "File",
+            "r": false,
+            "misc": {
+              "multi": false
+            }
+          },
+          "仪器型号": {
+            "type": "String",
+            "r": false,
+            "misc": {}
+          }
+        }
+      },
+      "熔融温度": {
+        "type": "Number",
+        "r": false,
+        "misc": {
+          "unit": "℃"
+        }
+      },
+      "熔融焓": {
+        "type": "Number",
+        "r": false,
+        "misc": {
+          "unit": "J/g"
+        }
+      },
+      "玻璃化转变温度": {
+        "type": "Number",
+        "r": true,
+        "misc": {
+          "unit": "℃"
+        }
+      }
+    }
+  }
+}

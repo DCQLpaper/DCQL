@@ -1,0 +1,111 @@
+{
+  "track_total_hits": false,
+  "_source": [
+    "case_id"
+  ],
+  "query": {
+    "bool": {
+      "filter": [
+        {
+          "terms": {
+            "project.project_id": [
+              "TCGA-KIRC",
+              "TARGET-WT"
+            ]
+          }
+        },
+        {
+          "bool": {
+            "minimum_should_match": 1,
+            "should": [
+              {
+                "term": {
+                  "demographic.vital_status": "Dead"
+                }
+              },
+              {
+                "nested": {
+                  "path": "diagnoses",
+                  "query": {
+                    "bool": {
+                      "filter": [
+                        {
+                          "term": {
+                            "diagnoses.vital_status": "Dead"
+                          }
+                        },
+                        {
+                          "match_phrase": {
+                            "diagnoses.primary_diagnosis": "renal cell carcinoma"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "nested": {
+            "path": "samples",
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "term": {
+                      "samples.sample_type": "Primary Tumor"
+                    }
+                  },
+                  {
+                    "terms": {
+                      "samples.preservation_method": [
+                        "Snap Frozen",
+                        "Snap-Frozen",
+                        "OCT"
+                      ]
+                    }
+                  },
+                  {
+                    "nested": {
+                      "path": "samples.portions",
+                      "query": {
+                        "nested": {
+                          "path": "samples.portions.analytes",
+                          "query": {
+                            "bool": {
+                              "filter": [
+                                {
+                                  "term": {
+                                    "samples.portions.analytes.analyte_type": "RNA"
+                                  }
+                                },
+                                {
+                                  "nested": {
+                                    "path": "samples.portions.analytes.aliquots",
+                                    "query": {
+                                      "range": {
+                                        "samples.portions.analytes.aliquots.concentration": {
+                                          "gt": 0.1
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

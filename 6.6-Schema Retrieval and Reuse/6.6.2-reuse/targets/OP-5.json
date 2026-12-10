@@ -1,0 +1,2336 @@
+{
+  "template_id": "EXPLORATORY-OP-5",
+  "domain": "organic-polymer",
+  "fields": {
+    "title": "关联制备历史的聚合物 Tg 测量",
+    "abstract": "追溯原料、工艺、微观结构和 DSC 试样来源，用扫描记录、判据和原始热流数据核验测得的 Tg，记录 DSC 所用试样质量。",
+    "category": 145,
+    "content": {
+      "_ord": [
+        "高分子材料体系名称",
+        "原料信息",
+        "加工成型工艺",
+        "微观结构表征",
+        "性能测试"
+      ],
+      "原料信息": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "编号",
+            "原料简称",
+            "生产公司",
+            "牌号",
+            "数均分子量",
+            "重均分子量",
+            "分子量分布",
+            "熔体指数",
+            "密度",
+            "组分",
+            "备注"
+          ],
+          "备注": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "密度": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "g/cm3"
+            }
+          },
+          "牌号": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "组分": {
+            "r": false,
+            "type": "Table",
+            "misc": {
+              "_head": [
+                "序号",
+                "组分名称",
+                "简称（英文）",
+                "组分含量",
+                "其它信息"
+              ],
+              "序号": {
+                "r": false,
+                "type": "String",
+                "misc": {}
+              },
+              "其它信息": {
+                "r": false,
+                "type": "String",
+                "misc": {}
+              },
+              "组分名称": {
+                "r": false,
+                "type": "String",
+                "misc": {}
+              },
+              "组分含量": {
+                "r": false,
+                "type": "String",
+                "misc": {}
+              },
+              "简称（英文）": {
+                "r": false,
+                "type": "String",
+                "misc": {}
+              }
+            }
+          },
+          "编号": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "原料简称": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "熔体指数": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "g/10min"
+            }
+          },
+          "生产公司": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "分子量分布": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "数均分子量": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "g/mol"
+            }
+          },
+          "重均分子量": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "g/mol"
+            }
+          }
+        }
+      },
+      "性能测试": {
+        "r": false,
+        "type": "Array",
+        "misc": {
+          "r": false,
+          "type": "Generator",
+          "misc": {
+            "_opt": [
+              "力学性能",
+              "热性能",
+              "流变性能",
+              "光学性能",
+              "电性能",
+              "磁性能"
+            ],
+            "热性能": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "差示扫描量热仪（DSC）",
+                  "导热测试仪",
+                  "热变形温度测试仪"
+                ],
+                "导热测试仪": {
+                  "r": false,
+                  "type": "Container",
+                  "misc": {
+                    "_ord": [
+                      "仪器厂家",
+                      "仪器型号",
+                      "测试条件",
+                      "性能参数"
+                    ],
+                    "仪器厂家": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "仪器型号": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "性能参数": {
+                      "r": false,
+                      "type": "Container",
+                      "misc": {
+                        "_ord": [
+                          "热导率",
+                          "备注"
+                        ],
+                        "备注": {
+                          "r": false,
+                          "type": "String",
+                          "misc": {}
+                        },
+                        "热导率": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": "W/(m.k)"
+                          }
+                        }
+                      }
+                    },
+                    "测试条件": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    }
+                  }
+                },
+                "热变形温度测试仪": {
+                  "r": false,
+                  "type": "Container",
+                  "misc": {
+                    "_ord": [
+                      "仪器厂家",
+                      "仪器型号",
+                      "测试条件",
+                      "性能参数"
+                    ],
+                    "仪器厂家": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "仪器型号": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "性能参数": {
+                      "r": false,
+                      "type": "Container",
+                      "misc": {
+                        "_ord": [
+                          "热变形温度",
+                          "维卡软化点",
+                          "备注"
+                        ],
+                        "备注": {
+                          "r": false,
+                          "type": "String",
+                          "misc": {}
+                        },
+                        "热变形温度": {
+                          "r": false,
+                          "type": "String",
+                          "misc": {}
+                        },
+                        "维卡软化点": {
+                          "r": false,
+                          "type": "String",
+                          "misc": {}
+                        }
+                      }
+                    },
+                    "测试条件": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    }
+                  }
+                },
+                "差示扫描量热仪（DSC）": {
+                  "r": false,
+                  "type": "Container",
+                  "misc": {
+                    "_ord": [
+                      "仪器厂家",
+                      "仪器型号",
+                      "测试条件",
+                      "性能参数",
+                      "试样质量"
+                    ],
+                    "仪器厂家": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "仪器型号": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "性能参数": {
+                      "r": false,
+                      "type": "Table",
+                      "misc": {
+                        "_head": [
+                          "玻璃化转变温度",
+                          "记忆效应熔融温度",
+                          "结晶温度",
+                          "熔融温度",
+                          "粘流温度",
+                          "结晶度",
+                          "备注",
+                          "试样编号",
+                          "试样来源",
+                          "扫描循环",
+                          "Tg取值判据",
+                          "DSC原始热流文件"
+                        ],
+                        "备注": {
+                          "r": false,
+                          "type": "String",
+                          "misc": {}
+                        },
+                        "结晶度": {
+                          "r": false,
+                          "type": "String",
+                          "misc": {}
+                        },
+                        "熔融温度": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": "℃"
+                          }
+                        },
+                        "粘流温度": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": "℃"
+                          }
+                        },
+                        "结晶温度": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": "℃"
+                          }
+                        },
+                        "玻璃化转变温度": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": "℃"
+                          }
+                        },
+                        "记忆效应熔融温度": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": "℃"
+                          }
+                        },
+                        "试样编号": {
+                          "type": "String",
+                          "r": true,
+                          "misc": {}
+                        },
+                        "试样来源": {
+                          "type": "String",
+                          "r": true,
+                          "misc": {}
+                        },
+                        "扫描循环": {
+                          "type": "Number",
+                          "r": true,
+                          "misc": {}
+                        },
+                        "Tg取值判据": {
+                          "type": "String",
+                          "r": true,
+                          "misc": {}
+                        },
+                        "DSC原始热流文件": {
+                          "type": "File",
+                          "r": true,
+                          "misc": {
+                            "multi": false
+                          }
+                        }
+                      }
+                    },
+                    "测试条件": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "试样质量": {
+                      "type": "Number",
+                      "r": false,
+                      "misc": {
+                        "unit": "mg"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "电性能": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "测试条件",
+                  "性能参数"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "性能参数": {
+                  "r": false,
+                  "type": "Table",
+                  "misc": {
+                    "_head": [
+                      "电导率",
+                      "体积电阻率",
+                      "表面电阻率",
+                      "电容",
+                      "介电常数",
+                      "介电损耗",
+                      "备注"
+                    ],
+                    "备注": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "电容": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "F"
+                      }
+                    },
+                    "电导率": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "S/m"
+                      }
+                    },
+                    "介电常数": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "C²/(N·M²）"
+                      }
+                    },
+                    "介电损耗": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "体积电阻率": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "Ωm"
+                      }
+                    },
+                    "表面电阻率": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "Ω"
+                      }
+                    }
+                  }
+                },
+                "测试条件": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                }
+              }
+            },
+            "磁性能": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "测试条件",
+                  "性能参数"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "性能参数": {
+                  "r": false,
+                  "type": "Container",
+                  "misc": {
+                    "_ord": [
+                      "磁导率",
+                      "备注"
+                    ],
+                    "备注": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "磁导率": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "H/m"
+                      }
+                    }
+                  }
+                },
+                "测试条件": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                }
+              }
+            },
+            "光学性能": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "测试条件",
+                  "性能参数"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "性能参数": {
+                  "r": false,
+                  "type": "Table",
+                  "misc": {
+                    "_head": [
+                      "透明度",
+                      "雾度",
+                      "光泽度",
+                      "折射率",
+                      "备注"
+                    ],
+                    "备注": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "雾度": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "光泽度": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "折射率": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "透明度": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    }
+                  }
+                },
+                "测试条件": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                }
+              }
+            },
+            "力学性能": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "拉伸性能",
+                  "动态力学性能",
+                  "弯曲性能",
+                  "冲击性能"
+                ],
+                "冲击性能": {
+                  "r": false,
+                  "type": "Container",
+                  "misc": {
+                    "_ord": [
+                      "仪器厂家",
+                      "仪器型号",
+                      "测试条件",
+                      "性能参数"
+                    ],
+                    "仪器厂家": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "仪器型号": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "性能参数": {
+                      "r": false,
+                      "type": "Container",
+                      "misc": {
+                        "_ord": [
+                          "冲击强度",
+                          "单位",
+                          "备注"
+                        ],
+                        "单位": {
+                          "r": false,
+                          "type": "String",
+                          "misc": {}
+                        },
+                        "备注": {
+                          "r": false,
+                          "type": "String",
+                          "misc": {}
+                        },
+                        "冲击强度": {
+                          "r": false,
+                          "type": "Range",
+                          "misc": {
+                            "type": 1,
+                            "unit": ""
+                          }
+                        }
+                      }
+                    },
+                    "测试条件": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    }
+                  }
+                },
+                "弯曲性能": {
+                  "r": false,
+                  "type": "Container",
+                  "misc": {
+                    "_ord": [
+                      "仪器厂家",
+                      "仪器型号",
+                      "测试条件",
+                      "性能参数"
+                    ],
+                    "仪器厂家": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "仪器型号": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "性能参数": {
+                      "r": false,
+                      "type": "Container",
+                      "misc": {
+                        "_ord": [
+                          "弯曲强度",
+                          "弯曲模量",
+                          "备注"
+                        ],
+                        "备注": {
+                          "r": false,
+                          "type": "String",
+                          "misc": {}
+                        },
+                        "弯曲强度": {
+                          "r": false,
+                          "type": "String",
+                          "misc": {}
+                        },
+                        "弯曲模量": {
+                          "r": false,
+                          "type": "String",
+                          "misc": {}
+                        }
+                      }
+                    },
+                    "测试条件": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    }
+                  }
+                },
+                "拉伸性能": {
+                  "r": false,
+                  "type": "Container",
+                  "misc": {
+                    "_ord": [
+                      "仪器厂家",
+                      "仪器型号",
+                      "测试条件",
+                      "性能参数"
+                    ],
+                    "仪器厂家": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "仪器型号": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "性能参数": {
+                      "r": false,
+                      "type": "Container",
+                      "misc": {
+                        "_ord": [
+                          "拉伸强度",
+                          "屈服强度",
+                          "弹性模量",
+                          "断裂伸长率",
+                          "备注"
+                        ],
+                        "备注": {
+                          "r": false,
+                          "type": "String",
+                          "misc": {}
+                        },
+                        "屈服强度": {
+                          "r": false,
+                          "type": "Range",
+                          "misc": {
+                            "type": 1,
+                            "unit": "MPa"
+                          }
+                        },
+                        "弹性模量": {
+                          "r": false,
+                          "type": "Range",
+                          "misc": {
+                            "type": 1,
+                            "unit": "MPa"
+                          }
+                        },
+                        "拉伸强度": {
+                          "r": false,
+                          "type": "Range",
+                          "misc": {
+                            "type": 1,
+                            "unit": "MPa"
+                          }
+                        },
+                        "断裂伸长率": {
+                          "r": false,
+                          "type": "Range",
+                          "misc": {
+                            "type": 1,
+                            "unit": "%"
+                          }
+                        }
+                      }
+                    },
+                    "测试条件": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    }
+                  }
+                },
+                "动态力学性能": {
+                  "r": false,
+                  "type": "Container",
+                  "misc": {
+                    "_ord": [
+                      "仪器厂家",
+                      "仪器型号",
+                      "测试条件"
+                    ],
+                    "仪器厂家": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "仪器型号": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "测试条件": {
+                      "r": false,
+                      "type": "Table",
+                      "misc": {
+                        "_head": [
+                          "储能模量",
+                          "损耗模量",
+                          "损耗因子",
+                          "动态力学热分析（DMA）图片",
+                          "备注"
+                        ],
+                        "备注": {
+                          "r": false,
+                          "type": "String",
+                          "misc": {}
+                        },
+                        "储能模量": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": "MPa"
+                          }
+                        },
+                        "损耗因子": {
+                          "r": false,
+                          "type": "String",
+                          "misc": {}
+                        },
+                        "损耗模量": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": "MPa"
+                          }
+                        },
+                        "动态力学热分析（DMA）图片": {
+                          "r": false,
+                          "type": "Image",
+                          "misc": {
+                            "multi": true
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "流变性能": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "测试条件",
+                  "性能参数"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "性能参数": {
+                  "r": false,
+                  "type": "Table",
+                  "misc": {
+                    "_head": [
+                      "剪切储能模量",
+                      "剪切损耗模量",
+                      "熔体黏度",
+                      "流变数据图片",
+                      "备注"
+                    ],
+                    "备注": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "熔体黏度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "Pa·s"
+                      }
+                    },
+                    "剪切储能模量": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "MPa"
+                      }
+                    },
+                    "剪切损耗模量": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "MPa"
+                      }
+                    },
+                    "流变数据图片": {
+                      "r": false,
+                      "type": "Image",
+                      "misc": {
+                        "multi": true
+                      }
+                    }
+                  }
+                },
+                "测试条件": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                }
+              }
+            }
+          }
+        }
+      },
+      "加工成型工艺": {
+        "r": false,
+        "type": "Array",
+        "misc": {
+          "r": false,
+          "type": "Generator",
+          "misc": {
+            "_opt": [
+              "模压成型",
+              "挤出造粒成型",
+              "注射成型",
+              "挤出流延成型",
+              "挤出流延双轴拉伸成型",
+              "挤出流延单轴拉伸成型",
+              "挤出吹膜成型"
+            ],
+            "模压成型": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "加工参数"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "加工参数": {
+                  "r": false,
+                  "type": "Container",
+                  "misc": {
+                    "_ord": [
+                      "预热时间",
+                      "预热温度 ",
+                      "模压时间",
+                      "模压温度",
+                      "模压压力",
+                      "冷却温度",
+                      "冷却时间 ",
+                      "备注"
+                    ],
+                    "备注": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "冷却温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "模压压力": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "MPa"
+                      }
+                    },
+                    "模压时间": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "min"
+                      }
+                    },
+                    "模压温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "预热时间": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "min"
+                      }
+                    },
+                    "冷却时间 ": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "min"
+                      }
+                    },
+                    "预热温度 ": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "注射成型": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "加工参数"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "加工参数": {
+                  "r": false,
+                  "type": "Container",
+                  "misc": {
+                    "_ord": [
+                      "注射速率",
+                      "注射压力",
+                      "模具温度",
+                      "机筒最高温度",
+                      "机筒最低温度",
+                      "喷嘴温度",
+                      "保压压力",
+                      "保压时间",
+                      "冷却时间",
+                      "备注"
+                    ],
+                    "备注": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "保压压力": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "MPa"
+                      }
+                    },
+                    "保压时间": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "s"
+                      }
+                    },
+                    "冷却时间": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "s"
+                      }
+                    },
+                    "喷嘴温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "模具温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "注射压力": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "MPa"
+                      }
+                    },
+                    "注射速率": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "机筒最低温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "机筒最高温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "挤出吹膜成型": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "加工参数"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "加工参数": {
+                  "r": false,
+                  "type": "Container",
+                  "misc": {
+                    "_ord": [
+                      "喂料速度",
+                      "挤出螺杆转速",
+                      "机筒最低温度",
+                      "机筒最高温度",
+                      "口模温度",
+                      "口模压力",
+                      "吹胀比",
+                      "备注"
+                    ],
+                    "备注": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "吹胀比": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "口模压力": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "MPa"
+                      }
+                    },
+                    "口模温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "喂料速度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "r/min"
+                      }
+                    },
+                    "挤出螺杆转速": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "r/min"
+                      }
+                    },
+                    "机筒最低温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "机筒最高温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "挤出流延成型": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "加工参数"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "加工参数": {
+                  "r": false,
+                  "type": "Container",
+                  "misc": {
+                    "_ord": [
+                      "喂料速度",
+                      "挤出螺杆转速",
+                      "机筒最低温度",
+                      "机筒最高温度",
+                      "口模温度",
+                      "流延辊温度",
+                      "流延辊转动速率",
+                      "流延辊转速 ",
+                      "备注"
+                    ],
+                    "备注": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "口模温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "喂料速度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "r/min"
+                      }
+                    },
+                    "流延辊温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "流延辊转速 ": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "挤出螺杆转速": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "r/min"
+                      }
+                    },
+                    "机筒最低温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "机筒最高温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "流延辊转动速率": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "r/min"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "挤出造粒成型": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "加工参数"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "加工参数": {
+                  "r": false,
+                  "type": "Container",
+                  "misc": {
+                    "_ord": [
+                      "机筒最低温度",
+                      "机筒最高温度",
+                      "口模温度",
+                      "喂料速度",
+                      "螺杆速度",
+                      "牵引速度"
+                    ],
+                    "口模温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "喂料速度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "r/min"
+                      }
+                    },
+                    "牵引速度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "cm/s"
+                      }
+                    },
+                    "螺杆速度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "r/min"
+                      }
+                    },
+                    "机筒最低温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "机筒最高温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "挤出流延单轴拉伸成型": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "加工参数"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "加工参数": {
+                  "r": false,
+                  "type": "Container",
+                  "misc": {
+                    "_ord": [
+                      "喂料速度",
+                      "挤出螺杆转速",
+                      "机筒最低温度",
+                      "机筒最高温度",
+                      "口模温度",
+                      "流延辊温度",
+                      "流延辊转速",
+                      "拉伸预热时间",
+                      "拉伸速度",
+                      "应变速率",
+                      "拉伸比",
+                      "拉伸温度",
+                      "退火温度 ",
+                      "退火时间 ",
+                      "备注"
+                    ],
+                    "备注": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "拉伸比": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "口模温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "喂料速度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "r/min"
+                      }
+                    },
+                    "应变速率": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "拉伸温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "拉伸速度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "mm/s"
+                      }
+                    },
+                    "退火时间 ": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "min"
+                      }
+                    },
+                    "退火温度 ": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "流延辊温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "流延辊转速": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "r/min"
+                      }
+                    },
+                    "拉伸预热时间": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "min"
+                      }
+                    },
+                    "挤出螺杆转速": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "r/min"
+                      }
+                    },
+                    "机筒最低温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "机筒最高温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "挤出流延双轴拉伸成型": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "加工参数"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "加工参数": {
+                  "r": false,
+                  "type": "Container",
+                  "misc": {
+                    "_ord": [
+                      "喂料速度",
+                      "挤出螺杆转速",
+                      "机筒最低温度",
+                      "机筒最高温度",
+                      "口模温度 ",
+                      "流延辊温度",
+                      "流延辊转速",
+                      "拉伸预热时间",
+                      "拉伸速度",
+                      "应变速率",
+                      "MD拉伸比",
+                      "TD拉伸比",
+                      "拉伸温度",
+                      "退火温度",
+                      "退火时间",
+                      "双轴拉伸方式",
+                      "备注"
+                    ],
+                    "备注": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "MD拉伸比": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "TD拉伸比": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "喂料速度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "r/min"
+                      }
+                    },
+                    "应变速率": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "拉伸温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "拉伸速度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "mm/s"
+                      }
+                    },
+                    "退火时间": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "min"
+                      }
+                    },
+                    "退火温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "口模温度 ": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "流延辊温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "流延辊转速": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "r/min"
+                      }
+                    },
+                    "双轴拉伸方式": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "拉伸预热时间": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "min"
+                      }
+                    },
+                    "挤出螺杆转速": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "r/min"
+                      }
+                    },
+                    "机筒最低温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "机筒最高温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "微观结构表征": {
+        "r": false,
+        "type": "Array",
+        "misc": {
+          "r": false,
+          "type": "Generator",
+          "misc": {
+            "_opt": [
+              "光学显微镜（OM）",
+              "扫描电镜（SEM）",
+              "透射电镜（TEM）",
+              "原子力显微镜（AFM）",
+              "红外光谱（IR）",
+              "宽角X射线衍射或散射（WAXD）",
+              "小角X射线衍射或散射（SAXS）",
+              "超小角X射线衍射或散射（USAXS）",
+              "小角中子散射（SANS）"
+            ],
+            "红外光谱（IR）": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "实验参数条件",
+                  "红外光谱图",
+                  "其它红外光谱数据"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "红外光谱图": {
+                  "r": false,
+                  "type": "Image",
+                  "misc": {
+                    "multi": true
+                  }
+                },
+                "实验参数条件": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "其它红外光谱数据": {
+                  "r": false,
+                  "type": "File",
+                  "misc": {
+                    "multi": true
+                  }
+                }
+              }
+            },
+            "扫描电镜（SEM）": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "实验参数条件",
+                  "带标尺的扫描电镜图片",
+                  "带标尺的扫描电镜图片集",
+                  "备注"
+                ],
+                "备注": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "实验参数条件": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "带标尺的扫描电镜图片": {
+                  "r": false,
+                  "type": "Image",
+                  "misc": {
+                    "multi": true
+                  }
+                },
+                "带标尺的扫描电镜图片集": {
+                  "r": false,
+                  "type": "File",
+                  "misc": {
+                    "multi": true
+                  }
+                }
+              }
+            },
+            "透射电镜（TEM）": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "实验参数条件",
+                  "带标尺的透射电镜图片",
+                  "带标尺的透射电镜图片集",
+                  "备注"
+                ],
+                "备注": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "实验参数条件": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "带标尺的透射电镜图片": {
+                  "r": false,
+                  "type": "Image",
+                  "misc": {
+                    "multi": true
+                  }
+                },
+                "带标尺的透射电镜图片集": {
+                  "r": false,
+                  "type": "File",
+                  "misc": {
+                    "multi": true
+                  }
+                }
+              }
+            },
+            "光学显微镜（OM）": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "实验参数条件",
+                  "带标尺的光学显微镜图片",
+                  "带标尺的光学显微镜图片集",
+                  "备注"
+                ],
+                "备注": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "实验参数条件": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "带标尺的光学显微镜图片": {
+                  "r": false,
+                  "type": "Image",
+                  "misc": {
+                    "multi": true
+                  }
+                },
+                "带标尺的光学显微镜图片集": {
+                  "r": false,
+                  "type": "File",
+                  "misc": {
+                    "multi": true
+                  }
+                }
+              }
+            },
+            "原子力显微镜（AFM）": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "实验参数条件",
+                  "带标尺的原子力显微镜图片",
+                  "带标尺的原子力显微镜图片集"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "实验参数条件": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "带标尺的原子力显微镜图片": {
+                  "r": false,
+                  "type": "Image",
+                  "misc": {
+                    "multi": true
+                  }
+                },
+                "带标尺的原子力显微镜图片集": {
+                  "r": false,
+                  "type": "File",
+                  "misc": {
+                    "multi": true
+                  }
+                }
+              }
+            },
+            "小角中子散射（SANS）": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "实验参数条件",
+                  "结构参数"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "结构参数": {
+                  "r": false,
+                  "type": "Table",
+                  "misc": {
+                    "_head": [
+                      "分子链尺寸",
+                      "二维SANS图片",
+                      "二维SANS图片集",
+                      "备注"
+                    ],
+                    "备注": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "分子链尺寸": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "埃"
+                      }
+                    },
+                    "二维SANS图片": {
+                      "r": false,
+                      "type": "Image",
+                      "misc": {
+                        "multi": true
+                      }
+                    },
+                    "二维SANS图片集": {
+                      "r": false,
+                      "type": "File",
+                      "misc": {
+                        "multi": true
+                      }
+                    }
+                  }
+                },
+                "实验参数条件": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                }
+              }
+            },
+            "宽角X射线衍射或散射（WAXD）": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "实验参数条件",
+                  "结构参数"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "结构参数": {
+                  "r": false,
+                  "type": "Table",
+                  "misc": {
+                    "_head": [
+                      "结晶度",
+                      "晶体取向度",
+                      "晶面间距",
+                      "晶型的相对含量",
+                      "晶面峰强度",
+                      "结晶速率",
+                      "二维WAXD图片",
+                      "一维WAXD图片",
+                      "二维WAXD图片集",
+                      "一维WAXD图片集",
+                      "结晶动力学数据集",
+                      "备注"
+                    ],
+                    "备注": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "结晶度": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "晶面间距": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "nm"
+                      }
+                    },
+                    "结晶速率": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "/s"
+                      }
+                    },
+                    "晶体取向度": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "晶面峰强度": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "一维WAXD图片": {
+                      "r": false,
+                      "type": "Image",
+                      "misc": {
+                        "multi": true
+                      }
+                    },
+                    "二维WAXD图片": {
+                      "r": false,
+                      "type": "Image",
+                      "misc": {
+                        "multi": true
+                      }
+                    },
+                    "一维WAXD图片集": {
+                      "r": false,
+                      "type": "File",
+                      "misc": {
+                        "multi": true
+                      }
+                    },
+                    "二维WAXD图片集": {
+                      "r": false,
+                      "type": "File",
+                      "misc": {
+                        "multi": true
+                      }
+                    },
+                    "晶型的相对含量": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "结晶动力学数据集": {
+                      "r": false,
+                      "type": "File",
+                      "misc": {
+                        "multi": true
+                      }
+                    }
+                  }
+                },
+                "实验参数条件": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                }
+              }
+            },
+            "小角X射线衍射或散射（SAXS）": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "实验参数条件",
+                  "结构参数"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "结构参数": {
+                  "r": false,
+                  "type": "Table",
+                  "misc": {
+                    "_head": [
+                      "长周期",
+                      "片晶厚度",
+                      "片晶取向度",
+                      "纤维状晶长度",
+                      "二维SAXS图片",
+                      "一维SAXS图片",
+                      "二维SAXS图片集",
+                      "一维SAXS图片集",
+                      "结晶动力学数据集",
+                      "备注"
+                    ],
+                    "备注": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "长周期": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "nm"
+                      }
+                    },
+                    "片晶厚度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "nm"
+                      }
+                    },
+                    "片晶取向度": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "一维SAXS图片": {
+                      "r": false,
+                      "type": "Image",
+                      "misc": {
+                        "multi": true
+                      }
+                    },
+                    "二维SAXS图片": {
+                      "r": false,
+                      "type": "Image",
+                      "misc": {
+                        "multi": true
+                      }
+                    },
+                    "纤维状晶长度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "nm"
+                      }
+                    },
+                    "一维SAXS图片集": {
+                      "r": false,
+                      "type": "File",
+                      "misc": {
+                        "multi": true
+                      }
+                    },
+                    "二维SAXS图片集": {
+                      "r": false,
+                      "type": "File",
+                      "misc": {
+                        "multi": true
+                      }
+                    },
+                    "结晶动力学数据集": {
+                      "r": false,
+                      "type": "File",
+                      "misc": {
+                        "multi": true
+                      }
+                    }
+                  }
+                },
+                "实验参数条件": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                }
+              }
+            },
+            "超小角X射线衍射或散射（USAXS）": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "实验参数条件",
+                  "结构参数"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "结构参数": {
+                  "r": false,
+                  "type": "Table",
+                  "misc": {
+                    "_head": [
+                      "周期结构长周期 ",
+                      "周期结构取向度 ",
+                      "纤维状晶长度",
+                      "二维USAXS图片",
+                      "二维USAXS图片集",
+                      "备注"
+                    ],
+                    "备注": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "二维USAXS图片": {
+                      "r": false,
+                      "type": "Image",
+                      "misc": {
+                        "multi": true
+                      }
+                    },
+                    "纤维状晶长度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "nm"
+                      }
+                    },
+                    "二维USAXS图片集": {
+                      "r": false,
+                      "type": "File",
+                      "misc": {
+                        "multi": true
+                      }
+                    },
+                    "周期结构取向度 ": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "周期结构长周期 ": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "nm"
+                      }
+                    }
+                  }
+                },
+                "实验参数条件": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                }
+              }
+            }
+          }
+        }
+      },
+      "高分子材料体系名称": {
+        "r": true,
+        "type": "String",
+        "misc": {}
+      }
+    }
+  }
+}

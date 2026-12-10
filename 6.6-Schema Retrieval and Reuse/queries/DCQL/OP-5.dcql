@@ -1,0 +1,3 @@
+SELECT SCHEMA
+WHERE ANY 玻璃化转变温度 = Number
+   OR ANY 玻璃化转变温度Tg = Number;

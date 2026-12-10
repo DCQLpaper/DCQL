@@ -1,0 +1,3 @@
+SELECT SUM(particles[WHERE status = 1].momentum.px) AS total
+FROM Event
+WHERE event_number = 200 AND ANY (particles[].status = 1)

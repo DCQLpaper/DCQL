@@ -1,0 +1,4941 @@
+{
+  "@id": null,
+  "@type": "https://schema.metadatacenter.org/core/Template",
+  "@context": {
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "pav": "http://purl.org/pav/",
+    "bibo": "http://purl.org/ontology/bibo/",
+    "oslc": "http://open-services.net/ns/core#",
+    "schema": "http://schema.org/",
+    "schema:name": {
+      "@type": "xsd:string"
+    },
+    "schema:description": {
+      "@type": "xsd:string"
+    },
+    "pav:createdOn": {
+      "@type": "xsd:dateTime"
+    },
+    "pav:createdBy": {
+      "@type": "@id"
+    },
+    "pav:lastUpdatedOn": {
+      "@type": "xsd:dateTime"
+    },
+    "oslc:modifiedBy": {
+      "@type": "@id"
+    }
+  },
+  "type": "object",
+  "title": "THU_增材制造316L不锈钢高分辨EBSD高通量表征_ver2 template schema",
+  "description": "对增材制造316L不锈钢样品进行高分辨EBSD高通量表征",
+  "_ui": {
+    "order": [
+      "材料信息",
+      "增材制造工艺",
+      "EBSD制样工艺",
+      "EBSD实验及结果"
+    ],
+    "propertyLabels": {},
+    "propertyDescriptions": {}
+  },
+  "properties": {
+    "@context": {
+      "type": "object",
+      "properties": {
+        "_annotations": {
+          "type": "string",
+          "enum": [
+            "@nest"
+          ]
+        },
+        "rdfs": {
+          "type": "string",
+          "format": "uri",
+          "enum": [
+            "http://www.w3.org/2000/01/rdf-schema#"
+          ]
+        },
+        "xsd": {
+          "type": "string",
+          "format": "uri",
+          "enum": [
+            "http://www.w3.org/2001/XMLSchema#"
+          ]
+        },
+        "pav": {
+          "type": "string",
+          "format": "uri",
+          "enum": [
+            "http://purl.org/pav/"
+          ]
+        },
+        "schema": {
+          "type": "string",
+          "format": "uri",
+          "enum": [
+            "http://schema.org/"
+          ]
+        },
+        "oslc": {
+          "type": "string",
+          "format": "uri",
+          "enum": [
+            "http://open-services.net/ns/core#"
+          ]
+        },
+        "skos": {
+          "type": "string",
+          "format": "uri",
+          "enum": [
+            "http://www.w3.org/2004/02/skos/core#"
+          ]
+        },
+        "rdfs:label": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "xsd:string"
+              ]
+            }
+          }
+        },
+        "schema:isBasedOn": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "@id"
+              ]
+            }
+          }
+        },
+        "schema:name": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "xsd:string"
+              ]
+            }
+          }
+        },
+        "schema:description": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "xsd:string"
+              ]
+            }
+          }
+        },
+        "pav:derivedFrom": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "@id"
+              ]
+            }
+          }
+        },
+        "pav:createdOn": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "xsd:dateTime"
+              ]
+            }
+          }
+        },
+        "pav:createdBy": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "@id"
+              ]
+            }
+          }
+        },
+        "pav:lastUpdatedOn": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "xsd:dateTime"
+              ]
+            }
+          }
+        },
+        "oslc:modifiedBy": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "@id"
+              ]
+            }
+          }
+        },
+        "skos:notation": {
+          "type": "object",
+          "properties": {
+            "@type": {
+              "type": "string",
+              "enum": [
+                "xsd:string"
+              ]
+            }
+          }
+        }
+      },
+      "required": [
+        "xsd",
+        "pav",
+        "schema",
+        "oslc",
+        "schema:isBasedOn",
+        "schema:name",
+        "schema:description",
+        "pav:createdOn",
+        "pav:createdBy",
+        "pav:lastUpdatedOn",
+        "oslc:modifiedBy"
+      ],
+      "additionalProperties": false
+    },
+    "@id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "@type": {
+      "oneOf": [
+        {
+          "type": "string",
+          "format": "uri"
+        },
+        {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "format": "uri"
+          },
+          "uniqueItems": true
+        }
+      ]
+    },
+    "schema:isBasedOn": {
+      "type": "string",
+      "format": "uri"
+    },
+    "schema:name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema:description": {
+      "type": "string"
+    },
+    "pav:derivedFrom": {
+      "type": "string",
+      "format": "uri"
+    },
+    "pav:createdOn": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "pav:createdBy": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "pav:lastUpdatedOn": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "oslc:modifiedBy": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "_annotations": {
+      "type": "object",
+      "patternProperties": {
+        "^.+$": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "@id": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              },
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "@value": {
+                  "type": [
+                    "string",
+                    "number",
+                    "boolean",
+                    "null"
+                  ]
+                }
+              },
+              "additionalProperties": false
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "材料信息": {
+      "@id": null,
+      "@type": "https://schema.metadatacenter.org/core/TemplateElement",
+      "@context": {
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "pav": "http://purl.org/pav/",
+        "bibo": "http://purl.org/ontology/bibo/",
+        "oslc": "http://open-services.net/ns/core#",
+        "schema": "http://schema.org/",
+        "schema:name": {
+          "@type": "xsd:string"
+        },
+        "schema:description": {
+          "@type": "xsd:string"
+        },
+        "pav:createdOn": {
+          "@type": "xsd:dateTime"
+        },
+        "pav:createdBy": {
+          "@type": "@id"
+        },
+        "pav:lastUpdatedOn": {
+          "@type": "xsd:dateTime"
+        },
+        "oslc:modifiedBy": {
+          "@type": "@id"
+        }
+      },
+      "type": "object",
+      "title": "材料信息 element schema",
+      "description": "材料信息",
+      "_ui": {
+        "order": [
+          "牌号",
+          "生产厂商",
+          "元素含量",
+          "粉末平均粒径",
+          "粉末形貌照片"
+        ],
+        "propertyLabels": {},
+        "propertyDescriptions": {}
+      },
+      "properties": {
+        "@context": {
+          "type": "object",
+          "properties": {},
+          "additionalProperties": false
+        },
+        "@id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "@type": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "uri"
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "format": "uri"
+              },
+              "uniqueItems": true
+            }
+          ]
+        },
+        "牌号": {
+          "@id": null,
+          "@type": "https://schema.metadatacenter.org/core/TemplateField",
+          "@context": {
+            "xsd": "http://www.w3.org/2001/XMLSchema#",
+            "pav": "http://purl.org/pav/",
+            "bibo": "http://purl.org/ontology/bibo/",
+            "oslc": "http://open-services.net/ns/core#",
+            "schema": "http://schema.org/",
+            "skos": "http://www.w3.org/2004/02/skos/core#",
+            "schema:name": {
+              "@type": "xsd:string"
+            },
+            "schema:description": {
+              "@type": "xsd:string"
+            },
+            "skos:prefLabel": {
+              "@type": "xsd:string"
+            },
+            "skos:altLabel": {
+              "@type": "xsd:string"
+            },
+            "pav:createdOn": {
+              "@type": "xsd:dateTime"
+            },
+            "pav:createdBy": {
+              "@type": "@id"
+            },
+            "pav:lastUpdatedOn": {
+              "@type": "xsd:dateTime"
+            },
+            "oslc:modifiedBy": {
+              "@type": "@id"
+            }
+          },
+          "type": "object",
+          "title": "牌号 field schema",
+          "description": "牌号",
+          "_ui": {
+            "inputType": "textfield"
+          },
+          "_valueConstraints": {
+            "requiredValue": false
+          },
+          "properties": {
+            "@type": {
+              "type": "string",
+              "format": "uri"
+            },
+            "rdfs:label": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "@value": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "@language": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            }
+          },
+          "required": [
+            "@value"
+          ],
+          "schema:name": "牌号",
+          "schema:description": "牌号",
+          "pav:createdOn": null,
+          "pav:createdBy": null,
+          "pav:lastUpdatedOn": null,
+          "oslc:modifiedBy": null,
+          "pav:version": "0.0.1",
+          "bibo:status": "bibo:draft",
+          "schema:schemaVersion": "1.6.0",
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-04/schema#"
+        },
+        "生产厂商": {
+          "@id": null,
+          "@type": "https://schema.metadatacenter.org/core/TemplateField",
+          "@context": {
+            "xsd": "http://www.w3.org/2001/XMLSchema#",
+            "pav": "http://purl.org/pav/",
+            "bibo": "http://purl.org/ontology/bibo/",
+            "oslc": "http://open-services.net/ns/core#",
+            "schema": "http://schema.org/",
+            "skos": "http://www.w3.org/2004/02/skos/core#",
+            "schema:name": {
+              "@type": "xsd:string"
+            },
+            "schema:description": {
+              "@type": "xsd:string"
+            },
+            "skos:prefLabel": {
+              "@type": "xsd:string"
+            },
+            "skos:altLabel": {
+              "@type": "xsd:string"
+            },
+            "pav:createdOn": {
+              "@type": "xsd:dateTime"
+            },
+            "pav:createdBy": {
+              "@type": "@id"
+            },
+            "pav:lastUpdatedOn": {
+              "@type": "xsd:dateTime"
+            },
+            "oslc:modifiedBy": {
+              "@type": "@id"
+            }
+          },
+          "type": "object",
+          "title": "生产厂商 field schema",
+          "description": "生产厂商",
+          "_ui": {
+            "inputType": "textfield"
+          },
+          "_valueConstraints": {
+            "requiredValue": false
+          },
+          "properties": {
+            "@type": {
+              "type": "string",
+              "format": "uri"
+            },
+            "rdfs:label": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "@value": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "@language": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            }
+          },
+          "required": [
+            "@value"
+          ],
+          "schema:name": "生产厂商",
+          "schema:description": "生产厂商",
+          "pav:createdOn": null,
+          "pav:createdBy": null,
+          "pav:lastUpdatedOn": null,
+          "oslc:modifiedBy": null,
+          "pav:version": "0.0.1",
+          "bibo:status": "bibo:draft",
+          "schema:schemaVersion": "1.6.0",
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-04/schema#"
+        },
+        "元素含量": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "@id": null,
+            "@type": "https://schema.metadatacenter.org/core/TemplateElement",
+            "@context": {
+              "xsd": "http://www.w3.org/2001/XMLSchema#",
+              "pav": "http://purl.org/pav/",
+              "bibo": "http://purl.org/ontology/bibo/",
+              "oslc": "http://open-services.net/ns/core#",
+              "schema": "http://schema.org/",
+              "schema:name": {
+                "@type": "xsd:string"
+              },
+              "schema:description": {
+                "@type": "xsd:string"
+              },
+              "pav:createdOn": {
+                "@type": "xsd:dateTime"
+              },
+              "pav:createdBy": {
+                "@type": "@id"
+              },
+              "pav:lastUpdatedOn": {
+                "@type": "xsd:dateTime"
+              },
+              "oslc:modifiedBy": {
+                "@type": "@id"
+              }
+            },
+            "type": "object",
+            "title": "元素含量 element schema",
+            "description": "元素含量",
+            "_ui": {
+              "order": [
+                "Cr",
+                "Ni",
+                "Mo",
+                "Mn",
+                "Fe"
+              ],
+              "propertyLabels": {},
+              "propertyDescriptions": {}
+            },
+            "properties": {
+              "@context": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              },
+              "@id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "uri"
+              },
+              "@type": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "uniqueItems": true
+                  }
+                ]
+              },
+              "Cr": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "Cr field schema",
+                "description": "Cr",
+                "_ui": {
+                  "inputType": "numeric"
+                },
+                "_valueConstraints": {
+                  "numberType": "xsd:double",
+                  "unitOfMeasure": "wt%",
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value",
+                  "@type"
+                ],
+                "schema:name": "Cr",
+                "schema:description": "Cr",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "Ni": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "Ni field schema",
+                "description": "Ni",
+                "_ui": {
+                  "inputType": "numeric"
+                },
+                "_valueConstraints": {
+                  "numberType": "xsd:double",
+                  "unitOfMeasure": "wt%",
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value",
+                  "@type"
+                ],
+                "schema:name": "Ni",
+                "schema:description": "Ni",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "Mo": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "Mo field schema",
+                "description": "Mo",
+                "_ui": {
+                  "inputType": "numeric"
+                },
+                "_valueConstraints": {
+                  "numberType": "xsd:double",
+                  "unitOfMeasure": "wt%",
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value",
+                  "@type"
+                ],
+                "schema:name": "Mo",
+                "schema:description": "Mo",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "Mn": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "Mn field schema",
+                "description": "Mn",
+                "_ui": {
+                  "inputType": "numeric"
+                },
+                "_valueConstraints": {
+                  "numberType": "xsd:double",
+                  "unitOfMeasure": "wt%",
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value",
+                  "@type"
+                ],
+                "schema:name": "Mn",
+                "schema:description": "Mn",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "Fe": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "Fe field schema",
+                "description": "Fe",
+                "_ui": {
+                  "inputType": "textfield"
+                },
+                "_valueConstraints": {
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "Fe",
+                "schema:description": "Fe",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              }
+            },
+            "required": [
+              "@context",
+              "@id",
+              "Cr",
+              "Ni",
+              "Mo",
+              "Mn",
+              "Fe"
+            ],
+            "schema:name": "元素含量",
+            "schema:description": "元素含量",
+            "pav:createdOn": null,
+            "pav:createdBy": null,
+            "pav:lastUpdatedOn": null,
+            "oslc:modifiedBy": null,
+            "pav:version": "0.0.1",
+            "bibo:status": "bibo:draft",
+            "schema:schemaVersion": "1.6.0",
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-04/schema#"
+          }
+        },
+        "粉末平均粒径": {
+          "@id": null,
+          "@type": "https://schema.metadatacenter.org/core/TemplateField",
+          "@context": {
+            "xsd": "http://www.w3.org/2001/XMLSchema#",
+            "pav": "http://purl.org/pav/",
+            "bibo": "http://purl.org/ontology/bibo/",
+            "oslc": "http://open-services.net/ns/core#",
+            "schema": "http://schema.org/",
+            "skos": "http://www.w3.org/2004/02/skos/core#",
+            "schema:name": {
+              "@type": "xsd:string"
+            },
+            "schema:description": {
+              "@type": "xsd:string"
+            },
+            "skos:prefLabel": {
+              "@type": "xsd:string"
+            },
+            "skos:altLabel": {
+              "@type": "xsd:string"
+            },
+            "pav:createdOn": {
+              "@type": "xsd:dateTime"
+            },
+            "pav:createdBy": {
+              "@type": "@id"
+            },
+            "pav:lastUpdatedOn": {
+              "@type": "xsd:dateTime"
+            },
+            "oslc:modifiedBy": {
+              "@type": "@id"
+            }
+          },
+          "type": "object",
+          "title": "粉末平均粒径 field schema",
+          "description": "粉末平均粒径",
+          "_ui": {
+            "inputType": "numeric"
+          },
+          "_valueConstraints": {
+            "numberType": "xsd:double",
+            "unitOfMeasure": "μm",
+            "requiredValue": false
+          },
+          "properties": {
+            "@type": {
+              "type": "string",
+              "format": "uri"
+            },
+            "rdfs:label": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "@value": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "@language": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            }
+          },
+          "required": [
+            "@value",
+            "@type"
+          ],
+          "schema:name": "粉末平均粒径",
+          "schema:description": "粉末平均粒径",
+          "pav:createdOn": null,
+          "pav:createdBy": null,
+          "pav:lastUpdatedOn": null,
+          "oslc:modifiedBy": null,
+          "pav:version": "0.0.1",
+          "bibo:status": "bibo:draft",
+          "schema:schemaVersion": "1.6.0",
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-04/schema#"
+        },
+        "粉末形貌照片": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "@id": null,
+            "@type": "https://schema.metadatacenter.org/core/TemplateField",
+            "@context": {
+              "xsd": "http://www.w3.org/2001/XMLSchema#",
+              "pav": "http://purl.org/pav/",
+              "bibo": "http://purl.org/ontology/bibo/",
+              "oslc": "http://open-services.net/ns/core#",
+              "schema": "http://schema.org/",
+              "skos": "http://www.w3.org/2004/02/skos/core#",
+              "schema:name": {
+                "@type": "xsd:string"
+              },
+              "schema:description": {
+                "@type": "xsd:string"
+              },
+              "skos:prefLabel": {
+                "@type": "xsd:string"
+              },
+              "skos:altLabel": {
+                "@type": "xsd:string"
+              },
+              "pav:createdOn": {
+                "@type": "xsd:dateTime"
+              },
+              "pav:createdBy": {
+                "@type": "@id"
+              },
+              "pav:lastUpdatedOn": {
+                "@type": "xsd:dateTime"
+              },
+              "oslc:modifiedBy": {
+                "@type": "@id"
+              }
+            },
+            "type": "object",
+            "title": "粉末形貌照片 field schema",
+            "description": "Image reference",
+            "_ui": {
+              "inputType": "link"
+            },
+            "_valueConstraints": {
+              "requiredValue": false
+            },
+            "properties": {
+              "@type": {
+                "type": "string",
+                "format": "uri"
+              },
+              "@id": {
+                "type": "string",
+                "format": "uri"
+              },
+              "rdfs:label": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "skos:notation": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "schema:name": "粉末形貌照片",
+            "schema:description": "Image reference",
+            "pav:createdOn": null,
+            "pav:createdBy": null,
+            "pav:lastUpdatedOn": null,
+            "oslc:modifiedBy": null,
+            "pav:version": "0.0.1",
+            "bibo:status": "bibo:draft",
+            "schema:schemaVersion": "1.6.0",
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-04/schema#"
+          }
+        }
+      },
+      "required": [
+        "@context",
+        "@id",
+        "牌号",
+        "生产厂商",
+        "元素含量",
+        "粉末平均粒径",
+        "粉末形貌照片"
+      ],
+      "schema:name": "材料信息",
+      "schema:description": "材料信息",
+      "pav:createdOn": null,
+      "pav:createdBy": null,
+      "pav:lastUpdatedOn": null,
+      "oslc:modifiedBy": null,
+      "pav:version": "0.0.1",
+      "bibo:status": "bibo:draft",
+      "schema:schemaVersion": "1.6.0",
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-04/schema#"
+    },
+    "增材制造工艺": {
+      "@id": null,
+      "@type": "https://schema.metadatacenter.org/core/TemplateElement",
+      "@context": {
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "pav": "http://purl.org/pav/",
+        "bibo": "http://purl.org/ontology/bibo/",
+        "oslc": "http://open-services.net/ns/core#",
+        "schema": "http://schema.org/",
+        "schema:name": {
+          "@type": "xsd:string"
+        },
+        "schema:description": {
+          "@type": "xsd:string"
+        },
+        "pav:createdOn": {
+          "@type": "xsd:dateTime"
+        },
+        "pav:createdBy": {
+          "@type": "@id"
+        },
+        "pav:lastUpdatedOn": {
+          "@type": "xsd:dateTime"
+        },
+        "oslc:modifiedBy": {
+          "@type": "@id"
+        }
+      },
+      "type": "object",
+      "title": "增材制造工艺 element schema",
+      "description": "增材制造工艺",
+      "_ui": {
+        "order": [
+          "增材设备",
+          "工艺参数",
+          "成型样品尺寸",
+          "样品致密度"
+        ],
+        "propertyLabels": {},
+        "propertyDescriptions": {}
+      },
+      "properties": {
+        "@context": {
+          "type": "object",
+          "properties": {},
+          "additionalProperties": false
+        },
+        "@id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "@type": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "uri"
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "format": "uri"
+              },
+              "uniqueItems": true
+            }
+          ]
+        },
+        "增材设备": {
+          "@id": null,
+          "@type": "https://schema.metadatacenter.org/core/TemplateField",
+          "@context": {
+            "xsd": "http://www.w3.org/2001/XMLSchema#",
+            "pav": "http://purl.org/pav/",
+            "bibo": "http://purl.org/ontology/bibo/",
+            "oslc": "http://open-services.net/ns/core#",
+            "schema": "http://schema.org/",
+            "skos": "http://www.w3.org/2004/02/skos/core#",
+            "schema:name": {
+              "@type": "xsd:string"
+            },
+            "schema:description": {
+              "@type": "xsd:string"
+            },
+            "skos:prefLabel": {
+              "@type": "xsd:string"
+            },
+            "skos:altLabel": {
+              "@type": "xsd:string"
+            },
+            "pav:createdOn": {
+              "@type": "xsd:dateTime"
+            },
+            "pav:createdBy": {
+              "@type": "@id"
+            },
+            "pav:lastUpdatedOn": {
+              "@type": "xsd:dateTime"
+            },
+            "oslc:modifiedBy": {
+              "@type": "@id"
+            }
+          },
+          "type": "object",
+          "title": "增材设备 field schema",
+          "description": "增材设备",
+          "_ui": {
+            "inputType": "textfield"
+          },
+          "_valueConstraints": {
+            "requiredValue": false
+          },
+          "properties": {
+            "@type": {
+              "type": "string",
+              "format": "uri"
+            },
+            "rdfs:label": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "@value": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "@language": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            }
+          },
+          "required": [
+            "@value"
+          ],
+          "schema:name": "增材设备",
+          "schema:description": "增材设备",
+          "pav:createdOn": null,
+          "pav:createdBy": null,
+          "pav:lastUpdatedOn": null,
+          "oslc:modifiedBy": null,
+          "pav:version": "0.0.1",
+          "bibo:status": "bibo:draft",
+          "schema:schemaVersion": "1.6.0",
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-04/schema#"
+        },
+        "工艺参数": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "@id": null,
+            "@type": "https://schema.metadatacenter.org/core/TemplateElement",
+            "@context": {
+              "xsd": "http://www.w3.org/2001/XMLSchema#",
+              "pav": "http://purl.org/pav/",
+              "bibo": "http://purl.org/ontology/bibo/",
+              "oslc": "http://open-services.net/ns/core#",
+              "schema": "http://schema.org/",
+              "schema:name": {
+                "@type": "xsd:string"
+              },
+              "schema:description": {
+                "@type": "xsd:string"
+              },
+              "pav:createdOn": {
+                "@type": "xsd:dateTime"
+              },
+              "pav:createdBy": {
+                "@type": "@id"
+              },
+              "pav:lastUpdatedOn": {
+                "@type": "xsd:dateTime"
+              },
+              "oslc:modifiedBy": {
+                "@type": "@id"
+              }
+            },
+            "type": "object",
+            "title": "工艺参数 element schema",
+            "description": "工艺参数",
+            "_ui": {
+              "order": [
+                "激光功率",
+                "扫描速度",
+                "粉层厚度",
+                "逐层旋转",
+                "扫描策略（pattern）"
+              ],
+              "propertyLabels": {},
+              "propertyDescriptions": {}
+            },
+            "properties": {
+              "@context": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              },
+              "@id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "uri"
+              },
+              "@type": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "uniqueItems": true
+                  }
+                ]
+              },
+              "激光功率": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "激光功率 field schema",
+                "description": "激光功率",
+                "_ui": {
+                  "inputType": "numeric"
+                },
+                "_valueConstraints": {
+                  "numberType": "xsd:double",
+                  "unitOfMeasure": "W",
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value",
+                  "@type"
+                ],
+                "schema:name": "激光功率",
+                "schema:description": "激光功率",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "扫描速度": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "扫描速度 field schema",
+                "description": "扫描速度",
+                "_ui": {
+                  "inputType": "numeric"
+                },
+                "_valueConstraints": {
+                  "numberType": "xsd:double",
+                  "unitOfMeasure": "mm/s",
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value",
+                  "@type"
+                ],
+                "schema:name": "扫描速度",
+                "schema:description": "扫描速度",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "粉层厚度": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "粉层厚度 field schema",
+                "description": "粉层厚度",
+                "_ui": {
+                  "inputType": "numeric"
+                },
+                "_valueConstraints": {
+                  "numberType": "xsd:double",
+                  "unitOfMeasure": "μm",
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value",
+                  "@type"
+                ],
+                "schema:name": "粉层厚度",
+                "schema:description": "粉层厚度",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "逐层旋转": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "逐层旋转 field schema",
+                "description": "逐层旋转",
+                "_ui": {
+                  "inputType": "numeric"
+                },
+                "_valueConstraints": {
+                  "numberType": "xsd:double",
+                  "unitOfMeasure": "°",
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value",
+                  "@type"
+                ],
+                "schema:name": "逐层旋转",
+                "schema:description": "逐层旋转",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              },
+              "扫描策略（pattern）": {
+                "@id": null,
+                "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                "@context": {
+                  "xsd": "http://www.w3.org/2001/XMLSchema#",
+                  "pav": "http://purl.org/pav/",
+                  "bibo": "http://purl.org/ontology/bibo/",
+                  "oslc": "http://open-services.net/ns/core#",
+                  "schema": "http://schema.org/",
+                  "skos": "http://www.w3.org/2004/02/skos/core#",
+                  "schema:name": {
+                    "@type": "xsd:string"
+                  },
+                  "schema:description": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:prefLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "skos:altLabel": {
+                    "@type": "xsd:string"
+                  },
+                  "pav:createdOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "pav:createdBy": {
+                    "@type": "@id"
+                  },
+                  "pav:lastUpdatedOn": {
+                    "@type": "xsd:dateTime"
+                  },
+                  "oslc:modifiedBy": {
+                    "@type": "@id"
+                  }
+                },
+                "type": "object",
+                "title": "扫描策略（pattern） field schema",
+                "description": "扫描策略（pattern）",
+                "_ui": {
+                  "inputType": "textfield"
+                },
+                "_valueConstraints": {
+                  "requiredValue": false
+                },
+                "properties": {
+                  "@type": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "rdfs:label": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "@language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "@value"
+                ],
+                "schema:name": "扫描策略（pattern）",
+                "schema:description": "扫描策略（pattern）",
+                "pav:createdOn": null,
+                "pav:createdBy": null,
+                "pav:lastUpdatedOn": null,
+                "oslc:modifiedBy": null,
+                "pav:version": "0.0.1",
+                "bibo:status": "bibo:draft",
+                "schema:schemaVersion": "1.6.0",
+                "additionalProperties": false,
+                "$schema": "http://json-schema.org/draft-04/schema#"
+              }
+            },
+            "required": [
+              "@context",
+              "@id",
+              "激光功率",
+              "扫描速度",
+              "粉层厚度",
+              "逐层旋转",
+              "扫描策略（pattern）"
+            ],
+            "schema:name": "工艺参数",
+            "schema:description": "工艺参数",
+            "pav:createdOn": null,
+            "pav:createdBy": null,
+            "pav:lastUpdatedOn": null,
+            "oslc:modifiedBy": null,
+            "pav:version": "0.0.1",
+            "bibo:status": "bibo:draft",
+            "schema:schemaVersion": "1.6.0",
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-04/schema#"
+          }
+        },
+        "成型样品尺寸": {
+          "@id": null,
+          "@type": "https://schema.metadatacenter.org/core/TemplateField",
+          "@context": {
+            "xsd": "http://www.w3.org/2001/XMLSchema#",
+            "pav": "http://purl.org/pav/",
+            "bibo": "http://purl.org/ontology/bibo/",
+            "oslc": "http://open-services.net/ns/core#",
+            "schema": "http://schema.org/",
+            "skos": "http://www.w3.org/2004/02/skos/core#",
+            "schema:name": {
+              "@type": "xsd:string"
+            },
+            "schema:description": {
+              "@type": "xsd:string"
+            },
+            "skos:prefLabel": {
+              "@type": "xsd:string"
+            },
+            "skos:altLabel": {
+              "@type": "xsd:string"
+            },
+            "pav:createdOn": {
+              "@type": "xsd:dateTime"
+            },
+            "pav:createdBy": {
+              "@type": "@id"
+            },
+            "pav:lastUpdatedOn": {
+              "@type": "xsd:dateTime"
+            },
+            "oslc:modifiedBy": {
+              "@type": "@id"
+            }
+          },
+          "type": "object",
+          "title": "成型样品尺寸 field schema",
+          "description": "成型样品尺寸",
+          "_ui": {
+            "inputType": "textfield"
+          },
+          "_valueConstraints": {
+            "requiredValue": false
+          },
+          "properties": {
+            "@type": {
+              "type": "string",
+              "format": "uri"
+            },
+            "rdfs:label": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "@value": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "@language": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            }
+          },
+          "required": [
+            "@value"
+          ],
+          "schema:name": "成型样品尺寸",
+          "schema:description": "成型样品尺寸",
+          "pav:createdOn": null,
+          "pav:createdBy": null,
+          "pav:lastUpdatedOn": null,
+          "oslc:modifiedBy": null,
+          "pav:version": "0.0.1",
+          "bibo:status": "bibo:draft",
+          "schema:schemaVersion": "1.6.0",
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-04/schema#"
+        },
+        "样品致密度": {
+          "@id": null,
+          "@type": "https://schema.metadatacenter.org/core/TemplateField",
+          "@context": {
+            "xsd": "http://www.w3.org/2001/XMLSchema#",
+            "pav": "http://purl.org/pav/",
+            "bibo": "http://purl.org/ontology/bibo/",
+            "oslc": "http://open-services.net/ns/core#",
+            "schema": "http://schema.org/",
+            "skos": "http://www.w3.org/2004/02/skos/core#",
+            "schema:name": {
+              "@type": "xsd:string"
+            },
+            "schema:description": {
+              "@type": "xsd:string"
+            },
+            "skos:prefLabel": {
+              "@type": "xsd:string"
+            },
+            "skos:altLabel": {
+              "@type": "xsd:string"
+            },
+            "pav:createdOn": {
+              "@type": "xsd:dateTime"
+            },
+            "pav:createdBy": {
+              "@type": "@id"
+            },
+            "pav:lastUpdatedOn": {
+              "@type": "xsd:dateTime"
+            },
+            "oslc:modifiedBy": {
+              "@type": "@id"
+            }
+          },
+          "type": "object",
+          "title": "样品致密度 field schema",
+          "description": "样品致密度",
+          "_ui": {
+            "inputType": "numeric"
+          },
+          "_valueConstraints": {
+            "numberType": "xsd:double",
+            "unitOfMeasure": "%",
+            "requiredValue": false
+          },
+          "properties": {
+            "@type": {
+              "type": "string",
+              "format": "uri"
+            },
+            "rdfs:label": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "@value": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "@language": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            }
+          },
+          "required": [
+            "@value",
+            "@type"
+          ],
+          "schema:name": "样品致密度",
+          "schema:description": "样品致密度",
+          "pav:createdOn": null,
+          "pav:createdBy": null,
+          "pav:lastUpdatedOn": null,
+          "oslc:modifiedBy": null,
+          "pav:version": "0.0.1",
+          "bibo:status": "bibo:draft",
+          "schema:schemaVersion": "1.6.0",
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-04/schema#"
+        }
+      },
+      "required": [
+        "@context",
+        "@id",
+        "增材设备",
+        "工艺参数",
+        "成型样品尺寸",
+        "样品致密度"
+      ],
+      "schema:name": "增材制造工艺",
+      "schema:description": "增材制造工艺",
+      "pav:createdOn": null,
+      "pav:createdBy": null,
+      "pav:lastUpdatedOn": null,
+      "oslc:modifiedBy": null,
+      "pav:version": "0.0.1",
+      "bibo:status": "bibo:draft",
+      "schema:schemaVersion": "1.6.0",
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-04/schema#"
+    },
+    "EBSD制样工艺": {
+      "@id": null,
+      "@type": "https://schema.metadatacenter.org/core/TemplateElement",
+      "@context": {
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "pav": "http://purl.org/pav/",
+        "bibo": "http://purl.org/ontology/bibo/",
+        "oslc": "http://open-services.net/ns/core#",
+        "schema": "http://schema.org/",
+        "schema:name": {
+          "@type": "xsd:string"
+        },
+        "schema:description": {
+          "@type": "xsd:string"
+        },
+        "pav:createdOn": {
+          "@type": "xsd:dateTime"
+        },
+        "pav:createdBy": {
+          "@type": "@id"
+        },
+        "pav:lastUpdatedOn": {
+          "@type": "xsd:dateTime"
+        },
+        "oslc:modifiedBy": {
+          "@type": "@id"
+        }
+      },
+      "type": "object",
+      "title": "EBSD制样工艺 element schema",
+      "description": "EBSD制样工艺",
+      "_ui": {
+        "order": [
+          "电解抛光",
+          "震动抛光"
+        ],
+        "propertyLabels": {},
+        "propertyDescriptions": {}
+      },
+      "properties": {
+        "@context": {
+          "type": "object",
+          "properties": {},
+          "additionalProperties": false
+        },
+        "@id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "@type": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "uri"
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "format": "uri"
+              },
+              "uniqueItems": true
+            }
+          ]
+        },
+        "电解抛光": {
+          "@id": null,
+          "@type": "https://schema.metadatacenter.org/core/TemplateElement",
+          "@context": {
+            "xsd": "http://www.w3.org/2001/XMLSchema#",
+            "pav": "http://purl.org/pav/",
+            "bibo": "http://purl.org/ontology/bibo/",
+            "oslc": "http://open-services.net/ns/core#",
+            "schema": "http://schema.org/",
+            "schema:name": {
+              "@type": "xsd:string"
+            },
+            "schema:description": {
+              "@type": "xsd:string"
+            },
+            "pav:createdOn": {
+              "@type": "xsd:dateTime"
+            },
+            "pav:createdBy": {
+              "@type": "@id"
+            },
+            "pav:lastUpdatedOn": {
+              "@type": "xsd:dateTime"
+            },
+            "oslc:modifiedBy": {
+              "@type": "@id"
+            }
+          },
+          "type": "object",
+          "title": "电解抛光 element schema",
+          "description": "电解抛光",
+          "_ui": {
+            "order": [
+              "电解液",
+              "抛光电压",
+              "抛光时间",
+              "备注"
+            ],
+            "propertyLabels": {},
+            "propertyDescriptions": {}
+          },
+          "properties": {
+            "@context": {
+              "type": "object",
+              "properties": {},
+              "additionalProperties": false
+            },
+            "@id": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "uri"
+            },
+            "@type": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "format": "uri"
+                },
+                {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "uniqueItems": true
+                }
+              ]
+            },
+            "电解液": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "电解液 field schema",
+              "description": "电解液",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "电解液",
+              "schema:description": "电解液",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "抛光电压": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "抛光电压 field schema",
+              "description": "抛光电压",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "unitOfMeasure": "V",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "抛光电压",
+              "schema:description": "抛光电压",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "抛光时间": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "抛光时间 field schema",
+              "description": "抛光时间",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "unitOfMeasure": "s",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "抛光时间",
+              "schema:description": "抛光时间",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "备注": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "备注 field schema",
+              "description": "备注",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "备注",
+              "schema:description": "备注",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            }
+          },
+          "required": [
+            "@context",
+            "@id",
+            "电解液",
+            "抛光电压",
+            "抛光时间",
+            "备注"
+          ],
+          "schema:name": "电解抛光",
+          "schema:description": "电解抛光",
+          "pav:createdOn": null,
+          "pav:createdBy": null,
+          "pav:lastUpdatedOn": null,
+          "oslc:modifiedBy": null,
+          "pav:version": "0.0.1",
+          "bibo:status": "bibo:draft",
+          "schema:schemaVersion": "1.6.0",
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-04/schema#"
+        },
+        "震动抛光": {
+          "@id": null,
+          "@type": "https://schema.metadatacenter.org/core/TemplateElement",
+          "@context": {
+            "xsd": "http://www.w3.org/2001/XMLSchema#",
+            "pav": "http://purl.org/pav/",
+            "bibo": "http://purl.org/ontology/bibo/",
+            "oslc": "http://open-services.net/ns/core#",
+            "schema": "http://schema.org/",
+            "schema:name": {
+              "@type": "xsd:string"
+            },
+            "schema:description": {
+              "@type": "xsd:string"
+            },
+            "pav:createdOn": {
+              "@type": "xsd:dateTime"
+            },
+            "pav:createdBy": {
+              "@type": "@id"
+            },
+            "pav:lastUpdatedOn": {
+              "@type": "xsd:dateTime"
+            },
+            "oslc:modifiedBy": {
+              "@type": "@id"
+            }
+          },
+          "type": "object",
+          "title": "震动抛光 element schema",
+          "description": "震动抛光",
+          "_ui": {
+            "order": [
+              "设备型号",
+              "抛光液",
+              "抛光时间"
+            ],
+            "propertyLabels": {},
+            "propertyDescriptions": {}
+          },
+          "properties": {
+            "@context": {
+              "type": "object",
+              "properties": {},
+              "additionalProperties": false
+            },
+            "@id": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "uri"
+            },
+            "@type": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "format": "uri"
+                },
+                {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "uniqueItems": true
+                }
+              ]
+            },
+            "设备型号": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "设备型号 field schema",
+              "description": "设备型号",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "设备型号",
+              "schema:description": "设备型号",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "抛光液": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "抛光液 field schema",
+              "description": "抛光液",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "抛光液",
+              "schema:description": "抛光液",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "抛光时间": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "抛光时间 field schema",
+              "description": "抛光时间",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "unitOfMeasure": "h",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "抛光时间",
+              "schema:description": "抛光时间",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            }
+          },
+          "required": [
+            "@context",
+            "@id",
+            "设备型号",
+            "抛光液",
+            "抛光时间"
+          ],
+          "schema:name": "震动抛光",
+          "schema:description": "震动抛光",
+          "pav:createdOn": null,
+          "pav:createdBy": null,
+          "pav:lastUpdatedOn": null,
+          "oslc:modifiedBy": null,
+          "pav:version": "0.0.1",
+          "bibo:status": "bibo:draft",
+          "schema:schemaVersion": "1.6.0",
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-04/schema#"
+        }
+      },
+      "required": [
+        "@context",
+        "@id",
+        "电解抛光",
+        "震动抛光"
+      ],
+      "schema:name": "EBSD制样工艺",
+      "schema:description": "EBSD制样工艺",
+      "pav:createdOn": null,
+      "pav:createdBy": null,
+      "pav:lastUpdatedOn": null,
+      "oslc:modifiedBy": null,
+      "pav:version": "0.0.1",
+      "bibo:status": "bibo:draft",
+      "schema:schemaVersion": "1.6.0",
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-04/schema#"
+    },
+    "EBSD实验及结果": {
+      "@id": null,
+      "@type": "https://schema.metadatacenter.org/core/TemplateElement",
+      "@context": {
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "pav": "http://purl.org/pav/",
+        "bibo": "http://purl.org/ontology/bibo/",
+        "oslc": "http://open-services.net/ns/core#",
+        "schema": "http://schema.org/",
+        "schema:name": {
+          "@type": "xsd:string"
+        },
+        "schema:description": {
+          "@type": "xsd:string"
+        },
+        "pav:createdOn": {
+          "@type": "xsd:dateTime"
+        },
+        "pav:createdBy": {
+          "@type": "@id"
+        },
+        "pav:lastUpdatedOn": {
+          "@type": "xsd:dateTime"
+        },
+        "oslc:modifiedBy": {
+          "@type": "@id"
+        }
+      },
+      "type": "object",
+      "title": "EBSD实验及结果 element schema",
+      "description": "EBSD实验及结果",
+      "_ui": {
+        "order": [
+          "EBSD参数设置",
+          "EBSD结果"
+        ],
+        "propertyLabels": {},
+        "propertyDescriptions": {}
+      },
+      "properties": {
+        "@context": {
+          "type": "object",
+          "properties": {},
+          "additionalProperties": false
+        },
+        "@id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "@type": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "uri"
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "format": "uri"
+              },
+              "uniqueItems": true
+            }
+          ]
+        },
+        "EBSD参数设置": {
+          "@id": null,
+          "@type": "https://schema.metadatacenter.org/core/TemplateElement",
+          "@context": {
+            "xsd": "http://www.w3.org/2001/XMLSchema#",
+            "pav": "http://purl.org/pav/",
+            "bibo": "http://purl.org/ontology/bibo/",
+            "oslc": "http://open-services.net/ns/core#",
+            "schema": "http://schema.org/",
+            "schema:name": {
+              "@type": "xsd:string"
+            },
+            "schema:description": {
+              "@type": "xsd:string"
+            },
+            "pav:createdOn": {
+              "@type": "xsd:dateTime"
+            },
+            "pav:createdBy": {
+              "@type": "@id"
+            },
+            "pav:lastUpdatedOn": {
+              "@type": "xsd:dateTime"
+            },
+            "oslc:modifiedBy": {
+              "@type": "@id"
+            }
+          },
+          "type": "object",
+          "title": "EBSD参数设置 element schema",
+          "description": "EBSD参数设置",
+          "_ui": {
+            "order": [
+              "电镜型号",
+              "探头型号",
+              "binning",
+              "帧时间",
+              "帧平均",
+              "增益",
+              "扫描区域大小（μm*μm）",
+              "步长"
+            ],
+            "propertyLabels": {},
+            "propertyDescriptions": {}
+          },
+          "properties": {
+            "@context": {
+              "type": "object",
+              "properties": {},
+              "additionalProperties": false
+            },
+            "@id": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "uri"
+            },
+            "@type": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "format": "uri"
+                },
+                {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "uniqueItems": true
+                }
+              ]
+            },
+            "电镜型号": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "电镜型号 field schema",
+              "description": "电镜型号",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "电镜型号",
+              "schema:description": "电镜型号",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "探头型号": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "探头型号 field schema",
+              "description": "探头型号",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "探头型号",
+              "schema:description": "探头型号",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "binning": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "binning field schema",
+              "description": "binning",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "binning",
+              "schema:description": "binning",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "帧时间": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "帧时间 field schema",
+              "description": "帧时间",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "帧时间",
+              "schema:description": "帧时间",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "帧平均": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "帧平均 field schema",
+              "description": "帧平均",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "帧平均",
+              "schema:description": "帧平均",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "增益": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "增益 field schema",
+              "description": "增益",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "增益",
+              "schema:description": "增益",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "扫描区域大小（μm*μm）": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "扫描区域大小（μm*μm） field schema",
+              "description": "扫描区域大小（μm*μm）",
+              "_ui": {
+                "inputType": "textfield"
+              },
+              "_valueConstraints": {
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value"
+              ],
+              "schema:name": "扫描区域大小（μm*μm）",
+              "schema:description": "扫描区域大小（μm*μm）",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "步长": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateField",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "skos": "http://www.w3.org/2004/02/skos/core#",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "skos:prefLabel": {
+                  "@type": "xsd:string"
+                },
+                "skos:altLabel": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "步长 field schema",
+              "description": "步长",
+              "_ui": {
+                "inputType": "numeric"
+              },
+              "_valueConstraints": {
+                "numberType": "xsd:double",
+                "unitOfMeasure": "μm",
+                "requiredValue": false
+              },
+              "properties": {
+                "@type": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "rdfs:label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "@language": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@value",
+                "@type"
+              ],
+              "schema:name": "步长",
+              "schema:description": "步长",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            }
+          },
+          "required": [
+            "@context",
+            "@id",
+            "电镜型号",
+            "探头型号",
+            "binning",
+            "帧时间",
+            "帧平均",
+            "增益",
+            "扫描区域大小（μm*μm）",
+            "步长"
+          ],
+          "schema:name": "EBSD参数设置",
+          "schema:description": "EBSD参数设置",
+          "pav:createdOn": null,
+          "pav:createdBy": null,
+          "pav:lastUpdatedOn": null,
+          "oslc:modifiedBy": null,
+          "pav:version": "0.0.1",
+          "bibo:status": "bibo:draft",
+          "schema:schemaVersion": "1.6.0",
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-04/schema#"
+        },
+        "EBSD结果": {
+          "@id": null,
+          "@type": "https://schema.metadatacenter.org/core/TemplateElement",
+          "@context": {
+            "xsd": "http://www.w3.org/2001/XMLSchema#",
+            "pav": "http://purl.org/pav/",
+            "bibo": "http://purl.org/ontology/bibo/",
+            "oslc": "http://open-services.net/ns/core#",
+            "schema": "http://schema.org/",
+            "schema:name": {
+              "@type": "xsd:string"
+            },
+            "schema:description": {
+              "@type": "xsd:string"
+            },
+            "pav:createdOn": {
+              "@type": "xsd:dateTime"
+            },
+            "pav:createdBy": {
+              "@type": "@id"
+            },
+            "pav:lastUpdatedOn": {
+              "@type": "xsd:dateTime"
+            },
+            "oslc:modifiedBy": {
+              "@type": "@id"
+            }
+          },
+          "type": "object",
+          "title": "EBSD结果 element schema",
+          "description": "EBSD结果",
+          "_ui": {
+            "order": [
+              "有存储花样",
+              "未存储花样"
+            ],
+            "propertyLabels": {},
+            "propertyDescriptions": {}
+          },
+          "properties": {
+            "@context": {
+              "type": "object",
+              "properties": {},
+              "additionalProperties": false
+            },
+            "@id": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "uri"
+            },
+            "@type": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "format": "uri"
+                },
+                {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "uniqueItems": true
+                }
+              ]
+            },
+            "有存储花样": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateElement",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "有存储花样 element schema",
+              "description": "有存储花样",
+              "_ui": {
+                "order": [
+                  "处理后的花样照片",
+                  "花样对应欧拉角",
+                  "处理结果（IPF、KAM等）",
+                  "CTF文件"
+                ],
+                "propertyLabels": {},
+                "propertyDescriptions": {}
+              },
+              "properties": {
+                "@context": {
+                  "type": "object",
+                  "properties": {},
+                  "additionalProperties": false
+                },
+                "@id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "uri"
+                },
+                "@type": {
+                  "oneOf": [
+                    {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    {
+                      "type": "array",
+                      "minItems": 1,
+                      "items": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "uniqueItems": true
+                    }
+                  ]
+                },
+                "处理后的花样照片": {
+                  "type": "array",
+                  "minItems": 0,
+                  "items": {
+                    "@id": null,
+                    "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                    "@context": {
+                      "xsd": "http://www.w3.org/2001/XMLSchema#",
+                      "pav": "http://purl.org/pav/",
+                      "bibo": "http://purl.org/ontology/bibo/",
+                      "oslc": "http://open-services.net/ns/core#",
+                      "schema": "http://schema.org/",
+                      "skos": "http://www.w3.org/2004/02/skos/core#",
+                      "schema:name": {
+                        "@type": "xsd:string"
+                      },
+                      "schema:description": {
+                        "@type": "xsd:string"
+                      },
+                      "skos:prefLabel": {
+                        "@type": "xsd:string"
+                      },
+                      "skos:altLabel": {
+                        "@type": "xsd:string"
+                      },
+                      "pav:createdOn": {
+                        "@type": "xsd:dateTime"
+                      },
+                      "pav:createdBy": {
+                        "@type": "@id"
+                      },
+                      "pav:lastUpdatedOn": {
+                        "@type": "xsd:dateTime"
+                      },
+                      "oslc:modifiedBy": {
+                        "@type": "@id"
+                      }
+                    },
+                    "type": "object",
+                    "title": "处理后的花样照片 field schema",
+                    "description": "Image reference",
+                    "_ui": {
+                      "inputType": "link"
+                    },
+                    "_valueConstraints": {
+                      "requiredValue": false
+                    },
+                    "properties": {
+                      "@type": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "@id": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "rdfs:label": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "skos:notation": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    },
+                    "schema:name": "处理后的花样照片",
+                    "schema:description": "Image reference",
+                    "pav:createdOn": null,
+                    "pav:createdBy": null,
+                    "pav:lastUpdatedOn": null,
+                    "oslc:modifiedBy": null,
+                    "pav:version": "0.0.1",
+                    "bibo:status": "bibo:draft",
+                    "schema:schemaVersion": "1.6.0",
+                    "additionalProperties": false,
+                    "$schema": "http://json-schema.org/draft-04/schema#"
+                  }
+                },
+                "花样对应欧拉角": {
+                  "type": "array",
+                  "minItems": 0,
+                  "items": {
+                    "@id": null,
+                    "@type": "https://schema.metadatacenter.org/core/TemplateElement",
+                    "@context": {
+                      "xsd": "http://www.w3.org/2001/XMLSchema#",
+                      "pav": "http://purl.org/pav/",
+                      "bibo": "http://purl.org/ontology/bibo/",
+                      "oslc": "http://open-services.net/ns/core#",
+                      "schema": "http://schema.org/",
+                      "schema:name": {
+                        "@type": "xsd:string"
+                      },
+                      "schema:description": {
+                        "@type": "xsd:string"
+                      },
+                      "pav:createdOn": {
+                        "@type": "xsd:dateTime"
+                      },
+                      "pav:createdBy": {
+                        "@type": "@id"
+                      },
+                      "pav:lastUpdatedOn": {
+                        "@type": "xsd:dateTime"
+                      },
+                      "oslc:modifiedBy": {
+                        "@type": "@id"
+                      }
+                    },
+                    "type": "object",
+                    "title": "花样对应欧拉角 element schema",
+                    "description": "花样对应欧拉角",
+                    "_ui": {
+                      "order": [
+                        "Φ1",
+                        "φ",
+                        "Φ2"
+                      ],
+                      "propertyLabels": {},
+                      "propertyDescriptions": {}
+                    },
+                    "properties": {
+                      "@context": {
+                        "type": "object",
+                        "properties": {},
+                        "additionalProperties": false
+                      },
+                      "@id": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "format": "uri"
+                      },
+                      "@type": {
+                        "oneOf": [
+                          {
+                            "type": "string",
+                            "format": "uri"
+                          },
+                          {
+                            "type": "array",
+                            "minItems": 1,
+                            "items": {
+                              "type": "string",
+                              "format": "uri"
+                            },
+                            "uniqueItems": true
+                          }
+                        ]
+                      },
+                      "Φ1": {
+                        "@id": null,
+                        "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                        "@context": {
+                          "xsd": "http://www.w3.org/2001/XMLSchema#",
+                          "pav": "http://purl.org/pav/",
+                          "bibo": "http://purl.org/ontology/bibo/",
+                          "oslc": "http://open-services.net/ns/core#",
+                          "schema": "http://schema.org/",
+                          "skos": "http://www.w3.org/2004/02/skos/core#",
+                          "schema:name": {
+                            "@type": "xsd:string"
+                          },
+                          "schema:description": {
+                            "@type": "xsd:string"
+                          },
+                          "skos:prefLabel": {
+                            "@type": "xsd:string"
+                          },
+                          "skos:altLabel": {
+                            "@type": "xsd:string"
+                          },
+                          "pav:createdOn": {
+                            "@type": "xsd:dateTime"
+                          },
+                          "pav:createdBy": {
+                            "@type": "@id"
+                          },
+                          "pav:lastUpdatedOn": {
+                            "@type": "xsd:dateTime"
+                          },
+                          "oslc:modifiedBy": {
+                            "@type": "@id"
+                          }
+                        },
+                        "type": "object",
+                        "title": "Φ1 field schema",
+                        "description": "Φ1",
+                        "_ui": {
+                          "inputType": "textfield"
+                        },
+                        "_valueConstraints": {
+                          "requiredValue": false
+                        },
+                        "properties": {
+                          "@type": {
+                            "type": "string",
+                            "format": "uri"
+                          },
+                          "rdfs:label": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "@value": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "@language": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "@value"
+                        ],
+                        "schema:name": "Φ1",
+                        "schema:description": "Φ1",
+                        "pav:createdOn": null,
+                        "pav:createdBy": null,
+                        "pav:lastUpdatedOn": null,
+                        "oslc:modifiedBy": null,
+                        "pav:version": "0.0.1",
+                        "bibo:status": "bibo:draft",
+                        "schema:schemaVersion": "1.6.0",
+                        "additionalProperties": false,
+                        "$schema": "http://json-schema.org/draft-04/schema#"
+                      },
+                      "φ": {
+                        "@id": null,
+                        "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                        "@context": {
+                          "xsd": "http://www.w3.org/2001/XMLSchema#",
+                          "pav": "http://purl.org/pav/",
+                          "bibo": "http://purl.org/ontology/bibo/",
+                          "oslc": "http://open-services.net/ns/core#",
+                          "schema": "http://schema.org/",
+                          "skos": "http://www.w3.org/2004/02/skos/core#",
+                          "schema:name": {
+                            "@type": "xsd:string"
+                          },
+                          "schema:description": {
+                            "@type": "xsd:string"
+                          },
+                          "skos:prefLabel": {
+                            "@type": "xsd:string"
+                          },
+                          "skos:altLabel": {
+                            "@type": "xsd:string"
+                          },
+                          "pav:createdOn": {
+                            "@type": "xsd:dateTime"
+                          },
+                          "pav:createdBy": {
+                            "@type": "@id"
+                          },
+                          "pav:lastUpdatedOn": {
+                            "@type": "xsd:dateTime"
+                          },
+                          "oslc:modifiedBy": {
+                            "@type": "@id"
+                          }
+                        },
+                        "type": "object",
+                        "title": "φ field schema",
+                        "description": "φ",
+                        "_ui": {
+                          "inputType": "textfield"
+                        },
+                        "_valueConstraints": {
+                          "requiredValue": false
+                        },
+                        "properties": {
+                          "@type": {
+                            "type": "string",
+                            "format": "uri"
+                          },
+                          "rdfs:label": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "@value": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "@language": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "@value"
+                        ],
+                        "schema:name": "φ",
+                        "schema:description": "φ",
+                        "pav:createdOn": null,
+                        "pav:createdBy": null,
+                        "pav:lastUpdatedOn": null,
+                        "oslc:modifiedBy": null,
+                        "pav:version": "0.0.1",
+                        "bibo:status": "bibo:draft",
+                        "schema:schemaVersion": "1.6.0",
+                        "additionalProperties": false,
+                        "$schema": "http://json-schema.org/draft-04/schema#"
+                      },
+                      "Φ2": {
+                        "@id": null,
+                        "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                        "@context": {
+                          "xsd": "http://www.w3.org/2001/XMLSchema#",
+                          "pav": "http://purl.org/pav/",
+                          "bibo": "http://purl.org/ontology/bibo/",
+                          "oslc": "http://open-services.net/ns/core#",
+                          "schema": "http://schema.org/",
+                          "skos": "http://www.w3.org/2004/02/skos/core#",
+                          "schema:name": {
+                            "@type": "xsd:string"
+                          },
+                          "schema:description": {
+                            "@type": "xsd:string"
+                          },
+                          "skos:prefLabel": {
+                            "@type": "xsd:string"
+                          },
+                          "skos:altLabel": {
+                            "@type": "xsd:string"
+                          },
+                          "pav:createdOn": {
+                            "@type": "xsd:dateTime"
+                          },
+                          "pav:createdBy": {
+                            "@type": "@id"
+                          },
+                          "pav:lastUpdatedOn": {
+                            "@type": "xsd:dateTime"
+                          },
+                          "oslc:modifiedBy": {
+                            "@type": "@id"
+                          }
+                        },
+                        "type": "object",
+                        "title": "Φ2 field schema",
+                        "description": "Φ2",
+                        "_ui": {
+                          "inputType": "textfield"
+                        },
+                        "_valueConstraints": {
+                          "requiredValue": false
+                        },
+                        "properties": {
+                          "@type": {
+                            "type": "string",
+                            "format": "uri"
+                          },
+                          "rdfs:label": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "@value": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "@language": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "@value"
+                        ],
+                        "schema:name": "Φ2",
+                        "schema:description": "Φ2",
+                        "pav:createdOn": null,
+                        "pav:createdBy": null,
+                        "pav:lastUpdatedOn": null,
+                        "oslc:modifiedBy": null,
+                        "pav:version": "0.0.1",
+                        "bibo:status": "bibo:draft",
+                        "schema:schemaVersion": "1.6.0",
+                        "additionalProperties": false,
+                        "$schema": "http://json-schema.org/draft-04/schema#"
+                      }
+                    },
+                    "required": [
+                      "@context",
+                      "@id",
+                      "Φ1",
+                      "φ",
+                      "Φ2"
+                    ],
+                    "schema:name": "花样对应欧拉角",
+                    "schema:description": "花样对应欧拉角",
+                    "pav:createdOn": null,
+                    "pav:createdBy": null,
+                    "pav:lastUpdatedOn": null,
+                    "oslc:modifiedBy": null,
+                    "pav:version": "0.0.1",
+                    "bibo:status": "bibo:draft",
+                    "schema:schemaVersion": "1.6.0",
+                    "additionalProperties": false,
+                    "$schema": "http://json-schema.org/draft-04/schema#"
+                  }
+                },
+                "处理结果（IPF、KAM等）": {
+                  "type": "array",
+                  "minItems": 0,
+                  "items": {
+                    "@id": null,
+                    "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                    "@context": {
+                      "xsd": "http://www.w3.org/2001/XMLSchema#",
+                      "pav": "http://purl.org/pav/",
+                      "bibo": "http://purl.org/ontology/bibo/",
+                      "oslc": "http://open-services.net/ns/core#",
+                      "schema": "http://schema.org/",
+                      "skos": "http://www.w3.org/2004/02/skos/core#",
+                      "schema:name": {
+                        "@type": "xsd:string"
+                      },
+                      "schema:description": {
+                        "@type": "xsd:string"
+                      },
+                      "skos:prefLabel": {
+                        "@type": "xsd:string"
+                      },
+                      "skos:altLabel": {
+                        "@type": "xsd:string"
+                      },
+                      "pav:createdOn": {
+                        "@type": "xsd:dateTime"
+                      },
+                      "pav:createdBy": {
+                        "@type": "@id"
+                      },
+                      "pav:lastUpdatedOn": {
+                        "@type": "xsd:dateTime"
+                      },
+                      "oslc:modifiedBy": {
+                        "@type": "@id"
+                      }
+                    },
+                    "type": "object",
+                    "title": "处理结果（IPF、KAM等） field schema",
+                    "description": "Image reference",
+                    "_ui": {
+                      "inputType": "link"
+                    },
+                    "_valueConstraints": {
+                      "requiredValue": false
+                    },
+                    "properties": {
+                      "@type": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "@id": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "rdfs:label": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "skos:notation": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    },
+                    "schema:name": "处理结果（IPF、KAM等）",
+                    "schema:description": "Image reference",
+                    "pav:createdOn": null,
+                    "pav:createdBy": null,
+                    "pav:lastUpdatedOn": null,
+                    "oslc:modifiedBy": null,
+                    "pav:version": "0.0.1",
+                    "bibo:status": "bibo:draft",
+                    "schema:schemaVersion": "1.6.0",
+                    "additionalProperties": false,
+                    "$schema": "http://json-schema.org/draft-04/schema#"
+                  }
+                },
+                "CTF文件": {
+                  "type": "array",
+                  "minItems": 0,
+                  "items": {
+                    "@id": null,
+                    "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                    "@context": {
+                      "xsd": "http://www.w3.org/2001/XMLSchema#",
+                      "pav": "http://purl.org/pav/",
+                      "bibo": "http://purl.org/ontology/bibo/",
+                      "oslc": "http://open-services.net/ns/core#",
+                      "schema": "http://schema.org/",
+                      "skos": "http://www.w3.org/2004/02/skos/core#",
+                      "schema:name": {
+                        "@type": "xsd:string"
+                      },
+                      "schema:description": {
+                        "@type": "xsd:string"
+                      },
+                      "skos:prefLabel": {
+                        "@type": "xsd:string"
+                      },
+                      "skos:altLabel": {
+                        "@type": "xsd:string"
+                      },
+                      "pav:createdOn": {
+                        "@type": "xsd:dateTime"
+                      },
+                      "pav:createdBy": {
+                        "@type": "@id"
+                      },
+                      "pav:lastUpdatedOn": {
+                        "@type": "xsd:dateTime"
+                      },
+                      "oslc:modifiedBy": {
+                        "@type": "@id"
+                      }
+                    },
+                    "type": "object",
+                    "title": "CTF文件 field schema",
+                    "description": "File reference",
+                    "_ui": {
+                      "inputType": "link"
+                    },
+                    "_valueConstraints": {
+                      "requiredValue": false
+                    },
+                    "properties": {
+                      "@type": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "@id": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "rdfs:label": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "skos:notation": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    },
+                    "schema:name": "CTF文件",
+                    "schema:description": "File reference",
+                    "pav:createdOn": null,
+                    "pav:createdBy": null,
+                    "pav:lastUpdatedOn": null,
+                    "oslc:modifiedBy": null,
+                    "pav:version": "0.0.1",
+                    "bibo:status": "bibo:draft",
+                    "schema:schemaVersion": "1.6.0",
+                    "additionalProperties": false,
+                    "$schema": "http://json-schema.org/draft-04/schema#"
+                  }
+                }
+              },
+              "required": [
+                "@context",
+                "@id",
+                "处理后的花样照片",
+                "花样对应欧拉角",
+                "处理结果（IPF、KAM等）",
+                "CTF文件"
+              ],
+              "schema:name": "有存储花样",
+              "schema:description": "有存储花样",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            },
+            "未存储花样": {
+              "@id": null,
+              "@type": "https://schema.metadatacenter.org/core/TemplateElement",
+              "@context": {
+                "xsd": "http://www.w3.org/2001/XMLSchema#",
+                "pav": "http://purl.org/pav/",
+                "bibo": "http://purl.org/ontology/bibo/",
+                "oslc": "http://open-services.net/ns/core#",
+                "schema": "http://schema.org/",
+                "schema:name": {
+                  "@type": "xsd:string"
+                },
+                "schema:description": {
+                  "@type": "xsd:string"
+                },
+                "pav:createdOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "pav:createdBy": {
+                  "@type": "@id"
+                },
+                "pav:lastUpdatedOn": {
+                  "@type": "xsd:dateTime"
+                },
+                "oslc:modifiedBy": {
+                  "@type": "@id"
+                }
+              },
+              "type": "object",
+              "title": "未存储花样 element schema",
+              "description": "未存储花样",
+              "_ui": {
+                "order": [
+                  "处理结果（IPF、KAM等）",
+                  "CTF文件"
+                ],
+                "propertyLabels": {},
+                "propertyDescriptions": {}
+              },
+              "properties": {
+                "@context": {
+                  "type": "object",
+                  "properties": {},
+                  "additionalProperties": false
+                },
+                "@id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "uri"
+                },
+                "@type": {
+                  "oneOf": [
+                    {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    {
+                      "type": "array",
+                      "minItems": 1,
+                      "items": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "uniqueItems": true
+                    }
+                  ]
+                },
+                "处理结果（IPF、KAM等）": {
+                  "type": "array",
+                  "minItems": 0,
+                  "items": {
+                    "@id": null,
+                    "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                    "@context": {
+                      "xsd": "http://www.w3.org/2001/XMLSchema#",
+                      "pav": "http://purl.org/pav/",
+                      "bibo": "http://purl.org/ontology/bibo/",
+                      "oslc": "http://open-services.net/ns/core#",
+                      "schema": "http://schema.org/",
+                      "skos": "http://www.w3.org/2004/02/skos/core#",
+                      "schema:name": {
+                        "@type": "xsd:string"
+                      },
+                      "schema:description": {
+                        "@type": "xsd:string"
+                      },
+                      "skos:prefLabel": {
+                        "@type": "xsd:string"
+                      },
+                      "skos:altLabel": {
+                        "@type": "xsd:string"
+                      },
+                      "pav:createdOn": {
+                        "@type": "xsd:dateTime"
+                      },
+                      "pav:createdBy": {
+                        "@type": "@id"
+                      },
+                      "pav:lastUpdatedOn": {
+                        "@type": "xsd:dateTime"
+                      },
+                      "oslc:modifiedBy": {
+                        "@type": "@id"
+                      }
+                    },
+                    "type": "object",
+                    "title": "处理结果（IPF、KAM等） field schema",
+                    "description": "Image reference",
+                    "_ui": {
+                      "inputType": "link"
+                    },
+                    "_valueConstraints": {
+                      "requiredValue": false
+                    },
+                    "properties": {
+                      "@type": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "@id": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "rdfs:label": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "skos:notation": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    },
+                    "schema:name": "处理结果（IPF、KAM等）",
+                    "schema:description": "Image reference",
+                    "pav:createdOn": null,
+                    "pav:createdBy": null,
+                    "pav:lastUpdatedOn": null,
+                    "oslc:modifiedBy": null,
+                    "pav:version": "0.0.1",
+                    "bibo:status": "bibo:draft",
+                    "schema:schemaVersion": "1.6.0",
+                    "additionalProperties": false,
+                    "$schema": "http://json-schema.org/draft-04/schema#"
+                  }
+                },
+                "CTF文件": {
+                  "type": "array",
+                  "minItems": 0,
+                  "items": {
+                    "@id": null,
+                    "@type": "https://schema.metadatacenter.org/core/TemplateField",
+                    "@context": {
+                      "xsd": "http://www.w3.org/2001/XMLSchema#",
+                      "pav": "http://purl.org/pav/",
+                      "bibo": "http://purl.org/ontology/bibo/",
+                      "oslc": "http://open-services.net/ns/core#",
+                      "schema": "http://schema.org/",
+                      "skos": "http://www.w3.org/2004/02/skos/core#",
+                      "schema:name": {
+                        "@type": "xsd:string"
+                      },
+                      "schema:description": {
+                        "@type": "xsd:string"
+                      },
+                      "skos:prefLabel": {
+                        "@type": "xsd:string"
+                      },
+                      "skos:altLabel": {
+                        "@type": "xsd:string"
+                      },
+                      "pav:createdOn": {
+                        "@type": "xsd:dateTime"
+                      },
+                      "pav:createdBy": {
+                        "@type": "@id"
+                      },
+                      "pav:lastUpdatedOn": {
+                        "@type": "xsd:dateTime"
+                      },
+                      "oslc:modifiedBy": {
+                        "@type": "@id"
+                      }
+                    },
+                    "type": "object",
+                    "title": "CTF文件 field schema",
+                    "description": "File reference",
+                    "_ui": {
+                      "inputType": "link"
+                    },
+                    "_valueConstraints": {
+                      "requiredValue": false
+                    },
+                    "properties": {
+                      "@type": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "@id": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "rdfs:label": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "skos:notation": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    },
+                    "schema:name": "CTF文件",
+                    "schema:description": "File reference",
+                    "pav:createdOn": null,
+                    "pav:createdBy": null,
+                    "pav:lastUpdatedOn": null,
+                    "oslc:modifiedBy": null,
+                    "pav:version": "0.0.1",
+                    "bibo:status": "bibo:draft",
+                    "schema:schemaVersion": "1.6.0",
+                    "additionalProperties": false,
+                    "$schema": "http://json-schema.org/draft-04/schema#"
+                  }
+                }
+              },
+              "required": [
+                "@context",
+                "@id",
+                "处理结果（IPF、KAM等）",
+                "CTF文件"
+              ],
+              "schema:name": "未存储花样",
+              "schema:description": "未存储花样",
+              "pav:createdOn": null,
+              "pav:createdBy": null,
+              "pav:lastUpdatedOn": null,
+              "oslc:modifiedBy": null,
+              "pav:version": "0.0.1",
+              "bibo:status": "bibo:draft",
+              "schema:schemaVersion": "1.6.0",
+              "additionalProperties": false,
+              "$schema": "http://json-schema.org/draft-04/schema#"
+            }
+          },
+          "required": [
+            "@context",
+            "@id",
+            "有存储花样",
+            "未存储花样"
+          ],
+          "schema:name": "EBSD结果",
+          "schema:description": "EBSD结果",
+          "pav:createdOn": null,
+          "pav:createdBy": null,
+          "pav:lastUpdatedOn": null,
+          "oslc:modifiedBy": null,
+          "pav:version": "0.0.1",
+          "bibo:status": "bibo:draft",
+          "schema:schemaVersion": "1.6.0",
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-04/schema#"
+        }
+      },
+      "required": [
+        "@context",
+        "@id",
+        "EBSD参数设置",
+        "EBSD结果"
+      ],
+      "schema:name": "EBSD实验及结果",
+      "schema:description": "EBSD实验及结果",
+      "pav:createdOn": null,
+      "pav:createdBy": null,
+      "pav:lastUpdatedOn": null,
+      "oslc:modifiedBy": null,
+      "pav:version": "0.0.1",
+      "bibo:status": "bibo:draft",
+      "schema:schemaVersion": "1.6.0",
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-04/schema#"
+    }
+  },
+  "required": [
+    "@context",
+    "@id",
+    "schema:isBasedOn",
+    "schema:name",
+    "schema:description",
+    "pav:createdOn",
+    "pav:createdBy",
+    "pav:lastUpdatedOn",
+    "oslc:modifiedBy",
+    "材料信息",
+    "增材制造工艺",
+    "EBSD制样工艺",
+    "EBSD实验及结果"
+  ],
+  "additionalProperties": false,
+  "schema:name": "THU_增材制造316L不锈钢高分辨EBSD高通量表征_ver2",
+  "schema:description": "对增材制造316L不锈钢样品进行高分辨EBSD高通量表征",
+  "pav:createdOn": null,
+  "pav:createdBy": null,
+  "pav:lastUpdatedOn": null,
+  "oslc:modifiedBy": null,
+  "pav:version": "0.0.1",
+  "bibo:status": "bibo:draft",
+  "schema:schemaVersion": "1.6.0",
+  "schema:identifier": "DCQL-RQ4:2286",
+  "$schema": "http://json-schema.org/draft-04/schema#"
+}

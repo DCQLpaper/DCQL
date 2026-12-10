@@ -1,0 +1,845 @@
+{
+  "template_id": "EXPLORATORY-OP-4",
+  "domain": "organic-polymer",
+  "fields": {
+    "title": "注塑试次与成品结构及性能的对应",
+    "abstract": "由原料批次、设备和模具追溯注塑试次及样件，记录注射、模温、保压和冷却条件，并将成品的结构及性能测试关联回对应样件。",
+    "category": 145,
+    "content": {
+      "_ord": [
+        "高分子材料体系",
+        "原料信息",
+        "高分子材料成型工艺",
+        "性能测试",
+        "微观结构表征"
+      ],
+      "原料信息": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "编号",
+            "原料简称",
+            "生产公司",
+            "牌号",
+            "数均分子量",
+            "重均分子量",
+            "分子量分布",
+            "熔体指数",
+            "密度",
+            "备注",
+            "原料批号"
+          ],
+          "备注": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "密度": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "g/cm3"
+            }
+          },
+          "牌号": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "编号": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "原料简称": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "熔体指数": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "g/10min"
+            }
+          },
+          "生产公司": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "分子量分布": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "数均分子量": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "g/mol"
+            }
+          },
+          "重均分子量": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "g/mol"
+            }
+          },
+          "原料批号": {
+            "type": "String",
+            "r": true,
+            "misc": {}
+          }
+        }
+      },
+      "性能测试": {
+        "r": false,
+        "type": "Array",
+        "misc": {
+          "r": false,
+          "type": "Generator",
+          "misc": {
+            "_opt": [
+              "疲劳性能",
+              "拉伸性能"
+            ],
+            "拉伸性能": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "拉伸测试"
+                ],
+                "拉伸测试": {
+                  "r": false,
+                  "type": "Container",
+                  "misc": {
+                    "_ord": [
+                      "仪器厂家",
+                      "仪器型号",
+                      "测试条件",
+                      "拉伸性能参数"
+                    ],
+                    "仪器厂家": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "仪器型号": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "测试条件": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "拉伸性能参数": {
+                      "r": false,
+                      "type": "Table",
+                      "misc": {
+                        "_head": [
+                          "拉伸位移",
+                          "真应变",
+                          "真应力",
+                          "拉伸照片集",
+                          "备注"
+                        ],
+                        "备注": {
+                          "r": false,
+                          "type": "String",
+                          "misc": {}
+                        },
+                        "真应力": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": "MPa"
+                          }
+                        },
+                        "真应变": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": ""
+                          }
+                        },
+                        "拉伸位移": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": "mm"
+                          }
+                        },
+                        "拉伸照片集": {
+                          "r": false,
+                          "type": "File",
+                          "misc": {
+                            "multi": true
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "疲劳性能": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "疲劳测试",
+                  "非接触全场应变测试"
+                ],
+                "疲劳测试": {
+                  "r": false,
+                  "type": "Container",
+                  "misc": {
+                    "_ord": [
+                      "仪器厂家",
+                      "仪器型号",
+                      "测试条件",
+                      "疲劳曲线",
+                      "疲劳性能参数"
+                    ],
+                    "仪器厂家": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "仪器型号": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "测试条件": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "疲劳曲线": {
+                      "r": false,
+                      "type": "Table",
+                      "misc": {
+                        "_head": [
+                          "疲劳时间",
+                          "疲劳位移",
+                          "疲劳应力",
+                          "备注"
+                        ],
+                        "备注": {
+                          "r": false,
+                          "type": "String",
+                          "misc": {}
+                        },
+                        "疲劳位移": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": "mm"
+                          }
+                        },
+                        "疲劳应力": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": "MPa"
+                          }
+                        },
+                        "疲劳时间": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": "s"
+                          }
+                        }
+                      }
+                    },
+                    "疲劳性能参数": {
+                      "r": false,
+                      "type": "Table",
+                      "misc": {
+                        "_head": [
+                          "疲劳圈数",
+                          "每圈最大应变",
+                          "每圈最小应变",
+                          "每圈平均应变",
+                          "每圈最大应力",
+                          "每圈最小应力",
+                          "每圈平均应力",
+                          "备注"
+                        ],
+                        "备注": {
+                          "r": false,
+                          "type": "String",
+                          "misc": {}
+                        },
+                        "疲劳圈数": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": "圈"
+                          }
+                        },
+                        "每圈平均应力": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": "MPa"
+                          }
+                        },
+                        "每圈平均应变": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": ""
+                          }
+                        },
+                        "每圈最大应力": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": "MPa"
+                          }
+                        },
+                        "每圈最大应变": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": ""
+                          }
+                        },
+                        "每圈最小应力": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": "MPa"
+                          }
+                        },
+                        "每圈最小应变": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": ""
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "非接触全场应变测试": {
+                  "r": false,
+                  "type": "Container",
+                  "misc": {
+                    "_ord": [
+                      "仪器厂家",
+                      "仪器型号",
+                      "测试条件",
+                      "还原疲劳曲线",
+                      "还原性能参数"
+                    ],
+                    "仪器厂家": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "仪器型号": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "测试条件": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "还原性能参数": {
+                      "r": false,
+                      "type": "Table",
+                      "misc": {
+                        "_head": [
+                          "疲劳圈数",
+                          "还原疲劳曲线上每圈最大应变",
+                          "还原疲劳曲线上每圈最小应变",
+                          "还原疲劳曲线上每圈平均应变",
+                          "疲劳测试照片集",
+                          "备注"
+                        ],
+                        "备注": {
+                          "r": false,
+                          "type": "String",
+                          "misc": {}
+                        },
+                        "疲劳圈数": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": "圈"
+                          }
+                        },
+                        "疲劳测试照片集": {
+                          "r": false,
+                          "type": "File",
+                          "misc": {
+                            "multi": true
+                          }
+                        },
+                        "还原疲劳曲线上每圈平均应变": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": ""
+                          }
+                        },
+                        "还原疲劳曲线上每圈最大应变": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": ""
+                          }
+                        },
+                        "还原疲劳曲线上每圈最小应变": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": ""
+                          }
+                        }
+                      }
+                    },
+                    "还原疲劳曲线": {
+                      "r": false,
+                      "type": "Table",
+                      "misc": {
+                        "_head": [
+                          "疲劳时间",
+                          "疲劳应变",
+                          "备注"
+                        ],
+                        "备注": {
+                          "r": false,
+                          "type": "String",
+                          "misc": {}
+                        },
+                        "疲劳应变": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": ""
+                          }
+                        },
+                        "疲劳时间": {
+                          "r": false,
+                          "type": "Number",
+                          "misc": {
+                            "unit": "s"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "微观结构表征": {
+        "r": false,
+        "type": "Array",
+        "misc": {
+          "r": false,
+          "type": "Generator",
+          "misc": {
+            "_opt": [
+              "广角X射线衍射（WAXD）",
+              "小角X射线散射（SAXS）",
+              "超小角X射线散射（USAXS）"
+            ],
+            "小角X射线散射（SAXS）": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "实验参数条件",
+                  "结构参数"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "结构参数": {
+                  "r": false,
+                  "type": "Table",
+                  "misc": {
+                    "_head": [
+                      "疲劳圈数或拉伸位移",
+                      "长周期",
+                      "片晶厚度",
+                      "二维SAXS图片",
+                      "二维SAXS图片集",
+                      "备注"
+                    ],
+                    "备注": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "长周期": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "nm"
+                      }
+                    },
+                    "片晶厚度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "nm"
+                      }
+                    },
+                    "二维SAXS图片": {
+                      "r": false,
+                      "type": "Image",
+                      "misc": {
+                        "multi": true
+                      }
+                    },
+                    "二维SAXS图片集": {
+                      "r": false,
+                      "type": "File",
+                      "misc": {
+                        "multi": true
+                      }
+                    },
+                    "疲劳圈数或拉伸位移": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    }
+                  }
+                },
+                "实验参数条件": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                }
+              }
+            },
+            "广角X射线衍射（WAXD）": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "实验参数条件",
+                  "结构参数"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "结构参数": {
+                  "r": false,
+                  "type": "Table",
+                  "misc": {
+                    "_head": [
+                      "疲劳圈数或拉伸位移",
+                      "结晶度",
+                      "非晶含量",
+                      "晶体取向度",
+                      "二维WAXD图片",
+                      "二维WAXD图片集",
+                      "备注"
+                    ],
+                    "备注": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "结晶度": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "非晶含量": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "晶体取向度": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "二维WAXD图片": {
+                      "r": false,
+                      "type": "Image",
+                      "misc": {
+                        "multi": true
+                      }
+                    },
+                    "二维WAXD图片集": {
+                      "r": false,
+                      "type": "File",
+                      "misc": {
+                        "multi": true
+                      }
+                    },
+                    "疲劳圈数或拉伸位移": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    }
+                  }
+                },
+                "实验参数条件": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                }
+              }
+            },
+            "超小角X射线散射（USAXS）": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "实验参数条件",
+                  "结构参数"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "结构参数": {
+                  "r": false,
+                  "type": "Table",
+                  "misc": {
+                    "_head": [
+                      "疲劳圈数或拉伸位移",
+                      "空洞尺寸",
+                      "空洞取向因子",
+                      "散射不变量Q",
+                      "二维USAXS图片",
+                      "二维USAXS图片集",
+                      "备注"
+                    ],
+                    "备注": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "空洞尺寸": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "nm"
+                      }
+                    },
+                    "散射不变量Q": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": ""
+                      }
+                    },
+                    "二维USAXS图片": {
+                      "r": false,
+                      "type": "Image",
+                      "misc": {
+                        "multi": true
+                      }
+                    },
+                    "空洞取向因子": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "二维USAXS图片集": {
+                      "r": false,
+                      "type": "File",
+                      "misc": {
+                        "multi": true
+                      }
+                    },
+                    "疲劳圈数或拉伸位移": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    }
+                  }
+                },
+                "实验参数条件": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                }
+              }
+            }
+          }
+        }
+      },
+      "高分子材料体系": {
+        "r": true,
+        "type": "String",
+        "misc": {}
+      },
+      "高分子材料成型工艺": {
+        "r": false,
+        "type": "Array",
+        "misc": {
+          "r": false,
+          "type": "Generator",
+          "misc": {
+            "_opt": [
+              "注塑成型"
+            ],
+            "注塑成型": {
+              "r": false,
+              "type": "Container",
+              "misc": {
+                "_ord": [
+                  "仪器厂家",
+                  "仪器型号",
+                  "加工参数",
+                  "设备编号"
+                ],
+                "仪器厂家": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "仪器型号": {
+                  "r": false,
+                  "type": "String",
+                  "misc": {}
+                },
+                "加工参数": {
+                  "r": false,
+                  "type": "Container",
+                  "misc": {
+                    "_ord": [
+                      "注射速率",
+                      "模具温度",
+                      "喷嘴温度",
+                      "保压压力",
+                      "保压时间",
+                      "冷却时间",
+                      "备注",
+                      "试次编号",
+                      "样件编号",
+                      "模具编号",
+                      "样件取样位置"
+                    ],
+                    "备注": {
+                      "r": false,
+                      "type": "String",
+                      "misc": {}
+                    },
+                    "保压压力": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "MPa"
+                      }
+                    },
+                    "保压时间": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "s"
+                      }
+                    },
+                    "冷却时间": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "s"
+                      }
+                    },
+                    "喷嘴温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "模具温度": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "℃"
+                      }
+                    },
+                    "注射速率": {
+                      "r": false,
+                      "type": "Number",
+                      "misc": {
+                        "unit": "mm/s"
+                      }
+                    },
+                    "试次编号": {
+                      "type": "String",
+                      "r": true,
+                      "misc": {}
+                    },
+                    "样件编号": {
+                      "type": "String",
+                      "r": true,
+                      "misc": {}
+                    },
+                    "模具编号": {
+                      "type": "String",
+                      "r": false,
+                      "misc": {}
+                    },
+                    "样件取样位置": {
+                      "type": "String",
+                      "r": false,
+                      "misc": {}
+                    }
+                  }
+                },
+                "设备编号": {
+                  "type": "String",
+                  "r": false,
+                  "misc": {}
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

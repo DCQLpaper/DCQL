@@ -1,0 +1,173 @@
+{
+  "template_id": "TARGET-SS-4",
+  "domain": "stainless-steel",
+  "fields": {
+    "title": "不锈钢氯化物环境点蚀试验",
+    "abstract": "对给定牌号和表面状态的不锈钢，在记录明确的氯离子浓度、温度和参比电极条件下，保存各次循环极化的点蚀电位、再钝化电位和曲线材料。",
+    "category": 228,
+    "content": {
+      "_ord": [
+        "试验编号",
+        "材料信息",
+        "试验条件",
+        "点蚀测量"
+      ],
+      "试验编号": {
+        "type": "String",
+        "r": true,
+        "misc": {}
+      },
+      "材料信息": {
+        "type": "Container",
+        "r": true,
+        "misc": {
+          "_ord": [
+            "不锈钢牌号",
+            "试样编号",
+            "热处理状态",
+            "表面制备",
+            "暴露面积"
+          ],
+          "不锈钢牌号": {
+            "type": "String",
+            "r": true,
+            "misc": {}
+          },
+          "试样编号": {
+            "type": "String",
+            "r": true,
+            "misc": {}
+          },
+          "热处理状态": {
+            "type": "String",
+            "r": false,
+            "misc": {}
+          },
+          "表面制备": {
+            "type": "String",
+            "r": true,
+            "misc": {}
+          },
+          "暴露面积": {
+            "type": "Number",
+            "r": true,
+            "misc": {
+              "unit": "cm²"
+            }
+          }
+        }
+      },
+      "试验条件": {
+        "type": "Container",
+        "r": true,
+        "misc": {
+          "_ord": [
+            "溶液组成",
+            "氯离子浓度",
+            "测试温度",
+            "溶液pH",
+            "参比电极",
+            "扫描速度",
+            "测试标准"
+          ],
+          "溶液组成": {
+            "type": "String",
+            "r": true,
+            "misc": {}
+          },
+          "氯离子浓度": {
+            "type": "Number",
+            "r": true,
+            "misc": {
+              "unit": "mg/L"
+            }
+          },
+          "测试温度": {
+            "type": "Number",
+            "r": true,
+            "misc": {
+              "unit": "℃"
+            }
+          },
+          "溶液pH": {
+            "type": "Number",
+            "r": false,
+            "misc": {}
+          },
+          "参比电极": {
+            "type": "String",
+            "r": true,
+            "misc": {}
+          },
+          "扫描速度": {
+            "type": "Number",
+            "r": true,
+            "misc": {
+              "unit": "mV/min"
+            }
+          },
+          "测试标准": {
+            "type": "String",
+            "r": false,
+            "misc": {}
+          }
+        }
+      },
+      "点蚀测量": {
+        "type": "Table",
+        "r": true,
+        "misc": {
+          "_head": [
+            "重复编号",
+            "点蚀电位",
+            "再钝化电位",
+            "极化原始数据",
+            "极化曲线",
+            "腐蚀形貌图"
+          ],
+          "重复编号": {
+            "type": "String",
+            "r": true,
+            "misc": {}
+          },
+          "点蚀电位": {
+            "type": "Number",
+            "r": true,
+            "misc": {
+              "unit": "mV"
+            }
+          },
+          "再钝化电位": {
+            "type": "Number",
+            "r": false,
+            "misc": {
+              "unit": "mV"
+            }
+          },
+          "极化原始数据": {
+            "type": "File",
+            "r": false,
+            "misc": {
+              "multi": false
+            }
+          },
+          "极化曲线": {
+            "type": "Image",
+            "r": false,
+            "misc": {
+              "multi": true
+            }
+          },
+          "腐蚀形貌图": {
+            "type": "Image",
+            "r": false,
+            "misc": {
+              "multi": true
+            }
+          }
+        }
+      }
+    },
+    "constraints": {}
+  }
+}

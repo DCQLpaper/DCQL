@@ -1,0 +1,149 @@
+{
+  "template_id": "EXPLORATORY-SS-3",
+  "domain": "stainless-steel",
+  "fields": {
+    "title": "带电位条件的钝化膜模拟",
+    "abstract": "以运行编号标识仿真，记录模拟电位及参照、温度和空间时间尺度，保存电流密度与膜厚时序。",
+    "category": 99,
+    "content": {
+      "_ord": [
+        "基本信息",
+        "模拟的电流密度以及钝化膜厚度等数据",
+        "模拟编号",
+        "时序结果"
+      ],
+      "基本信息": {
+        "r": false,
+        "type": "Container",
+        "misc": {
+          "_ord": [
+            "材料类型",
+            "模拟电位",
+            "平均单原子腐蚀失去电子数",
+            "钝化膜内电场强度",
+            "模拟单位时间",
+            "模拟时长",
+            "模拟单位尺寸",
+            "采用方法",
+            "模拟温度",
+            "模型版本",
+            "电位参照"
+          ],
+          "材料类型": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "模拟时长": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "s"
+            }
+          },
+          "模拟电位": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "V"
+            }
+          },
+          "采用方法": {
+            "r": false,
+            "type": "String",
+            "misc": {}
+          },
+          "模拟单位尺寸": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "nm"
+            }
+          },
+          "模拟单位时间": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "s"
+            }
+          },
+          "钝化膜内电场强度": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": "V/nm"
+            }
+          },
+          "平均单原子腐蚀失去电子数": {
+            "r": false,
+            "type": "Number",
+            "misc": {
+              "unit": ""
+            }
+          },
+          "模拟温度": {
+            "type": "Number",
+            "r": true,
+            "misc": {
+              "unit": "K"
+            }
+          },
+          "模型版本": {
+            "type": "String",
+            "r": false,
+            "misc": {}
+          },
+          "电位参照": {
+            "type": "String",
+            "r": false,
+            "misc": {}
+          }
+        }
+      },
+      "模拟的电流密度以及钝化膜厚度等数据": {
+        "r": false,
+        "type": "File",
+        "misc": {
+          "multi": true
+        }
+      },
+      "模拟编号": {
+        "type": "String",
+        "r": true,
+        "misc": {}
+      },
+      "时序结果": {
+        "type": "Table",
+        "r": false,
+        "misc": {
+          "_head": [
+            "时间",
+            "电流密度",
+            "钝化膜厚度"
+          ],
+          "时间": {
+            "type": "Number",
+            "r": true,
+            "misc": {
+              "unit": "s"
+            }
+          },
+          "电流密度": {
+            "type": "Number",
+            "r": true,
+            "misc": {
+              "unit": "A/m²"
+            }
+          },
+          "钝化膜厚度": {
+            "type": "Number",
+            "r": true,
+            "misc": {
+              "unit": "nm"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,12 +1,13 @@
-// 1. 定义一个名为 MysqlQuery 的语法
-grammar MysqlQuery;
+grammar DCQL;
 
 
-// 2. rule - 这是核心，表示规则，以 “:” 开始， “;” 结束， 多规则以 "|" 分隔。
+// 2. Grammar rules start with a colon, end with a semicolon, and use "|" to separate alternatives.
 
-// 2.1 lexer - 词法（符号(Token)名大写开头 - 词法）
+// 2.1 Lexer rules define tokens and start with an uppercase letter.
 AS                              : A S;
 SELECT                       : S E L E C T;
+SCHEMA                       : S C H E M A;
+SCHEMAS                      : S C H E M A S;
 FROM                        : F R O M;
 TABLE                        : T A B L E;
 MAX                         : M A X;
@@ -57,8 +58,6 @@ CONTAINER                      :C O N T A I N E R;
 GENERATOR                      :G E N E R A T O R;
 ERROR                          :E R R O R;
 MULTIPLE                       :M U L T I P L E;
-TEMPLATE                    : T E M P L A T E;
-TEMPLATES                   : T E M P L A T E S;
 DROP                           :D R O P;
 INSERT                         :I N S E R T;
 INTO                           :I N T O;
@@ -86,7 +85,6 @@ UNIT                           :U N I T;
 TYPE                           :T Y P E;
 OPTION                         :O P T I O N;
 OPTIONGROUP                    :O P T I O N G R O U P;
-DATASET                        :D A T A S E T;
 
 fragment A      : [aA];
 fragment B      : [bB];
@@ -121,19 +119,18 @@ fragment CHINESE_CHARACTER
     : [\u4E00-\u9FFF]
     ;
 
-STRING_CONTENT:    '"'( 'A'..'Z' | 'a'..'z' | '_' | '$' | '%' | CHINESE_CHARACTER | '-' | DEC_DIGIT| '/'| '.')+'"';
+STRING_CONTENT: '"' ~["\r\n]* '"';
 ID:    ( 'A'..'Z' | 'a'..'z' | '_' | '$' | CHINESE_CHARACTER) ( 'A'..'Z' | 'a'..'z' | '_' | '$' | '0'..'9'| '-' | CHINESE_CHARACTER)*;
 TEXT_STRING :    (  '\'' ( ('\\' '\\') | ('\'' '\'') | ('\\' '\'') | ~('\'') )* '\''  );
 ID_LITERAL:   '*'|('@'|'_'|LETTER)(LETTER|DEC_DIGIT|'_')*;
 REVERSE_QUOTE_ID :   '`' ~'`'+ '`';
 DECIMAL_LITERAL:     DEC_DIGIT+'.'?DEC_DIGIT*;
 
-// 2.2 parser - 语法
-//解析规则(Parser rule)名小写开头,后面可以跟字母、数字、下划线 - 语法
-templateName            : tmpName=ID;
+// 2.2 Parser rules define syntactic structure.
+// Parser rule names start with a lowercase letter and can contain letters, digits, and underscores.
+schemaName            : name=ID;
 column_name            :ID('[' decimalLiteral? ']')* ('.' ID ('[' decimalLiteral? ']')*)* ('.' ID)*;
 function_name            : tmpName=ID ;
-datasetName            : datName=ID;
 unit_name              : ID ;
 unit                   : ('(' unit_name ')')? ;
 option_name            : ID ;
@@ -211,24 +208,19 @@ generator_element             : insert_string_value | insert_number_value | inse
 insert_generator_value        : GENERATOR  column_name generator_element ;
 
 
+statement : simpleStatement ';'? EOF;
+
  simpleStatement:
  selectStatement
  | describeStatement
- |  createTemplateStatement
- | dropTemplateStatement
+ |  createSchemaStatement
+ | dropSchemaStatement
  | insertStatement
  | updateStatement
  | deleteStatement
- | alterTemplateStatement
+ | alterSchemaStatement
  | controlStatement
- | createDatasetStatement
- | dropDatasetStatement
- | alterDatastStatement
  ;
-//dataset
-createDatasetStatement             : CREATE DATASET datasetName TEMPLATE templateName;
-dropDatasetStatement               : DROP DATASET datasetName TEMPLATE templateName;
-alterDatastStatement               : ALTER DATASET datasetName ',' datasetName ;
 //controlStatement
 controlStatement     : create_role | drop_role | rename_role | grant_privilege_to_role | revoke_privilege_from_role | show_role |
                        create_user | drop_user | rename_user | update_user_password | grant_role_to_user |
@@ -238,7 +230,7 @@ user_name                          : ID ;
 password                           : ID ;
 action                             : CREATE | DROP | ALTER | DESCRIBE | INSERT | DELETE | UPDATE | SELECT |
                                      RENAME | SHOW | ALL ;
-resource                           : TEMPLATE templateName? | TEMPLATES | ROLE role_name? | ROLES (WITH GRANT)? |
+resource                           : SCHEMA schemaName? | SCHEMAS | ROLE role_name? | ROLES (WITH GRANT)? |
                                      USER user_name? (WITH ROLE | WITH PASSWORD)? | USERS (WITH ROLE | WITH PASSWORD)? ;
 privilege                          : action ON resource | ALL PRIVILEGES ;
 
@@ -263,7 +255,7 @@ revoke_role_from_user              : REVOKE (role_name (',' role_name)* FROM (us
 show_user                          : SHOW (USER user_name (',' user_name)* | USERS) WITH
                                      (PASSWORD (',' ROLE)? | ROLE (',' PASSWORD)?) ;
 //alterStatement
-alterTemplateStatement       : ALTER TEMPLATE templateName (',' templateName)? alterStatements (',' alterStatements)* ;
+alterSchemaStatement       : ALTER SCHEMA schemaName (',' schemaName)? alterStatements (',' alterStatements)* ;
 alterStatements                    : add_content | drop_content | alter_content ;
 add_content                        : ADD add_contents (',' add_contents)* ;
 add_contents                       : create_all_type ;
@@ -273,15 +265,16 @@ alter_content                      : ALTER alter_contents (',' alter_contents)* 
 alter_contents                     : (column_name ',' column_name) | (column_name unit ',' unit) |
                                       column_name (choice_type | choice_group_type) ',' (choice_type | choice_group_type) ;
 //updateStatement,deleteStatement,dropStatement
-updateStatement      : UPDATE TEMPLATE templateName DATASET datasetName SET column_name '=' value whereClause? ;
-deleteStatement      : DELETE FROM TEMPLATE templateName DATASET datasetName whereClause? ;
-dropTemplateStatement:
-    DROP TEMPLATE templateName
+updateStatement      : UPDATE SCHEMA schemaName SET column_name '=' value whereClause? ;
+deleteStatement      : DELETE FROM SCHEMA schemaName whereClause? ;
+dropSchemaStatement:
+    DROP SCHEMA schemaName
 ;
 //insertStatement
 insertStatement:
-    INSERT INTO TEMPLATE templateName DATASET datasetName ('(' column_name (',' column_name)* ')')?
-    VALUES '(' insert_all_values ')' (',' '(' insert_all_values ')')*
+    INSERT INTO SCHEMA schemaName
+    ('(' column_name (',' column_name)* ')' VALUES | VALUES)?
+    '(' insert_all_values ')' (',' '(' insert_all_values ')')*
 ;
 
 insert_all_values             : insert_all_value (',' (insert_all_value | insert_attribute = NULL))* ;
@@ -290,9 +283,9 @@ insert_unnested_value         : insert_string_value | insert_number_value | inse
                                 insert_choice_value | insert_image_value | insert_file_value ;
 insert_nested_value           : insert_table_value | insert_array_value | insert_container_value | insert_generator_value ;
 //createStatement
- createTemplateStatement:
-    CREATE TEMPLATE templateName
-        create_all_type (',' create_all_type)*
+ createSchemaStatement:
+    CREATE SCHEMA schemaName
+        (create_all_type (',' create_all_type)* | '(' create_all_type (',' create_all_type)* ')')
 ;
 
 create_all_type        : create_unnested_type | create_nested_type;
@@ -300,11 +293,12 @@ create_unnested_type   : create_string_type | create_number_type | create_range_
 create_nested_type     : create_table_type | create_array_type | create_container_type | create_generator_type;
 //selectStatement
  selectStatement:
+       SELECT SCHEMA whereClause
+    |
        SELECT
         selectElements
     (
-        FROM TEMPLATE tableSources
-        (DATASET datasetName)?
+        FROM tableSources
         ( whereClause )?
         ( groupByCaluse )?
         ( havingCaluse )?
@@ -314,7 +308,7 @@ create_nested_type     : create_table_type | create_array_type | create_containe
 ;
 //describeStatement
  describeStatement:
-    DESCRIBE templateName
+    DESCRIBE column_name
  ;
 
  selectElements
@@ -323,7 +317,7 @@ create_nested_type     : create_table_type | create_array_type | create_containe
 
 
 tableSources
-    : templateName |  templateName '(' column_name ')' (',' templateName '(' column_name ')')+
+    : schemaName |  schemaName '(' column_name ')' (',' schemaName '(' column_name ')')+
     ;
 
 whereClause
@@ -333,15 +327,19 @@ whereClause
  logicExpression
      : logicExpression logicalOperator logicExpression
      | leafLogicExpression
-     | (EVERY | ANY)? '(' logicExpression ')'
-     | column_name
+     | (EVERY | ANY) ('(' logicExpression ')' | leafLogicExpression)
+     | '(' logicExpression ')'
+     | fullColumnName
      ;
 
- leafLogicExpression: (ALL | EXIST)? (comparisonLeafLogicExpression | setLeafLogicExpression | judgeLeafLogicExpression | matchLeafLogicExpression);
+ leafLogicExpression
+     : (ALL | EXIST)? (comparisonLeafLogicExpression | setLeafLogicExpression | judgeLeafLogicExpression | matchLeafLogicExpression)
+     | EXIST fullColumnName
+     ;
  comparisonLeafLogicExpression: (TOP | BOTTOM)? fullColumnName comparisonOperator value ;
  setLeafLogicExpression: fullColumnName NOT? comparisonOperator '(' value (',' value)*  ')' ;
- judgeLeafLogicExpression: column_name IS NOT? value;
- matchLeafLogicExpression: column_name NOT? LIKE value;
+ judgeLeafLogicExpression: fullColumnName IS NOT? value;
+ matchLeafLogicExpression: fullColumnName NOT? LIKE value;
 
 groupByCaluse
     :   GROUP BY   groupByItem (',' groupByItem)*
@@ -385,24 +383,31 @@ comparisonOperator
 value
     : uid
     | textLiteral
-    | decimalLiteral | NULL
+    | '-'? decimalLiteral
+    | NULL
+    | STRING | NUMBER | RANGE | CHOICE | IMAGE | FILE
+    | ARRAY | TABLE | CONTAINER | GENERATOR
     ;
 
 decimalLiteral
     : DECIMAL_LITERAL
     ;
 textLiteral
-    : TEXT_STRING
+    : TEXT_STRING | STRING_CONTENT
     ;
 
 selectElement
-    : distinct=ID? fullColumnName (AS? uid)?      #selectColumnElement
+    : DISTINCT? fullColumnName (AS? uid)?        #selectColumnElement
     | functionCall (AS? uid)?               #selectFunctionElement
     ;
 
 
 fullColumnName
-    : column_name
+    : ID pathSelector* ('.' ID pathSelector*)*
+    ;
+
+pathSelector
+    : '[' (decimalLiteral | WHERE logicExpression)? ']'
     ;
 
 functionCall
@@ -416,11 +421,11 @@ aggregateWindowedFunction
     ;
 
 functionArg
-    :  column_name
+    :  fullColumnName
     ;
 
 functionArgs
-    : column_name (',' column_name)*
+    : fullColumnName (',' fullColumnName)*
     ;
 
 uid
@@ -432,5 +437,6 @@ stringText
     ;
 pathText : STRING_CONTENT ;
 
-// 在进行解析的过程中，忽略掉空格，换行
+// Skip spaces and line breaks during parsing.
 WS : [ \t\r\n]+ -> skip ; // skip spaces, tabs, newlines
+LINE_COMMENT : ('//' | '--') ~[\r\n]* -> skip;
